@@ -62,14 +62,28 @@
     all.sort(function (a, b) { return (b.score || 0) - (a.score || 0); });
     return all;
   }
+  // 逐一查詢（不並發），失敗重試：GitHub Pages 在短時間大量請求時會回 503
+  function seq(items, fn) {
+    var out = [];
+    return items.reduce(function (p, it) {
+      return p.then(function () { return retry(function () { return fn(it); }); }).then(function (r) { out.push(r); });
+    }, Promise.resolve()).then(function () { return out; });
+  }
+  function retry(f, n) {
+    n = n == null ? 3 : n;
+    return f().catch(function (e) {
+      if (n <= 0) throw e;
+      return new Promise(function (ok) { setTimeout(ok, 600); }).then(function () { return retry(f, n - 1); });
+    });
+  }
   function searchWord(pf, variants) {
-    return Promise.all(variants.map(function (v) { return pf.search(v); })).then(function (rs) {
+    return seq(variants, function (v) { return pf.search(v); }).then(function (rs) {
       var all = merge(rs);
       var words = variants.map(function (v) { return v.replace(/"/g, ""); });
       if (all.length || words[0].length < 2) return all;
-      return Promise.all(words.map(function (v) { return pf.search(v); })).then(function (rs2) {
-        var cand = merge(rs2).slice(0, 400);
-        return Promise.all(cand.map(function (x) { return x.data(); })).then(function (ds) {
+      return seq(words, function (v) { return pf.search(v); }).then(function (rs2) {
+        var cand = merge(rs2).slice(0, 40);
+        return seq(cand, function (x) { return x.data(); }).then(function (ds) {
           return cand.filter(function (x, i) {
             var d = ds[i], texts = [d.excerpt].concat((d.sub_results || []).map(function (s) { return s.excerpt; }));
             return texts.some(function (t) { var tx = plain(t); return words.some(function (w) { return tx.indexOf(w) >= 0; }); });
@@ -80,7 +94,7 @@
   }
 
   function searchAll(pf, q) {
-    return Promise.all(expand(q).map(function (v) { return searchWord(pf, v); })).then(function (lists) {
+    return seq(expand(q), function (v) { return searchWord(pf, v); }).then(function (lists) {
       if (!lists.length) return { results: [] };
       if (lists.length === 1) return { results: lists[0] };
       // 以第一個詞的結果順序與摘要為準，只留其他詞也命中的頁面
@@ -193,15 +207,18 @@
     state.results = {};
     // 先搜目前區，其餘區並行，結果到了就更新頁籤
     var order = [state.area].concat(AREAS.map(function (a) { return a.id; }).filter(function (i) { return i !== state.area; }));
-    var pending = order.map(function (id) {
-      return load(id).then(function (pf) { return searchAll(pf, q); }).then(function (res) {
+    var pending = order.reduce(function (p, id) {
+      return p.then(function () {
         if (token !== state.token) return;
-        state.results[id] = res;
-        renderTabs();
-        if (id === state.area) renderResults(true);
+        return load(id).then(function (pf) { return retry(function () { return searchAll(pf, q); }); }).then(function (res) {
+          if (token !== state.token) return;
+          state.results[id] = res;
+          renderTabs();
+          if (id === state.area) renderResults(true);
+        });
       });
-    });
-    Promise.all(pending).then(function () {
+    }, Promise.resolve());
+    pending.then(function () {
       if (token !== state.token) return;
       var total = AREAS.reduce(function (s, a) { return s + (state.results[a.id] ? state.results[a.id].results.length : 0); }, 0);
       status.textContent = cv(total ? "「" + q + "」共 " + total + " 筆結果。" : "找不到「" + q + "」。可試試較短的詞。");
