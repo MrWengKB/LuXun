@@ -1,0 +1,2439 @@
+{
+"year": 1930,
+"title": "1930年書帳及附錄",
+"blocks": [
+{
+"t": "head",
+"text": "書帳"
+},
+{
+"t": "item",
+"name": "現代獨逸文學一本",
+"price": "三·六○",
+"date": "一月四日",
+"note": "",
+"md": "01-04"
+},
+{
+"t": "item",
+"name": "造形美術ニ于ケル形式問題一本",
+"price": "三·六○",
+"date": "",
+"note": "",
+"md": "01-04"
+},
+{
+"t": "item",
+"name": "都会の論理一本",
+"price": "一·○○",
+"date": "",
+"note": "",
+"md": "01-04"
+},
+{
+"t": "item",
+"name": "新興芸術四本",
+"price": "四·○○",
+"date": "一月六日",
+"note": "",
+"md": "01-06"
+},
+{
+"t": "item",
+"name": "詩と詩論（五至六）二本",
+"price": "六·○○",
+"date": "一月十七日",
+"note": "",
+"md": "01-17"
+},
+{
+"t": "item",
+"name": "世界美術全集（十二）一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "01-17"
+},
+{
+"t": "item",
+"name": "Russia Today and Yesterday一本",
+"price": "一二·○○",
+"date": "一月二十五日",
+"note": "",
+"md": "01-25"
+},
+{
+"t": "item",
+"name": "グリム童話集（七）一本",
+"price": "○·六○",
+"date": "",
+"note": "",
+"md": "01-25"
+},
+{
+"t": "item",
+"name": "式と時代一本",
+"price": "一·五○",
+"date": "",
+"note": "",
+"md": "01-25"
+},
+{
+"t": "item",
+"name": "レニンと哲学一本",
+"price": "一·八○",
+"date": "",
+"note": "",
+"md": "01-25"
+},
+{
+"t": "item",
+"name": "レニン主義と哲学一本",
+"price": "一·五○",
+"date": "",
+"note": "",
+"md": "01-25"
+},
+{
+"t": "item",
+"name": "フィリツプ全集（一及二）二本",
+"price": "五·○○",
+"date": "",
+"note": "",
+"md": "01-25"
+},
+{
+"t": "sub",
+"text": "四二·六○○"
+},
+{
+"t": "item",
+"name": "形期の歷史学一本",
+"price": "二·四○",
+"date": "二月四日",
+"note": "",
+"md": "02-04"
+},
+{
+"t": "item",
+"name": "千夜一夜（一）一本",
+"price": "二·四○",
+"date": "",
+"note": "",
+"md": "02-04"
+},
+{
+"t": "item",
+"name": "四十一人目一本",
+"price": "一·○○",
+"date": "",
+"note": "",
+"md": "02-04"
+},
+{
+"t": "item",
+"name": "自然科學史一本",
+"price": "○·八○",
+"date": "",
+"note": "",
+"md": "02-04"
+},
+{
+"t": "item",
+"name": "Le Miroir du Livre d'Art一本",
+"price": "",
+"date": "",
+"note": "季志仁寄贈",
+"md": "02-04"
+},
+{
+"t": "item",
+"name": "Contemporary Figure Painters一本",
+"price": "六·三○",
+"date": "二月五日",
+"note": "",
+"md": "02-05"
+},
+{
+"t": "item",
+"name": "Etching of Today一本",
+"price": "六·三○",
+"date": "",
+"note": "",
+"md": "02-05"
+},
+{
+"t": "item",
+"name": "Eine Frau allein一本Agnes",
+"price": "",
+"date": "二月十日",
+"note": "Smedley 贈",
+"md": "02-10"
+},
+{
+"t": "item",
+"name": "版畫第三、四、十三、十四輯各一帖",
+"price": "五·○○",
+"date": "二月十一日",
+"note": "",
+"md": "02-11"
+},
+{
+"t": "item",
+"name": "版畫特輯一帖五枚",
+"price": "三·四○",
+"date": "",
+"note": "",
+"md": "02-11"
+},
+{
+"t": "item",
+"name": "昆蟲記（十）一本",
+"price": "○·六○",
+"date": "二月十五日",
+"note": "",
+"md": "02-15"
+},
+{
+"t": "item",
+"name": "Der nackte Mensch in der Kunst一本",
+"price": "六·○○",
+"date": "",
+"note": "",
+"md": "02-15"
+},
+{
+"t": "item",
+"name": "映畫芸術史一本",
+"price": "二·○○",
+"date": "二月二十日",
+"note": "",
+"md": "02-20"
+},
+{
+"t": "item",
+"name": "Der befreite Don Quixote一本",
+"price": "二·○○",
+"date": "二月二十六日",
+"note": "",
+"md": "02-26"
+},
+{
+"t": "item",
+"name": "Die Abenteuer des J.Jurenito一本",
+"price": "五·○○",
+"date": "",
+"note": "",
+"md": "02-26"
+},
+{
+"t": "item",
+"name": "Deutschland，D.über alles一本",
+"price": "四·○○",
+"date": "",
+"note": "",
+"md": "02-26"
+},
+{
+"t": "item",
+"name": "30 neue Erzähler des neuen Russland一本",
+"price": "六·五○",
+"date": "",
+"note": "",
+"md": "02-26"
+},
+{
+"t": "item",
+"name": "Die 19一本",
+"price": "三·五○",
+"date": "",
+"note": "",
+"md": "02-26"
+},
+{
+"t": "item",
+"name": "Taschkent u.and.一本",
+"price": "三·五○",
+"date": "",
+"note": "",
+"md": "02-26"
+},
+{
+"t": "item",
+"name": "Zement一本",
+"price": "五·五○",
+"date": "",
+"note": "",
+"md": "02-26"
+},
+{
+"t": "item",
+"name": "世界美術全集（4）一本",
+"price": "二·○○",
+"date": "二月二十七日",
+"note": "",
+"md": "02-27"
+},
+{
+"t": "item",
+"name": "祭祀及礼と法律一本",
+"price": "三·八○",
+"date": "",
+"note": "",
+"md": "02-27"
+},
+{
+"t": "sub",
+"text": "七二·○○○"
+},
+{
+"t": "item",
+"name": "千夜一夜（2）一本",
+"price": "二·五○",
+"date": "三月二日",
+"note": "",
+"md": "03-02"
+},
+{
+"t": "item",
+"name": "文学の社会学的批判一本",
+"price": "二·一○",
+"date": "三月五日",
+"note": "",
+"md": "03-05"
+},
+{
+"t": "item",
+"name": "芸術にする走書的書一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "03-05"
+},
+{
+"t": "item",
+"name": "文學的戩術論一本",
+"price": "二·三○",
+"date": "",
+"note": "",
+"md": "03-05"
+},
+{
+"t": "item",
+"name": "S.Sauvage一本",
+"price": "五·五○",
+"date": "三月八日",
+"note": "",
+"md": "03-08"
+},
+{
+"t": "item",
+"name": "Der russische Revolutionsfilm一本",
+"price": "一·八○",
+"date": "",
+"note": "",
+"md": "03-08"
+},
+{
+"t": "item",
+"name": "G.Grosse's Die Zeichnungen一本",
+"price": "四·六○",
+"date": "",
+"note": "",
+"md": "03-08"
+},
+{
+"t": "item",
+"name": "Das neue Gesicht der herrschenden Klasse一本",
+"price": "四·六○",
+"date": "",
+"note": "",
+"md": "03-08"
+},
+{
+"t": "item",
+"name": "Der Buchstabe“G”一本",
+"price": "四·六○",
+"date": "",
+"note": "",
+"md": "03-08"
+},
+{
+"t": "item",
+"name": "Notre Ami Louis Jou一本",
+"price": "四○·○○",
+"date": "三月十日",
+"note": "",
+"md": "03-10"
+},
+{
+"t": "item",
+"name": "弁証法と自然科学一本",
+"price": "二·三○",
+"date": "三月十一日",
+"note": "",
+"md": "03-11"
+},
+{
+"t": "item",
+"name": "社会学上ヨリ見タル芸術一本",
+"price": "二·三○",
+"date": "",
+"note": "",
+"md": "03-11"
+},
+{
+"t": "item",
+"name": "Die Kunst und die Gesellschaft一本",
+"price": "三○·○○",
+"date": "三月十四日",
+"note": "",
+"md": "03-14"
+},
+{
+"t": "item",
+"name": "柳瀨正夢畫集一本",
+"price": "二·四○",
+"date": "三月十五日",
+"note": "",
+"md": "03-15"
+},
+{
+"t": "item",
+"name": "詩學概論一本",
+"price": "三·二○",
+"date": "三月十七日",
+"note": "",
+"md": "03-17"
+},
+{
+"t": "item",
+"name": "生物學講座第一函六本",
+"price": "三·二○",
+"date": "",
+"note": "",
+"md": "03-17"
+},
+{
+"t": "item",
+"name": "鉄の流一本",
+"price": "一·六○",
+"date": "三月二十六日",
+"note": "",
+"md": "03-26"
+},
+{
+"t": "item",
+"name": "裝甲列車一本",
+"price": "一·六○",
+"date": "",
+"note": "",
+"md": "03-26"
+},
+{
+"t": "item",
+"name": "生物學講座第二函七本",
+"price": "三·三○",
+"date": "",
+"note": "",
+"md": "03-26"
+},
+{
+"t": "item",
+"name": "世界美術全集（五）一本",
+"price": "二·四○",
+"date": "三月二十九日",
+"note": "",
+"md": "03-29"
+},
+{
+"t": "item",
+"name": "オスカア·ワイルド一本",
+"price": "○·八○",
+"date": "三月三十一日",
+"note": "",
+"md": "03-31"
+},
+{
+"t": "item",
+"name": "芸術の暗示と恐怖一本",
+"price": "○·六○",
+"date": "",
+"note": "",
+"md": "03-31"
+},
+{
+"t": "item",
+"name": "フィリツプ全集（3）一本",
+"price": "二·三○",
+"date": "",
+"note": "",
+"md": "03-31"
+},
+{
+"t": "sub",
+"text": "一○九·○○○"
+},
+{
+"t": "item",
+"name": "新鄭古器圖錄二本",
+"price": "五·六○",
+"date": "四月三日",
+"note": "",
+"md": "04-03"
+},
+{
+"t": "item",
+"name": "芸術とマルクス主義一本",
+"price": "一·七○",
+"date": "四月七日",
+"note": "",
+"md": "04-07"
+},
+{
+"t": "item",
+"name": "唯物史観序説一本",
+"price": "一·七○",
+"date": "",
+"note": "",
+"md": "04-07"
+},
+{
+"t": "item",
+"name": "千夜一夜（3）一本",
+"price": "二·六○",
+"date": "",
+"note": "",
+"md": "04-07"
+},
+{
+"t": "item",
+"name": "鼓掌絕塵一本",
+"price": "",
+"date": "四月二十三日",
+"note": "李秉中贈",
+"md": "04-23"
+},
+{
+"t": "item",
+"name": "叛亂一本",
+"price": "一·五○",
+"date": "四月二十四日",
+"note": "",
+"md": "04-24"
+},
+{
+"t": "item",
+"name": "巴黎の憂鬱一本",
+"price": "一·八○",
+"date": "",
+"note": "",
+"md": "04-24"
+},
+{
+"t": "item",
+"name": "世界出版美術史一本",
+"price": "七·七○",
+"date": "",
+"note": "",
+"md": "04-24"
+},
+{
+"t": "item",
+"name": "世界美術全集（13）一本",
+"price": "一·八○",
+"date": "四月二十六日",
+"note": "",
+"md": "04-26"
+},
+{
+"t": "item",
+"name": "Ten Polish Folk Tales一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "04-26"
+},
+{
+"t": "item",
+"name": "Die Schaffenden第二至四年三帖",
+"price": "三七○·五○",
+"date": "四月二十七日",
+"note": "",
+"md": "04-27"
+},
+{
+"t": "item",
+"name": "同上第五年分二帖二十枚",
+"price": "六一·七○",
+"date": "",
+"note": "",
+"md": "04-27"
+},
+{
+"t": "item",
+"name": "56 Drawings of S.R.一本",
+"price": "六·○○",
+"date": "四月二十八日",
+"note": "",
+"md": "04-28"
+},
+{
+"t": "item",
+"name": "德國原枚[板]木刻十一枚",
+"price": "一二○·○○",
+"date": "四月三十日",
+"note": "",
+"md": "04-30"
+},
+{
+"t": "item",
+"name": "Amerika im Holzschnitt一本",
+"price": "六·○○",
+"date": "",
+"note": "",
+"md": "04-30"
+},
+{
+"t": "item",
+"name": "Passion一本",
+"price": "六·○○",
+"date": "",
+"note": "",
+"md": "04-30"
+},
+{
+"t": "item",
+"name": "Der Dom一本",
+"price": "六·○○",
+"date": "",
+"note": "",
+"md": "04-30"
+},
+{
+"t": "item",
+"name": "Der Persische Orden一本",
+"price": "八·○○",
+"date": "",
+"note": "",
+"md": "04-30"
+},
+{
+"t": "item",
+"name": "Das Werk Diego Riveras一本",
+"price": "四·五○",
+"date": "",
+"note": "",
+"md": "04-30"
+},
+{
+"t": "item",
+"name": "Die Kunst und die Gesellschaft一本",
+"price": "三二·○○",
+"date": "",
+"note": "",
+"md": "04-30"
+},
+{
+"t": "item",
+"name": "Das Schlosz der Wahrheit一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "04-30"
+},
+{
+"t": "item",
+"name": "Was Peteschens Freunde Erzahlen一本",
+"price": "一·五○",
+"date": "",
+"note": "",
+"md": "04-30"
+},
+{
+"t": "item",
+"name": "Volksbuch 1930一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "04-30"
+},
+{
+"t": "sub",
+"text": "六四二·○○○"
+},
+{
+"t": "item",
+"name": "昆蟲記（五）一本",
+"price": "二·五○",
+"date": "五月二日",
+"note": "",
+"md": "05-02"
+},
+{
+"t": "item",
+"name": "Buch der Lieder一本",
+"price": "",
+"date": "",
+"note": "學昭寄贈",
+"md": "05-02"
+},
+{
+"t": "item",
+"name": "Les Artistes du Livre二本",
+"price": "一三·○○",
+"date": "",
+"note": "",
+"md": "05-02"
+},
+{
+"t": "item",
+"name": "The Nineteen一本",
+"price": "七·○○",
+"date": "",
+"note": "",
+"md": "05-02"
+},
+{
+"t": "item",
+"name": "G.Grosz's Gezeichneten一本",
+"price": "五·○○",
+"date": "五月三日",
+"note": "",
+"md": "05-03"
+},
+{
+"t": "item",
+"name": "Neue Gesicht一本",
+"price": "五·○○",
+"date": "",
+"note": "",
+"md": "05-03"
+},
+{
+"t": "item",
+"name": "Hintergrund一帖十七枚",
+"price": "一·四○",
+"date": "",
+"note": "",
+"md": "05-03"
+},
+{
+"t": "item",
+"name": "Die Pioniere sind da一本",
+"price": "○·四○",
+"date": "",
+"note": "",
+"md": "05-03"
+},
+{
+"t": "item",
+"name": "Ein Blick in die Welt",
+"price": "○·八○",
+"date": "",
+"note": "",
+"md": "05-03"
+},
+{
+"t": "item",
+"name": "支那近代戢曲史一本",
+"price": "一二·〇〇",
+"date": "五月七日",
+"note": "",
+"md": "05-07"
+},
+{
+"t": "item",
+"name": "C.C.C.P.一本",
+"price": "二·四○",
+"date": "",
+"note": "",
+"md": "05-07"
+},
+{
+"t": "item",
+"name": "生物學講座第三輯六本",
+"price": "三·四○",
+"date": "五月十一日",
+"note": "",
+"md": "05-11"
+},
+{
+"t": "item",
+"name": "Der stille Don一本",
+"price": "五·四○",
+"date": "五月十三日",
+"note": "",
+"md": "05-13"
+},
+{
+"t": "item",
+"name": "Die Brusky一本",
+"price": "四·六○",
+"date": "",
+"note": "",
+"md": "05-13"
+},
+{
+"t": "item",
+"name": "プロ芸術教程（3）一本",
+"price": "一·七○",
+"date": "五月十四日",
+"note": "",
+"md": "05-14"
+},
+{
+"t": "item",
+"name": "芸術社會學一本",
+"price": "二·五○",
+"date": "",
+"note": "",
+"md": "05-14"
+},
+{
+"t": "item",
+"name": "Osvob.Don-Kixot一本",
+"price": "",
+"date": "五月十六日",
+"note": "靖華寄來",
+"md": "05-16"
+},
+{
+"t": "item",
+"name": "芸術學研究（2）一本",
+"price": "三·二○",
+"date": "五月十七日",
+"note": "",
+"md": "05-17"
+},
+{
+"t": "item",
+"name": "ロシア革命映畫一本",
+"price": "一·八○",
+"date": "五月十九日",
+"note": "",
+"md": "05-19"
+},
+{
+"t": "item",
+"name": "東亜考古學研究一本",
+"price": "一四·○○",
+"date": "",
+"note": "",
+"md": "05-19"
+},
+{
+"t": "item",
+"name": "生物學講座（4）七本",
+"price": "三·四○",
+"date": "",
+"note": "",
+"md": "05-19"
+},
+{
+"t": "item",
+"name": "千夜一夜（4）一本",
+"price": "二·六○",
+"date": "五月二十二日",
+"note": "",
+"md": "05-22"
+},
+{
+"t": "item",
+"name": "支那産“”ニ就イテ一本",
+"price": "一·七○",
+"date": "五月二十三日",
+"note": "",
+"md": "05-23"
+},
+{
+"t": "item",
+"name": "漢寫真集成（一）一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "05-23"
+},
+{
+"t": "item",
+"name": "食療本草の考察一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "05-23"
+},
+{
+"t": "item",
+"name": "人類協同史一本",
+"price": "三·二○",
+"date": "",
+"note": "",
+"md": "05-23"
+},
+{
+"t": "item",
+"name": "文學論一本",
+"price": "一·六○",
+"date": "",
+"note": "",
+"md": "05-23"
+},
+{
+"t": "item",
+"name": "新興芸術（七、八）一本",
+"price": "一·二○",
+"date": "五月二十五日",
+"note": "",
+"md": "05-25"
+},
+{
+"t": "item",
+"name": "千夜一夜（五）一本",
+"price": "三·○○",
+"date": "五月卅日",
+"note": "",
+"md": "05-30"
+},
+{
+"t": "item",
+"name": "世界美術全集（14）一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "05-30"
+},
+{
+"t": "item",
+"name": "ソ·ロ文学の展望一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "05-30"
+},
+{
+"t": "item",
+"name": "シュベイクの冒险（上）一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "05-30"
+},
+{
+"t": "item",
+"name": "沙上の足跡一本",
+"price": "三·六○",
+"date": "五月卅一日",
+"note": "",
+"md": "05-31"
+},
+{
+"t": "item",
+"name": "巡洋艦ザリヤー一本",
+"price": "一·四○",
+"date": "",
+"note": "",
+"md": "05-31"
+},
+{
+"t": "item",
+"name": "吼えろ支那一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "05-31"
+},
+{
+"t": "sub",
+"text": "一○八·○○"
+},
+{
+"t": "item",
+"name": "大学生の日記一本",
+"price": "一·八○",
+"date": "六月二日",
+"note": "",
+"md": "06-02"
+},
+{
+"t": "item",
+"name": "プロ美術の爲めに一本",
+"price": "二·六○",
+"date": "",
+"note": "",
+"md": "06-02"
+},
+{
+"t": "item",
+"name": "マルクス主義と法理学一本",
+"price": "一·八○",
+"date": "六月三日",
+"note": "",
+"md": "06-03"
+},
+{
+"t": "item",
+"name": "ジヤズ文學（一——四）四本",
+"price": "一二·○○",
+"date": "六月四日",
+"note": "",
+"md": "06-04"
+},
+{
+"t": "item",
+"name": "臺尼畫集一本",
+"price": "",
+"date": "",
+"note": "靖華寄來",
+"md": "06-04"
+},
+{
+"t": "item",
+"name": "洒落の精神分析一本",
+"price": "三·○○",
+"date": "六月六日",
+"note": "",
+"md": "06-06"
+},
+{
+"t": "item",
+"name": "Platon's Phaedo一本",
+"price": "二四·○○",
+"date": "六月十一日",
+"note": "",
+"md": "06-11"
+},
+{
+"t": "item",
+"name": "С.Чехонин畫集一本",
+"price": "",
+"date": "六月十三日",
+"note": "靖華寄來",
+"md": "06-13"
+},
+{
+"t": "item",
+"name": "А.Каплун畫冊一本",
+"price": "",
+"date": "",
+"note": "同上",
+"md": "06-13"
+},
+{
+"t": "item",
+"name": "書票の話一本",
+"price": "一○·○○",
+"date": "",
+"note": "",
+"md": "06-13"
+},
+{
+"t": "item",
+"name": "現代美學思潮一本",
+"price": "六·○○",
+"date": "六月十六日",
+"note": "",
+"md": "06-16"
+},
+{
+"t": "item",
+"name": "生物學講座（五）六本",
+"price": "三·八○",
+"date": "六月十七日",
+"note": "",
+"md": "06-17"
+},
+{
+"t": "item",
+"name": "世界美術全集（）一本",
+"price": "三·○○",
+"date": "六月二十日",
+"note": "",
+"md": "06-20"
+},
+{
+"t": "item",
+"name": "V.F.Komissarzhevskaia紀念冊一本",
+"price": "",
+"date": "六月二十八日",
+"note": "靖華寄來",
+"md": "06-28"
+},
+{
+"t": "item",
+"name": "東亜文明の黎明一本",
+"price": "四·○○",
+"date": "六月二十九日",
+"note": "",
+"md": "06-29"
+},
+{
+"t": "item",
+"name": "芸術とは何ぞや一本",
+"price": "一·六○",
+"date": "",
+"note": "",
+"md": "06-29"
+},
+{
+"t": "item",
+"name": "兒童剪紙畫二枚",
+"price": "二○·○○",
+"date": "六月三十日",
+"note": "",
+"md": "06-30"
+},
+{
+"t": "item",
+"name": "Deutscher Graphiker一本",
+"price": "一八·○○",
+"date": "",
+"note": "",
+"md": "06-30"
+},
+{
+"t": "item",
+"name": "Für Alle！一本",
+"price": "四·○○",
+"date": "",
+"note": "",
+"md": "06-30"
+},
+{
+"t": "sub",
+"text": "一一五·六○○"
+},
+{
+"t": "item",
+"name": "千夜一夜（六）一本",
+"price": "四·○○",
+"date": "七月二日",
+"note": "",
+"md": "07-02"
+},
+{
+"t": "item",
+"name": "自然科学と弁証法（下）一本",
+"price": "三·○○",
+"date": "七月五日",
+"note": "",
+"md": "07-05"
+},
+{
+"t": "item",
+"name": "インテリゲンチヤ一本",
+"price": "三·○○",
+"date": "七月七日",
+"note": "",
+"md": "07-07"
+},
+{
+"t": "item",
+"name": "太陽（木刻）一枚",
+"price": "三○·○○",
+"date": "七月十日",
+"note": "",
+"md": "07-10"
+},
+{
+"t": "item",
+"name": "戰地（木刻）一枚",
+"price": "一五·○○",
+"date": "",
+"note": "",
+"md": "07-10"
+},
+{
+"t": "item",
+"name": "作書之豫言者（木刻）一枚",
+"price": "三○·○○",
+"date": "",
+"note": "",
+"md": "07-10"
+},
+{
+"t": "item",
+"name": "蝶與鳥（著色石版）一枚",
+"price": "一○·○○",
+"date": "",
+"note": "",
+"md": "07-10"
+},
+{
+"t": "item",
+"name": "H.Robinska：Pioniere一本",
+"price": "二·○○",
+"date": "七月十一日",
+"note": "",
+"md": "07-11"
+},
+{
+"t": "item",
+"name": "Landschaften und Stimmungen一本",
+"price": "二·五○",
+"date": "",
+"note": "",
+"md": "07-11"
+},
+{
+"t": "item",
+"name": "Mit Pinsel und Schere一本",
+"price": "一·○○",
+"date": "七月十五日",
+"note": "",
+"md": "07-15"
+},
+{
+"t": "item",
+"name": "Ein Ruf ertönt一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "07-15"
+},
+{
+"t": "item",
+"name": "Ein Weberaufstand etc",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "07-15"
+},
+{
+"t": "item",
+"name": "Mutter und Kind一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "07-15"
+},
+{
+"t": "item",
+"name": "Käthe Kollwitz-Werk一本",
+"price": "一六·○○",
+"date": "",
+"note": "",
+"md": "07-15"
+},
+{
+"t": "item",
+"name": "Käthe Kollwitz Mappe一帖",
+"price": "八·○○",
+"date": "",
+"note": "",
+"md": "07-15"
+},
+{
+"t": "item",
+"name": "詩と詩論（七、八）二本",
+"price": "八·○○",
+"date": "七月十七日",
+"note": "",
+"md": "07-17"
+},
+{
+"t": "item",
+"name": "二九年度世界芸術寫真年鑑一本",
+"price": "六·○○",
+"date": "七月十八日",
+"note": "",
+"md": "07-18"
+},
+{
+"t": "item",
+"name": "生物學講座（六輯）七本一函",
+"price": "四·○○",
+"date": "七月十九日",
+"note": "",
+"md": "07-19"
+},
+{
+"t": "item",
+"name": "世界美術全集（十五）一本",
+"price": "三·○○",
+"date": "七月二十一日",
+"note": "",
+"md": "07-21"
+},
+{
+"t": "item",
+"name": "Dein Schwester五枚",
+"price": "七○·○○",
+"date": "",
+"note": "",
+"md": "07-21"
+},
+{
+"t": "item",
+"name": "R.M.Rilke's Briefe一本",
+"price": "",
+"date": "七月二十二日",
+"note": "學昭寄贈",
+"md": "07-22"
+},
+{
+"t": "item",
+"name": "歐洲文芸思潮史一本",
+"price": "四·四○",
+"date": "七月二十三日",
+"note": "",
+"md": "07-23"
+},
+{
+"t": "item",
+"name": "支那古明器泥象図説二本",
+"price": "三六·○○",
+"date": "七月二十八日",
+"note": "",
+"md": "07-28"
+},
+{
+"t": "item",
+"name": "Plunut Nekogda一本",
+"price": "",
+"date": "七月三十日",
+"note": "靖華寄來",
+"md": "07-30"
+},
+{
+"t": "item",
+"name": "Tri Sestri一本",
+"price": "",
+"date": "",
+"note": "同上",
+"md": "07-30"
+},
+{
+"t": "item",
+"name": "Ha Dhe一本",
+"price": "",
+"date": "",
+"note": "同上",
+"md": "07-30"
+},
+{
+"t": "sub",
+"text": "二六五·○○○"
+},
+{
+"t": "item",
+"name": "現代のフランス文学一本",
+"price": "三·○○",
+"date": "八月一日",
+"note": "",
+"md": "08-01"
+},
+{
+"t": "item",
+"name": "現代の独乙文学一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "08-01"
+},
+{
+"t": "item",
+"name": "超現实主義と絵畫一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "08-01"
+},
+{
+"t": "item",
+"name": "千夜一夜（7）一本",
+"price": "四·○○",
+"date": "",
+"note": "",
+"md": "08-01"
+},
+{
+"t": "item",
+"name": "Das Werk D.Riveras一本",
+"price": "六·○○",
+"date": "",
+"note": "",
+"md": "08-01"
+},
+{
+"t": "item",
+"name": "Volksbuch 1930一本",
+"price": "四·○○",
+"date": "",
+"note": "",
+"md": "08-01"
+},
+{
+"t": "item",
+"name": "歷史を捻ぢる一本",
+"price": "二·五○",
+"date": "八月二日",
+"note": "",
+"md": "08-02"
+},
+{
+"t": "item",
+"name": "Die polnische Kunst一本",
+"price": "八·五○",
+"date": "八月六日",
+"note": "",
+"md": "08-06"
+},
+{
+"t": "item",
+"name": "Des Antliz des Lebens一本",
+"price": "二·七○",
+"date": "",
+"note": "",
+"md": "08-06"
+},
+{
+"t": "item",
+"name": "Verschwörer u.Revolutionäre一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "08-06"
+},
+{
+"t": "item",
+"name": "Eine Woche一本",
+"price": "一·二○",
+"date": "",
+"note": "",
+"md": "08-06"
+},
+{
+"t": "item",
+"name": "Panzerzug 14—69一本",
+"price": "一·○○",
+"date": "",
+"note": "",
+"md": "08-06"
+},
+{
+"t": "item",
+"name": "ソヴェートロシア文学理論一本",
+"price": "三·二○",
+"date": "八月十四日",
+"note": "",
+"md": "08-14"
+},
+{
+"t": "item",
+"name": "生物學講座（7）六本",
+"price": "四·○○",
+"date": "八月十八日",
+"note": "",
+"md": "08-18"
+},
+{
+"t": "item",
+"name": "Wie Franz u.Grete nach Russland reisten一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "08-18"
+},
+{
+"t": "item",
+"name": "Hans-Ohne-Brot一本",
+"price": "一·○○",
+"date": "",
+"note": "",
+"md": "08-18"
+},
+{
+"t": "item",
+"name": "Roter Trommler 2—9八本",
+"price": "二·七○",
+"date": "",
+"note": "",
+"md": "08-18"
+},
+{
+"t": "item",
+"name": "Die Sonne一本",
+"price": "二五·○○",
+"date": "",
+"note": "",
+"md": "08-18"
+},
+{
+"t": "item",
+"name": "Mein Stundenbuch一本",
+"price": "三·五○",
+"date": "",
+"note": "",
+"md": "08-18"
+},
+{
+"t": "item",
+"name": "Мы，наши Друзья и н.Враги一本",
+"price": "一○·○○",
+"date": "八月十九日",
+"note": "",
+"md": "08-19"
+},
+{
+"t": "item",
+"name": "プロレタリア芸術教程（4）一本",
+"price": "二·○○",
+"date": "八月二十二日",
+"note": "",
+"md": "08-22"
+},
+{
+"t": "item",
+"name": "世界美術全集（34）一本",
+"price": "三·○○",
+"date": "八月二十三日",
+"note": "",
+"md": "08-23"
+},
+{
+"t": "item",
+"name": "芸術學研究（4）一本",
+"price": "四·○○",
+"date": "八月二十四日",
+"note": "",
+"md": "08-24"
+},
+{
+"t": "item",
+"name": "百衲本二十四史一部",
+"price": "豫約二七○·○○",
+"date": "八月二十六日",
+"note": "",
+"md": "08-26"
+},
+{
+"t": "item",
+"name": "千夜一夜（九）一本",
+"price": "四·○○",
+"date": "八月二十九日",
+"note": "",
+"md": "08-29"
+},
+{
+"t": "item",
+"name": "新洋畫研究一本",
+"price": "四·○○",
+"date": "八月三十日",
+"note": "",
+"md": "08-30"
+},
+{
+"t": "item",
+"name": "影宋本漢書三十二本",
+"price": "",
+"date": "八月三十一日",
+"note": "預付訖",
+"md": "08-31"
+},
+{
+"t": "sub",
+"text": "三七五·三○○"
+},
+{
+"t": "item",
+"name": "史的唯物論入門一本",
+"price": "二·六○",
+"date": "九月四日",
+"note": "",
+"md": "09-04"
+},
+{
+"t": "item",
+"name": "獨逸基礎語四○○○字一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "09-04"
+},
+{
+"t": "item",
+"name": "露西亜基礎語四千字一本",
+"price": "二·○○",
+"date": "九月六日",
+"note": "",
+"md": "09-06"
+},
+{
+"t": "item",
+"name": "アトリヱ（九月号）一本",
+"price": "二·三○",
+"date": "",
+"note": "",
+"md": "09-06"
+},
+{
+"t": "item",
+"name": "Октябрь一本",
+"price": "一·○○",
+"date": "九月十日",
+"note": "",
+"md": "09-10"
+},
+{
+"t": "item",
+"name": "Гравюра（2—4）三本",
+"price": "九·○○",
+"date": "",
+"note": "",
+"md": "09-10"
+},
+{
+"t": "item",
+"name": "戩的唯物論一本",
+"price": "二·○○",
+"date": "九月十二日",
+"note": "",
+"md": "09-12"
+},
+{
+"t": "item",
+"name": "コクトオ芸術論一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "09-12"
+},
+{
+"t": "item",
+"name": "ZEMENT插畫木刻十枚",
+"price": "一四一·三○",
+"date": "",
+"note": "",
+"md": "09-12"
+},
+{
+"t": "item",
+"name": "新洋畫研究（1）一本",
+"price": "四·○○",
+"date": "九月十三日",
+"note": "",
+"md": "09-13"
+},
+{
+"t": "item",
+"name": "悲盦墨十集十本",
+"price": "二七·二○",
+"date": "九月十四日",
+"note": "",
+"md": "09-14"
+},
+{
+"t": "item",
+"name": "吳倉石書畫冊一本",
+"price": "二·七○",
+"date": "",
+"note": "",
+"md": "09-14"
+},
+{
+"t": "item",
+"name": "重一本",
+"price": "三四·○○",
+"date": "九月十六日",
+"note": "",
+"md": "09-16"
+},
+{
+"t": "item",
+"name": "生物學講座（八）七本",
+"price": "四·○○",
+"date": "九月二十二日",
+"note": "",
+"md": "09-22"
+},
+{
+"t": "item",
+"name": "The 7th Man一本",
+"price": "一○·○○",
+"date": "",
+"note": "",
+"md": "09-22"
+},
+{
+"t": "item",
+"name": "Mynoun：G.Grosz一本",
+"price": "三·○○",
+"date": "九月二十三日",
+"note": "",
+"md": "09-23"
+},
+{
+"t": "item",
+"name": "Karl Thylmann's Holzschnitte一本",
+"price": "二·四○",
+"date": "",
+"note": "",
+"md": "09-23"
+},
+{
+"t": "item",
+"name": "Kinder der Strasse一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "09-23"
+},
+{
+"t": "item",
+"name": "“Mein Milljoh”一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "09-23"
+},
+{
+"t": "item",
+"name": "W.Klemm：Das Tierbuch一本",
+"price": "四·八○",
+"date": "",
+"note": "",
+"md": "09-23"
+},
+{
+"t": "item",
+"name": "新フランス文学一本",
+"price": "五·○○",
+"date": "九月二十四日",
+"note": "",
+"md": "09-24"
+},
+{
+"t": "item",
+"name": "世界美術全集（35）一本",
+"price": "四·○○",
+"date": "九月二十六日",
+"note": "",
+"md": "09-26"
+},
+{
+"t": "item",
+"name": "Gore ot Uma一本",
+"price": "一○·○○",
+"date": "九月十[三十]日",
+"note": "",
+"md": "09-30",
+"fixed": true
+},
+{
+"t": "sub",
+"text": "二八二·三○○"
+},
+{
+"t": "item",
+"name": "千夜一夜（八）一本",
+"price": "四·○○",
+"date": "十月四日",
+"note": "",
+"md": "10-04"
+},
+{
+"t": "item",
+"name": "抒情カツト図案集一本",
+"price": "三·八○",
+"date": "",
+"note": "",
+"md": "10-04"
+},
+{
+"t": "item",
+"name": "Briefe an Gorki一本",
+"price": "一·五○",
+"date": "十月七日",
+"note": "",
+"md": "10-07"
+},
+{
+"t": "item",
+"name": "George Grosz一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "10-07"
+},
+{
+"t": "item",
+"name": "BC 4ü一本",
+"price": "三·五○",
+"date": "",
+"note": "",
+"md": "10-07"
+},
+{
+"t": "item",
+"name": "Reineke Fuchs一本",
+"price": "四·○○",
+"date": "",
+"note": "",
+"md": "10-07"
+},
+{
+"t": "item",
+"name": "機械論と唯物論一本",
+"price": "二·○○",
+"date": "十月八日",
+"note": "",
+"md": "10-08"
+},
+{
+"t": "item",
+"name": "Einblick in Kunst一本",
+"price": "",
+"date": "十月九日",
+"note": "方仁寄來",
+"md": "10-09"
+},
+{
+"t": "item",
+"name": "深川永代涼之図一枚",
+"price": "",
+"date": "",
+"note": "內山贈",
+"md": "10-09"
+},
+{
+"t": "item",
+"name": "詩と詩論（九）一本",
+"price": "三·○○",
+"date": "十月十一日",
+"note": "",
+"md": "10-11"
+},
+{
+"t": "item",
+"name": "Das Bein der Tiennette一本",
+"price": "三·二○",
+"date": "十月十三日",
+"note": "",
+"md": "10-13"
+},
+{
+"t": "item",
+"name": "Bilder Galerie zur Russ.Lit.一本",
+"price": "四·○○",
+"date": "十月十五日",
+"note": "",
+"md": "10-15"
+},
+{
+"t": "item",
+"name": "The New Woodcut一本",
+"price": "七·四○",
+"date": "十月十八日",
+"note": "",
+"md": "10-18"
+},
+{
+"t": "item",
+"name": "生物學講座（九）一函八本",
+"price": "四·○○",
+"date": "",
+"note": "",
+"md": "10-18"
+},
+{
+"t": "item",
+"name": "俄國古今文人畫象十七幅",
+"price": "",
+"date": "",
+"note": "靖華寄來",
+"md": "10-18"
+},
+{
+"t": "item",
+"name": "Van Gogh-Mappe一帖十五幅",
+"price": "",
+"date": "十月十九日",
+"note": "詩荃寄來",
+"md": "10-19"
+},
+{
+"t": "child",
+"text": "Die Wandrungen Gottes 同上"
+},
+{
+"t": "item",
+"name": "芸術社会学の方法論一本",
+"price": "一·二○",
+"date": "十月二十二日",
+"note": "",
+"md": "10-22"
+},
+{
+"t": "item",
+"name": "造型美術概論一本",
+"price": "五·六○",
+"date": "",
+"note": "",
+"md": "10-22"
+},
+{
+"t": "item",
+"name": "川柳漫畫全集（十一）一本",
+"price": "二·二○",
+"date": "十月二十四日",
+"note": "",
+"md": "10-24"
+},
+{
+"t": "item",
+"name": "いのちの洗濯一本",
+"price": "三·五○",
+"date": "",
+"note": "",
+"md": "10-24"
+},
+{
+"t": "item",
+"name": "文学革命の前哨一本",
+"price": "二·四○",
+"date": "十月二十五日",
+"note": "",
+"md": "10-25"
+},
+{
+"t": "item",
+"name": "機械と芸術革命一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "10-25"
+},
+{
+"t": "item",
+"name": "F.Masereel's Bilder-Romane六本",
+"price": "二○·○○",
+"date": "十月二十八日",
+"note": "",
+"md": "10-28"
+},
+{
+"t": "item",
+"name": "同C.Stirnhiem's Chronik插畫一本",
+"price": "四二·○○",
+"date": "",
+"note": "",
+"md": "10-28"
+},
+{
+"t": "item",
+"name": "同O.Wilde's The Ballad of Reading Gaol插畫一本",
+"price": "三七·○○",
+"date": "",
+"note": "",
+"md": "10-28"
+},
+{
+"t": "item",
+"name": "同插畫C.Philippe's Der alte Perdrix一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "10-28"
+},
+{
+"t": "item",
+"name": "同Gesichter und Fratzen一本",
+"price": "二○·○○",
+"date": "",
+"note": "",
+"md": "10-28"
+},
+{
+"t": "item",
+"name": "W.Geiger：Tolstoi's Kreutzersonata插畫一帖十三枚",
+"price": "四七·○○",
+"date": "",
+"note": "",
+"md": "10-28"
+},
+{
+"t": "item",
+"name": "Maler Daumier（Nachtrag）一本",
+"price": "一九·○○",
+"date": "",
+"note": "",
+"md": "10-28"
+},
+{
+"t": "item",
+"name": "天産鈉化合物の研究（其一）一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "10-28"
+},
+{
+"t": "item",
+"name": "漢寫真集成（第二輯）一本",
+"price": "二·六○",
+"date": "",
+"note": "",
+"md": "10-28"
+},
+{
+"t": "item",
+"name": "中國文字之原始及其構造二本",
+"price": "一·六○",
+"date": "",
+"note": "",
+"md": "10-28"
+},
+{
+"t": "item",
+"name": "世界美術全集（卅六）一本",
+"price": "三·○○",
+"date": "十月三十日",
+"note": "",
+"md": "10-30"
+},
+{
+"t": "item",
+"name": "Die Jagd nach Zaren一本",
+"price": "○·六○",
+"date": "",
+"note": "",
+"md": "10-30"
+},
+{
+"t": "item",
+"name": "Das Attentat auf den Zaren一本",
+"price": "一·○○",
+"date": "",
+"note": "",
+"md": "10-30"
+},
+{
+"t": "item",
+"name": "千夜一夜（十）一本",
+"price": "三·八○○",
+"date": "十月卅一日",
+"note": "",
+"md": "10-31"
+},
+{
+"t": "sub",
+"text": "二六七·五○○"
+},
+{
+"t": "item",
+"name": "über alles die Liebe一本",
+"price": "七·二○",
+"date": "十一月十日",
+"note": "",
+"md": "11-10"
+},
+{
+"t": "item",
+"name": "Das Teufelische in der Kunst",
+"price": "一·八○",
+"date": "",
+"note": "",
+"md": "11-10"
+},
+{
+"t": "item",
+"name": "美術史の根本問題一本",
+"price": "四·八○",
+"date": "",
+"note": "",
+"md": "11-10"
+},
+{
+"t": "item",
+"name": "新しき芸術の獲得一本",
+"price": "五·二○",
+"date": "",
+"note": "",
+"md": "11-10"
+},
+{
+"t": "item",
+"name": "ボローヂン脱出記一本",
+"price": "二·○○",
+"date": "十一月十一日",
+"note": "",
+"md": "11-11"
+},
+{
+"t": "item",
+"name": "川柳漫畫全集（5）一本",
+"price": "二·二○",
+"date": "十一月十三日",
+"note": "",
+"md": "11-13"
+},
+{
+"t": "item",
+"name": "南陽漢畫象集一本",
+"price": "二·四○",
+"date": "十一月十五日",
+"note": "",
+"md": "11-15"
+},
+{
+"t": "item",
+"name": "生物學講座（十）六本",
+"price": "四·○○",
+"date": "",
+"note": "",
+"md": "11-15"
+},
+{
+"t": "item",
+"name": "ドレフユス事件一本",
+"price": "二·五○",
+"date": "十一月十六日",
+"note": "",
+"md": "11-16"
+},
+{
+"t": "item",
+"name": "浮世絵名作集（第二回）第一輯二枚",
+"price": "一四·○○",
+"date": "十一月十九日",
+"note": "",
+"md": "11-19"
+},
+{
+"t": "item",
+"name": "同上第二輯二枚",
+"price": "一四·○○",
+"date": "",
+"note": "",
+"md": "11-19"
+},
+{
+"t": "item",
+"name": "Der Maler Daumier一本",
+"price": "六六·五○",
+"date": "十一月二十日",
+"note": "",
+"md": "11-20"
+},
+{
+"t": "item",
+"name": "世界美術全集（別卷十五）一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "11-20"
+},
+{
+"t": "item",
+"name": "マチス以後一本",
+"price": "七·六○",
+"date": "",
+"note": "",
+"md": "11-20"
+},
+{
+"t": "item",
+"name": "芸術論一本",
+"price": "一·八○",
+"date": "十一月二十一日",
+"note": "",
+"md": "11-21"
+},
+{
+"t": "item",
+"name": "浮世絵名作集第三輯二枚",
+"price": "一四·○○",
+"date": "十一月二十五日",
+"note": "",
+"md": "11-25"
+},
+{
+"t": "item",
+"name": "The New Woodcut一本",
+"price": "七·五○",
+"date": "十一月二十七日",
+"note": "",
+"md": "11-27"
+},
+{
+"t": "item",
+"name": "芸術學研究（4）一本",
+"price": "四·○○",
+"date": "",
+"note": "",
+"md": "11-27"
+},
+{
+"t": "item",
+"name": "詩と詩論（特辑别册）一本",
+"price": "四·○○",
+"date": "",
+"note": "",
+"md": "11-27"
+},
+{
+"t": "item",
+"name": "機械と芸術の交流一本",
+"price": "五·○○",
+"date": "",
+"note": "",
+"md": "11-27"
+},
+{
+"t": "item",
+"name": "ヒスラーリ一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "11-27"
+},
+{
+"t": "item",
+"name": "楽浪（特製本）一本",
+"price": "九○·○○",
+"date": "十一月二十八日",
+"note": "",
+"md": "11-28"
+},
+{
+"t": "sub",
+"text": "二二六·三○○"
+},
+{
+"t": "item",
+"name": "Abrechnung Folget一本",
+"price": "二·○○",
+"date": "十二月二日",
+"note": "",
+"md": "12-02"
+},
+{
+"t": "item",
+"name": "Die Kunst ist in Gefahr",
+"price": "○·七五○",
+"date": "",
+"note": "",
+"md": "12-02"
+},
+{
+"t": "item",
+"name": "China-Reise一本",
+"price": "三·七○○",
+"date": "",
+"note": "",
+"md": "12-02"
+},
+{
+"t": "item",
+"name": "Erinnerungen an Lenin",
+"price": "一·三○",
+"date": "",
+"note": "",
+"md": "12-02"
+},
+{
+"t": "item",
+"name": "Geschichte der Weltliteratur一本",
+"price": "七·六○",
+"date": "",
+"note": "",
+"md": "12-02"
+},
+{
+"t": "item",
+"name": "Wesen u.Veränderung der Formen一本",
+"price": "七·六○",
+"date": "",
+"note": "",
+"md": "12-02"
+},
+{
+"t": "item",
+"name": "Geschichten aus Odessa一本",
+"price": "二·八五○",
+"date": "",
+"note": "",
+"md": "12-02"
+},
+{
+"t": "item",
+"name": "千夜一夜（十一）一本",
+"price": "三·○○",
+"date": "",
+"note": "",
+"md": "12-02"
+},
+{
+"t": "item",
+"name": "世界美術全集（別冊三）一本",
+"price": "三·二○",
+"date": "",
+"note": "",
+"md": "12-02"
+},
+{
+"t": "item",
+"name": "レーニンと芸術一本",
+"price": "一·五○",
+"date": "十二月三日",
+"note": "",
+"md": "12-03"
+},
+{
+"t": "item",
+"name": "川柳漫畫全集（5）一本",
+"price": "二·二○",
+"date": "十二月五日",
+"note": "",
+"md": "12-05"
+},
+{
+"t": "item",
+"name": "泰西名家傑作選集一本",
+"price": "三·○○",
+"date": "十二月十一日",
+"note": "",
+"md": "12-11"
+},
+{
+"t": "item",
+"name": "Die Schaffenden（VI Jahrgang）四帖二十枚",
+"price": "七八·○○",
+"date": "十二月十二日",
+"note": "",
+"md": "12-12"
+},
+{
+"t": "item",
+"name": "Kulturgeschichte des Prolet.（Vol.I）一本",
+"price": "一七·○○",
+"date": "",
+"note": "",
+"md": "12-12"
+},
+{
+"t": "item",
+"name": "生物學講座（十一回）一函八本",
+"price": "四·○○",
+"date": "十二月十六日",
+"note": "",
+"md": "12-16"
+},
+{
+"t": "item",
+"name": "浮世絵大成（四）一本",
+"price": "三·六○",
+"date": "十二月十八日",
+"note": "",
+"md": "12-18"
+},
+{
+"t": "item",
+"name": "浮世絵版畫名作集（四）一帖二枚",
+"price": "一五·○○",
+"date": "十二月二十二日",
+"note": "",
+"md": "12-22"
+},
+{
+"t": "item",
+"name": "ヱゲレスイロハ一本",
+"price": "二·五○",
+"date": "",
+"note": "",
+"md": "12-22"
+},
+{
+"t": "item",
+"name": "昆蟲記（七）一本",
+"price": "二·○○",
+"date": "十二月二十三日",
+"note": "",
+"md": "12-23"
+},
+{
+"t": "item",
+"name": "昆蟲記（八）一本",
+"price": "二·○○",
+"date": "",
+"note": "",
+"md": "12-23"
+},
+{
+"t": "item",
+"name": "新シキ者ト古キ者一本",
+"price": "一·六○",
+"date": "",
+"note": "",
+"md": "12-23"
+},
+{
+"t": "item",
+"name": "工場細胞一本",
+"price": "二·四○",
+"date": "",
+"note": "",
+"md": "12-23"
+},
+{
+"t": "item",
+"name": "生物學講座（十二）一函六本",
+"price": "四·○○",
+"date": "十二月三十日",
+"note": "",
+"md": "12-30"
+},
+{
+"t": "item",
+"name": "千夜一夜（十二）一本",
+"price": "三·○○",
+"date": "十二月三十一日",
+"note": "",
+"md": "12-31"
+},
+{
+"t": "item",
+"name": "世界美術全集（別卷7）一本",
+"price": "三·二○",
+"date": "",
+"note": "",
+"md": "12-31"
+},
+{
+"t": "item",
+"name": "川柳漫畫全集（九）一本",
+"price": "二·二○",
+"date": "",
+"note": "",
+"md": "12-31"
+},
+{
+"t": "item",
+"name": "浮世絵大成（十）一本",
+"price": "三·六○",
+"date": "",
+"note": "",
+"md": "12-31"
+},
+{
+"t": "item",
+"name": "歐洲文學窵達史一本",
+"price": "三·四○",
+"date": "",
+"note": "",
+"md": "12-31"
+},
+{
+"t": "sub",
+"text": "一九一·二○○"
+},
+{
+"t": "foot",
+"text": "總計二四○四·五○○，"
+},
+{
+"t": "foot",
+"text": "平勻每月用泉二○○·三七五○○○。"
+}
+]
+}
