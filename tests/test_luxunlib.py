@@ -24,6 +24,12 @@ class LuxunlibTest(unittest.TestCase):
         self.assertIn(dt.date(1936, 10, 18), self.no)
         self.assertNotIn(dt.date(1936, 10, 19), self.no)
 
+    def test_1913(self):
+        y = luxunlib.year_1913()
+        self.assertTrue(y[1][0]["url"].endswith("/4121/"))
+        self.assertTrue(y[12][-1]["url"].endswith("/4485/"))
+        self.assertEqual(sum(len(v) for v in y.values()), 365)
+
 
 if __name__ == "__main__":
     unittest.main()

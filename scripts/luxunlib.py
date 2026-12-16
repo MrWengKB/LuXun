@@ -26,3 +26,17 @@ def by_year():
         res.setdefault(d.year, {}).setdefault(d.month, []).append(
             {"day": d.day, "date": d.isoformat(), "url": f"{BASE}{n}/", "note": note})
     return res
+
+
+# 1913 年全年：1913-01-01 = 4121，12-31 = 4485（365 日，逐日加 1）
+Y1913_START_NO = 4121
+
+
+def year_1913():
+    res, d = {}, dt.date(1913, 1, 1)
+    while d.year == 1913:
+        n = Y1913_START_NO + (d - dt.date(1913, 1, 1)).days
+        res.setdefault(d.month, []).append(
+            {"day": d.day, "date": d.isoformat(), "url": f"{BASE}{n}/", "note": ""})
+        d += dt.timedelta(1)
+    return res
