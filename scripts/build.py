@@ -203,6 +203,15 @@ def validate_works(works, collections):
             err(f"作品 {wid} 所屬集不存在：{w.get('collection')!r}")
 
 
+LUXUNLIB_DIARY = "https://luxunlib.com/diary/"
+# 日記缺漏：正在解析掃描中，將陸續補入。1922 年為原稿已佚，維持許壽裳摘錄斷片說明。
+SCANNING = {
+    1913: "1913 年（癸丑）日記正文尚未錄入",
+    1916: "1916 年 4 月 13 日至 30 日尚未錄入",
+    **{y: f"{y} 年日記正文尚未錄入" for y in range(1932, 1937)},
+}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
@@ -318,10 +327,11 @@ def main():
             months[int(d["date"][5:7])].append(d)
         yi = year_meta(y)
         site.render("diary_year.html", f"diary/{y}.html", y=y, ym=yi, months=dict(sorted(months.items())),
-                    meta=diary[y].get("meta", {}), nd=len(diary[y]["days"]),
+                    meta=diary[y].get("meta", {}), nd=len(diary[y]["days"]), scanning=SCANNING.get(y), lib_url=LUXUNLIB_DIARY,
                     prev=y - 1 if y - 1 in diary_years else None, next=y + 1 if y + 1 in diary_years else None)
     site.render("diary_index.html", "diary/index.html", diary_years=diary_years,
-                dcounts={y: len(diary[y]["days"]) for y in diary_years}, dmeta={y: diary[y].get("meta", {}) for y in diary_years})
+                dcounts={y: len(diary[y]["days"]) for y in diary_years}, dmeta={y: diary[y].get("meta", {}) for y in diary_years},
+                scanning=SCANNING, lib_url=LUXUNLIB_DIARY)
 
     # 首頁、關於
     site.render("index.html", "index.html", all_years=all_years, counts=counts,

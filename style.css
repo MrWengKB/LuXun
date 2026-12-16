@@ -163,6 +163,7 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
 .text p { margin: .6em 0; text-indent: 2em; }
 .text h2, .text h3 { margin: 1.2em 0 .5em; }
 .conv { font-size: .85em; color: #555; }
+.scan-note a { text-decoration: underline; }
 .draft-note { background:#f5f5f5; border-left:4px solid #000; padding:.6em 1em; text-indent:0 !important; }
 .pgno { color:#666; font-size:.8em; margin-right:.3em; }
 .diary-day { margin: .5em 0; padding-left: 4.5em; text-indent: -4.5em; }
