@@ -41,3 +41,15 @@ def year_1913():
 # 1916-04-13 至 04-30 已錄入正文（原 5319–5336），不再列外部連結。
 def y1916_gap():
     return {}
+
+
+# 1922 年條目已全部錄入正文，不再列外部連結。
+Y1922 = {}
+
+
+def y1922():
+    res = {}
+    for (m, d), n in sorted(Y1922.items()):
+        res.setdefault(m, []).append(
+            {"day": d, "date": f"1922-{m:02d}-{d:02d}", "url": f"{BASE}{n}/", "note": ""})
+    return res
