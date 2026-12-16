@@ -333,3 +333,13 @@ em.pick { font-style: normal; text-emphasis: filled dot; text-emphasis-position:
 .ym-grid .off { color: #aaa; background: #f6f6f6; cursor: default; }
 .ym-grid a:hover, .ym-grid a:focus-visible { background: var(--paper-2); border-color: var(--red); }
 .diary-years .ym-all { display: block; margin-top: .5rem; padding: .4rem 0; border: 0; text-align: center; font-size: .85rem; }
+
+/* 年譜頁「說明」摺疊 */
+.year-about { margin: .6rem 0 1rem; font-size: .9rem; color: var(--ink-2); }
+.year-about > summary { display: inline-block; cursor: pointer; padding: .35rem .8rem; min-height: 2.25rem; line-height: 1.5rem; border: 1px solid var(--ink-2); border-radius: 999px; background: var(--paper-2); list-style: none; }
+.year-about > summary::-webkit-details-marker { display: none; }
+.year-about > summary::before { content: "ⓘ "; }
+.year-about > summary:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.year-about[open] > summary { background: transparent; }
+.year-about .about-body { margin-top: .6rem; padding: .2rem .9rem; border-left: 3px solid var(--red); background: var(--paper-2); }
+.year-about .about-body p { margin: .5rem 0; }
