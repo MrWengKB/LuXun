@@ -343,3 +343,9 @@ em.pick { font-style: normal; text-emphasis: filled dot; text-emphasis-position:
 .year-about[open] > summary { background: transparent; }
 .year-about .about-body { margin-top: .6rem; padding: .2rem .9rem; border-left: 3px solid var(--red); background: var(--paper-2); }
 .year-about .about-body p { margin: .5rem 0; }
+
+/* 魯迅小傳 */
+.xiaozhuan h2 { margin-top: 2rem; }
+.xiaozhuan h3 { margin-top: 1.4rem; }
+.xiaozhuan blockquote { margin: 1em 2em; color: var(--ink-2); }
+.xiaozhuan .source { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
