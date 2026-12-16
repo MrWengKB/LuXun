@@ -30967,5 +30967,5720 @@
    "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
    "url": "https://www.xuges.com/xdmj/luxun/xin/0338.htm"
   }
+ },
+ {
+  "id": "shuxin-1331",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 342,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-01-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1331.htm"
+  }
+ },
+ {
+  "id": "shuxin-0339",
+  "title": "致曹靖華",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 343,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-01-08",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0339.htm"
+  }
+ },
+ {
+  "id": "shuxin-1332",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 344,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-01-16",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1332.htm"
+  }
+ },
+ {
+  "id": "shuxin-0340",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 345,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-02-22",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0340.htm"
+  }
+ },
+ {
+  "id": "shuxin-0341",
+  "title": "致李秉中",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 346,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-02-29",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李秉中",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0341.htm"
+  }
+ },
+ {
+  "id": "shuxin-0342",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 347,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-03-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0342.htm"
+  }
+ },
+ {
+  "id": "shuxin-0343",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 348,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-03-15",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0343.htm"
+  }
+ },
+ {
+  "id": "shuxin-0344",
+  "title": "致開明書店",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 349,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-03-16",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "開明書店",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0344.htm"
+  }
+ },
+ {
+  "id": "shuxin-0345",
+  "title": "致母親",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 350,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-03-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "母親",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0345.htm"
+  }
+ },
+ {
+  "id": "shuxin-0346",
+  "title": "致李秉中",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 351,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-03-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李秉中",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0346.htm"
+  }
+ },
+ {
+  "id": "shuxin-0347",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 352,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-03-22",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0347.htm"
+  }
+ },
+ {
+  "id": "shuxin-0348",
+  "title": "致許欽文",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 353,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-03-28",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許欽文",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0348.htm"
+  }
+ },
+ {
+  "id": "shuxin-0349",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 354,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-04-06",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0349.htm"
+  }
+ },
+ {
+  "id": "shuxin-0350",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 355,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-04-11",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0350.htm"
+  }
+ },
+ {
+  "id": "shuxin-0351",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 356,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-04-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0351.htm"
+  }
+ },
+ {
+  "id": "shuxin-1333",
+  "title": "致內山完造",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 357,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-04-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "內山完造",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1333.htm"
+  }
+ },
+ {
+  "id": "shuxin-0352",
+  "title": "致曹靖華",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 358,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-04-23",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0352.htm"
+  }
+ },
+ {
+  "id": "shuxin-0353",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 359,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-04-23",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0353.htm"
+  }
+ },
+ {
+  "id": "shuxin-0354",
+  "title": "致李霽野",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 360,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-04-23",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李霽野",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0354.htm"
+  }
+ },
+ {
+  "id": "shuxin-0355",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 361,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-04-24",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0355.htm"
+  }
+ },
+ {
+  "id": "shuxin-1334",
+  "title": "致內山完造",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 362,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-04-27",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "內山完造",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1334.htm"
+  }
+ },
+ {
+  "id": "shuxin-0356",
+  "title": "致李秉中",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 363,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-05-03",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李秉中",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0356.htm"
+  }
+ },
+ {
+  "id": "shuxin-1335",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 364,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-05-09",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1335.htm"
+  }
+ },
+ {
+  "id": "shuxin-1336",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 365,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-05-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1336.htm"
+  }
+ },
+ {
+  "id": "shuxin-0357",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 366,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-05-14",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0357.htm"
+  }
+ },
+ {
+  "id": "shuxin-0358",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 367,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-05-14",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0358.htm"
+  }
+ },
+ {
+  "id": "shuxin-1337",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 368,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-05-22",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1337.htm"
+  }
+ },
+ {
+  "id": "shuxin-1338",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 369,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-05-31",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1338.htm"
+  }
+ },
+ {
+  "id": "shuxin-1339",
+  "title": "致高良富子",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 370,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-06-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "高良富子",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1339.htm"
+  }
+ },
+ {
+  "id": "shuxin-0359",
+  "title": "致李秉中",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 371,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-06-04",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李秉中",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0359.htm"
+  }
+ },
+ {
+  "id": "shuxin-0360",
+  "title": "致李霽野",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 372,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-06-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李霽野",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0360.htm"
+  }
+ },
+ {
+  "id": "shuxin-0361",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 373,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-06-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0361.htm"
+  }
+ },
+ {
+  "id": "shuxin-0362",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 374,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-06-18",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0362.htm"
+  }
+ },
+ {
+  "id": "shuxin-0363",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 375,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-06-18",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0363.htm"
+  }
+ },
+ {
+  "id": "shuxin-0364",
+  "title": "致曹靖華",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 376,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-06-24",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0364.htm"
+  }
+ },
+ {
+  "id": "shuxin-0365",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 377,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-06-26",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0365.htm"
+  }
+ },
+ {
+  "id": "shuxin-1340",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 378,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-06-28",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1340.htm"
+  }
+ },
+ {
+  "id": "shuxin-0366",
+  "title": "致母親",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 379,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-07-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "母親",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0366.htm"
+  }
+ },
+ {
+  "id": "shuxin-0367",
+  "title": "致李霽野",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 380,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-07-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李霽野",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0367.htm"
+  }
+ },
+ {
+  "id": "shuxin-0368",
+  "title": "致曹靖華",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 381,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-07-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0368.htm"
+  }
+ },
+ {
+  "id": "shuxin-1341",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 382,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-07-18",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1341.htm"
+  }
+ },
+ {
+  "id": "shuxin-0369",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 383,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-08-01",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0369.htm"
+  }
+ },
+ {
+  "id": "shuxin-0370",
+  "title": "致李霽野、臺靜農、韋叢蕪",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 384,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-08-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李霽野、臺靜農、韋叢蕪",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0370.htm"
+  }
+ },
+ {
+  "id": "shuxin-1342",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 385,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-08-09",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1342.htm"
+  }
+ },
+ {
+  "id": "shuxin-0371",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 386,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-08-12",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0371.htm"
+  }
+ },
+ {
+  "id": "shuxin-0372",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 387,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-08-15",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0372.htm"
+  }
+ },
+ {
+  "id": "shuxin-0373",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 388,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-08-15",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0373.htm"
+  }
+ },
+ {
+  "id": "shuxin-0375",
+  "title": "致杜海生",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 389,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-08-17",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "杜海生",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0375.htm"
+  }
+ },
+ {
+  "id": "shuxin-0374",
+  "title": "致許壽裳（1）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 390,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-08-17",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0374.htm"
+  }
+ },
+ {
+  "id": "shuxin-0376",
+  "title": "致許壽裳（2）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 391,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-08-17",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0376.htm"
+  }
+ },
+ {
+  "id": "shuxin-0377",
+  "title": "致曹靖華",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 392,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-09-11",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0377.htm"
+  }
+ },
+ {
+  "id": "shuxin-0378",
+  "title": "致蕭三",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 393,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-09-11",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "蕭三",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0378.htm"
+  }
+ },
+ {
+  "id": "shuxin-0379",
+  "title": "致鄭伯奇",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 394,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-09-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭伯奇",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0379.htm"
+  }
+ },
+ {
+  "id": "shuxin-0380",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 395,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-09-28",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0380.htm"
+  }
+ },
+ {
+  "id": "shuxin-0381",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 396,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-09-28",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0381.htm"
+  }
+ },
+ {
+  "id": "shuxin-0382",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 397,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-10-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0382.htm"
+  }
+ },
+ {
+  "id": "shuxin-1343",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 398,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-10-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1343.htm"
+  }
+ },
+ {
+  "id": "shuxin-0383",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 399,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-10-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0383.htm"
+  }
+ },
+ {
+  "id": "shuxin-0384",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 400,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-10-25",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0384.htm"
+  }
+ },
+ {
+  "id": "shuxin-0385",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 401,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-03",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0385.htm"
+  }
+ },
+ {
+  "id": "shuxin-0386",
+  "title": "致鄭伯奇",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 402,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-06",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭伯奇",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0386.htm"
+  }
+ },
+ {
+  "id": "shuxin-1344",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 403,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-07",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1344.htm"
+  }
+ },
+ {
+  "id": "shuxin-1345",
+  "title": "致山本初枝",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 404,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-07",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "山本初枝",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1345.htm"
+  }
+ },
+ {
+  "id": "shuxin-1346",
+  "title": "致內山完造",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 405,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "內山完造",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1346.htm"
+  }
+ },
+ {
+  "id": "shuxin-0387",
+  "title": "致許廣平（1）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 406,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許廣平",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0387.htm"
+  }
+ },
+ {
+  "id": "shuxin-0388",
+  "title": "致許廣平（2）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 407,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許廣平",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0388.htm"
+  }
+ },
+ {
+  "id": "shuxin-0389",
+  "title": "致許廣平",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 408,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-15",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許廣平",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0389.htm"
+  }
+ },
+ {
+  "id": "shuxin-0390",
+  "title": "致許廣平（1）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 409,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許廣平",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0390.htm"
+  }
+ },
+ {
+  "id": "shuxin-0391",
+  "title": "致許廣平（2）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 410,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許廣平",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0391.htm"
+  }
+ },
+ {
+  "id": "shuxin-0392",
+  "title": "致許廣平",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 411,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-23",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許廣平",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0392.htm"
+  }
+ },
+ {
+  "id": "shuxin-0393",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 412,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-26",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0393.htm"
+  }
+ },
+ {
+  "id": "shuxin-0394",
+  "title": "致許廣平",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 413,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-26",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許廣平",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0394.htm"
+  }
+ },
+ {
+  "id": "shuxin-0395",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 414,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-11-30",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0395.htm"
+  }
+ },
+ {
+  "id": "shuxin-0396",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 415,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-12-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0396.htm"
+  }
+ },
+ {
+  "id": "shuxin-0397",
+  "title": "致曹靖華",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 416,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-12-12",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0397.htm"
+  }
+ },
+ {
+  "id": "shuxin-0398",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 417,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-12-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0398.htm"
+  }
+ },
+ {
+  "id": "shuxin-1347",
+  "title": "致山本初枝",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 418,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-12-15",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "山本初枝",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1347.htm"
+  }
+ },
+ {
+  "id": "shuxin-1348",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 419,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-12-19",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1348.htm"
+  }
+ },
+ {
+  "id": "shuxin-0399",
+  "title": "致王志之",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 420,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-12-21",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "王志之",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0399.htm"
+  }
+ },
+ {
+  "id": "shuxin-0400",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 421,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-12-23",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0400.htm"
+  }
+ },
+ {
+  "id": "shuxin-0401",
+  "title": "致張冰醒",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 422,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-12-26",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "張冰醒",
+  "group": "1932年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0401.htm"
+  }
+ },
+ {
+  "id": "shuxin-0402",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 423,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-01-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0402.htm"
+  }
+ },
+ {
+  "id": "shuxin-0403",
+  "title": "致趙家璧",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 424,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-01-08",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "趙家璧",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0403.htm"
+  }
+ },
+ {
+  "id": "shuxin-0404",
+  "title": "致王志之",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 425,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-01-09",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "王志之",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0404.htm"
+  }
+ },
+ {
+  "id": "shuxin-0405",
+  "title": "致郁達夫",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 426,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-01-10",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "郁達夫",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0405.htm"
+  }
+ },
+ {
+  "id": "shuxin-0406",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 427,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-01-15",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0406.htm"
+  }
+ },
+ {
+  "id": "shuxin-0407",
+  "title": "致趙家璧",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 428,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-01-16",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "趙家璧",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0407.htm"
+  }
+ },
+ {
+  "id": "shuxin-0408",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 429,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-01-19",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0408.htm"
+  }
+ },
+ {
+  "id": "shuxin-0409",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 430,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-01-26",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0409.htm"
+  }
+ },
+ {
+  "id": "shuxin-0410",
+  "title": "致張天翼",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 431,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-02-01",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "張天翼",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0410.htm"
+  }
+ },
+ {
+  "id": "shuxin-0411",
+  "title": "致王志之",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 432,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-02-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "王志之",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0411.htm"
+  }
+ },
+ {
+  "id": "shuxin-0412",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 433,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-02-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0412.htm"
+  }
+ },
+ {
+  "id": "shuxin-0413",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 434,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-02-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0413.htm"
+  }
+ },
+ {
+  "id": "shuxin-0414",
+  "title": "致趙家璧",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 435,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-02-06",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "趙家璧",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0414.htm"
+  }
+ },
+ {
+  "id": "shuxin-0415",
+  "title": "致曹靖華",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 436,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-02-09",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0415.htm"
+  }
+ },
+ {
+  "id": "shuxin-0416",
+  "title": "致趙家璧",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 437,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-02-10",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "趙家璧",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0416.htm"
+  }
+ },
+ {
+  "id": "shuxin-0417",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 438,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-02-12",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0417.htm"
+  }
+ },
+ {
+  "id": "shuxin-0418",
+  "title": "致程琪英",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 439,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-02-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "程琪英",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0418.htm"
+  }
+ },
+ {
+  "id": "shuxin-0419",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 440,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-02-14",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0419.htm"
+  }
+ },
+ {
+  "id": "shuxin-0420",
+  "title": "致黎烈文",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 441,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-02-23",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "黎烈文",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0420.htm"
+  }
+ },
+ {
+  "id": "shuxin-0421",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 442,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-02-26",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0421.htm"
+  }
+ },
+ {
+  "id": "shuxin-0422",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 443,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-01",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0422.htm"
+  }
+ },
+ {
+  "id": "shuxin-1350",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 444,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-01",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1350.htm"
+  }
+ },
+ {
+  "id": "shuxin-0423",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 445,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0423.htm"
+  }
+ },
+ {
+  "id": "shuxin-0424",
+  "title": "致姚克",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 446,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "姚克",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0424.htm"
+  }
+ },
+ {
+  "id": "shuxin-0425",
+  "title": "致趙家璧",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 447,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-10",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "趙家璧",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0425.htm"
+  }
+ },
+ {
+  "id": "shuxin-0426",
+  "title": "致李霽野",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 448,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-10",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李霽野",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0426.htm"
+  }
+ },
+ {
+  "id": "shuxin-0427",
+  "title": "致開明書店",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 449,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-11",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "開明書店",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0427.htm"
+  }
+ },
+ {
+  "id": "shuxin-0428",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 450,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-11",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0428.htm"
+  }
+ },
+ {
+  "id": "shuxin-0429",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 451,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-15",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0429.htm"
+  }
+ },
+ {
+  "id": "shuxin-0430",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 452,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0430.htm"
+  }
+ },
+ {
+  "id": "shuxin-0431",
+  "title": "致姚克",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 453,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-22",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "姚克",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0431.htm"
+  }
+ },
+ {
+  "id": "shuxin-0432",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 454,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-25",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0432.htm"
+  }
+ },
+ {
+  "id": "shuxin-0433",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 455,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-25",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0433.htm"
+  }
+ },
+ {
+  "id": "shuxin-0434",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 456,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-03-31",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0434.htm"
+  }
+ },
+ {
+  "id": "shuxin-1351",
+  "title": "致山本初枝",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 457,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-04-01",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "山本初枝",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1351.htm"
+  }
+ },
+ {
+  "id": "shuxin-1352",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 458,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-04-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1352.htm"
+  }
+ },
+ {
+  "id": "shuxin-0435",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 459,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-04-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0435.htm"
+  }
+ },
+ {
+  "id": "shuxin-0436",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 460,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-04-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0436.htm"
+  }
+ },
+ {
+  "id": "shuxin-0437",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 461,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-04-16",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0437.htm"
+  }
+ },
+ {
+  "id": "shuxin-1353",
+  "title": "致內山嘉吉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 462,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-04-19",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "內山嘉吉",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1353.htm"
+  }
+ },
+ {
+  "id": "shuxin-0438",
+  "title": "致姚克",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 463,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-04-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "姚克",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0438.htm"
+  }
+ },
+ {
+  "id": "shuxin-0439",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 464,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-04-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0439.htm"
+  }
+ },
+ {
+  "id": "shuxin-0440",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 465,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-04-26",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0440.htm"
+  }
+ },
+ {
+  "id": "shuxin-0441",
+  "title": "致施蟄存",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 466,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-01",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "施蟄存",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0441.htm"
+  }
+ },
+ {
+  "id": "shuxin-0442",
+  "title": "致王志之",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 467,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-03",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "王志之",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0442.htm"
+  }
+ },
+ {
+  "id": "shuxin-0443",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 468,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-03",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0443.htm"
+  }
+ },
+ {
+  "id": "shuxin-0444",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 469,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-03",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0444.htm"
+  }
+ },
+ {
+  "id": "shuxin-0445",
+  "title": "致黎烈文（1）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 470,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-04",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "黎烈文",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0445.htm"
+  }
+ },
+ {
+  "id": "shuxin-0446",
+  "title": "致黎烈文（2）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 471,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-04",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "黎烈文",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0446.htm"
+  }
+ },
+ {
+  "id": "shuxin-0447",
+  "title": "致曹聚仁",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 472,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-07",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹聚仁",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0447.htm"
+  }
+ },
+ {
+  "id": "shuxin-0448",
+  "title": "致章廷謙",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 473,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-08",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "章廷謙",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0448.htm"
+  }
+ },
+ {
+  "id": "shuxin-0449",
+  "title": "致鄒韜奮",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 474,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-09",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄒韜奮",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0449.htm"
+  }
+ },
+ {
+  "id": "shuxin-0450",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 475,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-10",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0450.htm"
+  }
+ },
+ {
+  "id": "shuxin-0451",
+  "title": "致王志之",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 476,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-10",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "王志之",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0451.htm"
+  }
+ },
+ {
+  "id": "shuxin-0452",
+  "title": "致姚克",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 477,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-11",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "姚克",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0452.htm"
+  }
+ },
+ {
+  "id": "shuxin-0453",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 478,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-14",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0453.htm"
+  }
+ },
+ {
+  "id": "shuxin-1354",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 479,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1354.htm"
+  }
+ },
+ {
+  "id": "shuxin-0454",
+  "title": "致周茨石",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 480,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-25",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "周茨石",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0454.htm"
+  }
+ },
+ {
+  "id": "shuxin-0455",
+  "title": "致黎烈文",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 481,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-27",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "黎烈文",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0455.htm"
+  }
+ },
+ {
+  "id": "shuxin-0456",
+  "title": "致曹聚仁",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 482,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-05-30",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹聚仁",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0456.htm"
+  }
+ },
+ {
+  "id": "shuxin-0457",
+  "title": "致曹聚仁",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 483,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-06-03",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹聚仁",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0457.htm"
+  }
+ },
+ {
+  "id": "shuxin-0458",
+  "title": "致黎烈文",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 484,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-06-07",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "黎烈文",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0458.htm"
+  }
+ },
+ {
+  "id": "shuxin-0459",
+  "title": "致姚克",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 485,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-06-18",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "姚克",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0459.htm"
+  }
+ },
+ {
+  "id": "shuxin-0460",
+  "title": "致曹聚仁",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 486,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-06-18",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹聚仁",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0460.htm"
+  }
+ },
+ {
+  "id": "shuxin-0461",
+  "title": "致趙家璧",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 487,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-06-19",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "趙家璧",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0461.htm"
+  }
+ },
+ {
+  "id": "shuxin-0462",
+  "title": "致林語堂",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 488,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-06-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "林語堂",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0462.htm"
+  }
+ },
+ {
+  "id": "shuxin-0463",
+  "title": "致榴花社",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 489,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-06-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "榴花社",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0463.htm"
+  }
+ },
+ {
+  "id": "shuxin-0464",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 490,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-06-25",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0464.htm"
+  }
+ },
+ {
+  "id": "shuxin-1355",
+  "title": "致山本初枝",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 491,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-06-25",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "山本初枝",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1355.htm"
+  }
+ },
+ {
+  "id": "shuxin-1356",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 492,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-06-25",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1356.htm"
+  }
+ },
+ {
+  "id": "shuxin-0465",
+  "title": "致王志之",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 493,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-06-26",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "王志之",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0465.htm"
+  }
+ },
+ {
+  "id": "shuxin-0466",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 494,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-06-28",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0466.htm"
+  }
+ },
+ {
+  "id": "shuxin-0467",
+  "title": "致羅清楨",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 495,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-07-06",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "羅清楨",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0467.htm"
+  }
+ },
+ {
+  "id": "shuxin-0468",
+  "title": "致黎烈文",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 496,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-07-08",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "黎烈文",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0468.htm"
+  }
+ },
+ {
+  "id": "shuxin-0469",
+  "title": "致曹聚仁",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 497,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-07-11",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹聚仁",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0469.htm"
+  }
+ },
+ {
+  "id": "shuxin-0470",
+  "title": "致母親",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 498,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-07-11",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "母親",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0470.htm"
+  }
+ },
+ {
+  "id": "shuxin-1357",
+  "title": "致山本初枝",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 499,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-07-11",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "山本初枝",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1357.htm"
+  }
+ },
+ {
+  "id": "shuxin-1358",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 500,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-07-11",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1358.htm"
+  }
+ },
+ {
+  "id": "shuxin-0471",
+  "title": "致黎烈文",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 501,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-07-14",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "黎烈文",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0471.htm"
+  }
+ },
+ {
+  "id": "shuxin-0472",
+  "title": "致羅清楨",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 502,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-07-18",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "羅清楨",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0472.htm"
+  }
+ },
+ {
+  "id": "shuxin-0473",
+  "title": "致施蟄存",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 503,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-07-18",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "施蟄存",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0473.htm"
+  }
+ },
+ {
+  "id": "shuxin-0474",
+  "title": "致黎烈文",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 504,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-07-22",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "黎烈文",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0474.htm"
+  }
+ },
+ {
+  "id": "shuxin-0475",
+  "title": "致黎烈文",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 505,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-07-29",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "黎烈文",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0475.htm"
+  }
+ },
+ {
+  "id": "shuxin-0476",
+  "title": "致呂蓬尊",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 506,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-01",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "呂蓬尊",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0476.htm"
+  }
+ },
+ {
+  "id": "shuxin-0477",
+  "title": "致何家駿、陳企霞",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 507,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-01",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "何家駿、陳企霞",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0477.htm"
+  }
+ },
+ {
+  "id": "shuxin-0478",
+  "title": "致胡今虛",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 508,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-01",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "胡今虛",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0478.htm"
+  }
+ },
+ {
+  "id": "shuxin-0479",
+  "title": "致科學新聞社",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 509,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-01",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "科學新聞社",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0479.htm"
+  }
+ },
+ {
+  "id": "shuxin-0480",
+  "title": "致黎烈文",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 510,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-03",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "黎烈文",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0480.htm"
+  }
+ },
+ {
+  "id": "shuxin-0481",
+  "title": "致趙家璧",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 511,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-04",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "趙家璧",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0481.htm"
+  }
+ },
+ {
+  "id": "shuxin-0482",
+  "title": "致趙家璧",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 512,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-07",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "趙家璧",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0482.htm"
+  }
+ },
+ {
+  "id": "shuxin-0483",
+  "title": "致李霽野",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 513,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-09",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李霽野",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0483.htm"
+  }
+ },
+ {
+  "id": "shuxin-0484",
+  "title": "致杜衡",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 514,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-10",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "杜衡",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0484.htm"
+  }
+ },
+ {
+  "id": "shuxin-0485",
+  "title": "致董永舒",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 515,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "董永舒",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0485.htm"
+  }
+ },
+ {
+  "id": "shuxin-0486",
+  "title": "致杜衡",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 516,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-14",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "杜衡",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0486.htm"
+  }
+ },
+ {
+  "id": "shuxin-0487",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 517,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0487.htm"
+  }
+ },
+ {
+  "id": "shuxin-0488",
+  "title": "致杜衡",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 518,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "杜衡",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0488.htm"
+  }
+ },
+ {
+  "id": "shuxin-0489",
+  "title": "致杜衡",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 519,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-27",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "杜衡",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0489.htm"
+  }
+ },
+ {
+  "id": "shuxin-0490",
+  "title": "致開明書店",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 520,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-08-30",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "開明書店",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0490.htm"
+  }
+ },
+ {
+  "id": "shuxin-0491",
+  "title": "致曹聚仁",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 521,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-01",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹聚仁",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0491.htm"
+  }
+ },
+ {
+  "id": "shuxin-0494",
+  "title": "致曹聚仁",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 522,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-07",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹聚仁",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0494.htm"
+  }
+ },
+ {
+  "id": "shuxin-0492",
+  "title": "致曹靖華（1）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 523,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-07",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0492.htm"
+  }
+ },
+ {
+  "id": "shuxin-0493",
+  "title": "致曹靖華（2）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 524,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-07",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0493.htm"
+  }
+ },
+ {
+  "id": "shuxin-0495",
+  "title": "致杜衡",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 525,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-10",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "杜衡",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0495.htm"
+  }
+ },
+ {
+  "id": "shuxin-0496",
+  "title": "致許壽裳",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 526,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-19",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "許壽裳",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0496.htm"
+  }
+ },
+ {
+  "id": "shuxin-0497",
+  "title": "致黎烈文",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 527,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "黎烈文",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0497.htm"
+  }
+ },
+ {
+  "id": "shuxin-0498",
+  "title": "致曹聚仁",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 528,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-21",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹聚仁",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0498.htm"
+  }
+ },
+ {
+  "id": "shuxin-0499",
+  "title": "致姚克",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 529,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-24",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "姚克",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0499.htm"
+  }
+ },
+ {
+  "id": "shuxin-1359",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 530,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-24",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1359.htm"
+  }
+ },
+ {
+  "id": "shuxin-0500",
+  "title": "致羅清楨",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 531,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-29",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "羅清楨",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0500.htm"
+  }
+ },
+ {
+  "id": "shuxin-0501",
+  "title": "致胡今虛",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 532,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-29",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "胡今虛",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0501.htm"
+  }
+ },
+ {
+  "id": "shuxin-0502",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 533,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-29",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0502.htm"
+  }
+ },
+ {
+  "id": "shuxin-1360",
+  "title": "致山本初枝",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 534,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-29",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "山本初枝",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1360.htm"
+  }
+ },
+ {
+  "id": "shuxin-1441",
+  "title": "致母親",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 535,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-09-29",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "母親",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1441.htm"
+  },
+  "yearNote": "信末署九月二十九日，原件殘缺（年份據編者補）"
+ },
+ {
+  "id": "shuxin-0503",
+  "title": "致姚克",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 536,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "姚克",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0503.htm"
+  }
+ },
+ {
+  "id": "shuxin-0504",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 537,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0504.htm"
+  }
+ },
+ {
+  "id": "shuxin-0505",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 538,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-03",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0505.htm"
+  }
+ },
+ {
+  "id": "shuxin-0506",
+  "title": "致胡今虛",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 539,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-07",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "胡今虛",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0506.htm"
+  }
+ },
+ {
+  "id": "shuxin-1361",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 540,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-07",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1361.htm"
+  }
+ },
+ {
+  "id": "shuxin-0507",
+  "title": "致趙家璧",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 541,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-08",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "趙家璧",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0507.htm"
+  }
+ },
+ {
+  "id": "shuxin-0508",
+  "title": "致胡今虛",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 542,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-09",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "胡今虛",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0508.htm"
+  }
+ },
+ {
+  "id": "shuxin-0509",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 543,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-11",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0509.htm"
+  }
+ },
+ {
+  "id": "shuxin-0510",
+  "title": "致陶亢德",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 544,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-18",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "陶亢德",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0510.htm"
+  }
+ },
+ {
+  "id": "shuxin-0511",
+  "title": "致鄭振鐸（1）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 545,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-19",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0511.htm"
+  }
+ },
+ {
+  "id": "shuxin-0512",
+  "title": "致鄭振鐸（2）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 546,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-19",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0512.htm"
+  }
+ },
+ {
+  "id": "shuxin-0513",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 547,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-21",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0513.htm"
+  }
+ },
+ {
+  "id": "shuxin-0514",
+  "title": "致曹靖華",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 548,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-21",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0514.htm"
+  }
+ },
+ {
+  "id": "shuxin-0515",
+  "title": "致王熙之",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 549,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-21",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "王熙之",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0515.htm"
+  }
+ },
+ {
+  "id": "shuxin-0516",
+  "title": "致姚克",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 550,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-21",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "姚克",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0516.htm"
+  }
+ },
+ {
+  "id": "shuxin-0517",
+  "title": "致陶亢德",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 551,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-23",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "陶亢德",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0517.htm"
+  }
+ },
+ {
+  "id": "shuxin-0518",
+  "title": "致羅清楨",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 552,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-26",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "羅清楨",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0518.htm"
+  }
+ },
+ {
+  "id": "shuxin-0519",
+  "title": "致陶亢德",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 553,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-27",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "陶亢德",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0519.htm"
+  }
+ },
+ {
+  "id": "shuxin-0520",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 554,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-27",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0520.htm"
+  }
+ },
+ {
+  "id": "shuxin-0521",
+  "title": "致胡今虛",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 555,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-27",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "胡今虛",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0521.htm"
+  }
+ },
+ {
+  "id": "shuxin-0522",
+  "title": "致胡今虛",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 556,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-28",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "胡今虛",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0522.htm"
+  }
+ },
+ {
+  "id": "shuxin-1349",
+  "title": "致山本初枝",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 557,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-30",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "山本初枝",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1349.htm"
+  }
+ },
+ {
+  "id": "shuxin-1362",
+  "title": "致山本初枝",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 558,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-30",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "山本初枝",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1362.htm"
+  }
+ },
+ {
+  "id": "shuxin-0523",
+  "title": "致曹靖華",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 559,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-10-31",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0523.htm"
+  }
+ },
+ {
+  "id": "shuxin-0524",
+  "title": "致陶亢德",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 560,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "陶亢德",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0524.htm"
+  }
+ },
+ {
+  "id": "shuxin-0525",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 561,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-03",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0525.htm"
+  }
+ },
+ {
+  "id": "shuxin-0526",
+  "title": "致姚克",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 562,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "姚克",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0526.htm"
+  }
+ },
+ {
+  "id": "shuxin-0527",
+  "title": "致曹靖華",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 563,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-08",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0527.htm"
+  }
+ },
+ {
+  "id": "shuxin-0528",
+  "title": "致吳渤",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 564,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-09",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "吳渤",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0528.htm"
+  }
+ },
+ {
+  "id": "shuxin-0529",
+  "title": "致曹聚仁",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 565,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-10",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹聚仁",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0529.htm"
+  }
+ },
+ {
+  "id": "shuxin-0530",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 566,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-11",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0530.htm"
+  }
+ },
+ {
+  "id": "shuxin-0531",
+  "title": "致吳渤",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 567,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-12",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "吳渤",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0531.htm"
+  }
+ },
+ {
+  "id": "shuxin-0532",
+  "title": "致母親",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 568,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-12",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "母親",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0532.htm"
+  }
+ },
+ {
+  "id": "shuxin-0533",
+  "title": "致杜衡",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 569,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-12",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "杜衡",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0533.htm"
+  }
+ },
+ {
+  "id": "shuxin-0534",
+  "title": "致陶亢德",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 570,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "陶亢德",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0534.htm"
+  }
+ },
+ {
+  "id": "shuxin-0535",
+  "title": "致曹聚仁",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 571,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹聚仁",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0535.htm"
+  }
+ },
+ {
+  "id": "shuxin-1363",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 572,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-13",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1363.htm"
+  }
+ },
+ {
+  "id": "shuxin-0536",
+  "title": "致曹靖華",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 573,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-14",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0536.htm"
+  }
+ },
+ {
+  "id": "shuxin-1364",
+  "title": "致山本初枝",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 574,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-14",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "山本初枝",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1364.htm"
+  }
+ },
+ {
+  "id": "shuxin-0538",
+  "title": "致姚克",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 575,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-15",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "姚克",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0538.htm"
+  }
+ },
+ {
+  "id": "shuxin-0537",
+  "title": "致徐懋庸（1）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 576,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-15",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "徐懋庸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0537.htm"
+  }
+ },
+ {
+  "id": "shuxin-0539",
+  "title": "致吳渤",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 577,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-16",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "吳渤",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0539.htm"
+  }
+ },
+ {
+  "id": "shuxin-0540",
+  "title": "致徐懋庸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 578,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-17",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "徐懋庸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0540.htm"
+  }
+ },
+ {
+  "id": "shuxin-0541",
+  "title": "致徐懋庸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 579,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-19",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "徐懋庸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0541.htm"
+  }
+ },
+ {
+  "id": "shuxin-0542",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 580,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0542.htm"
+  }
+ },
+ {
+  "id": "shuxin-0543",
+  "title": "致曹聚仁",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 581,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹聚仁",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0543.htm"
+  }
+ },
+ {
+  "id": "shuxin-0544",
+  "title": "致蕭三",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 582,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-24",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "蕭三",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0544.htm"
+  }
+ },
+ {
+  "id": "shuxin-0545",
+  "title": "致曹靖華（1）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 583,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-25",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0545.htm"
+  }
+ },
+ {
+  "id": "shuxin-0546",
+  "title": "致曹靖華（2）",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 584,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-11-25",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0546.htm"
+  }
+ },
+ {
+  "id": "shuxin-1367",
+  "title": "致內山完造",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 585,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "內山完造",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1367.htm"
+  },
+  "yearNote": "日期僅知1933年12月（據注釋）"
+ },
+ {
+  "id": "shuxin-0547",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 586,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0547.htm"
+  }
+ },
+ {
+  "id": "shuxin-1365",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 587,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-02",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1365.htm"
+  }
+ },
+ {
+  "id": "shuxin-0548",
+  "title": "致陳鐵耕",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 588,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-04",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "陳鐵耕",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0548.htm"
+  }
+ },
+ {
+  "id": "shuxin-0549",
+  "title": "致羅清楨",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 589,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "羅清楨",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0549.htm"
+  }
+ },
+ {
+  "id": "shuxin-0550",
+  "title": "致陶亢德",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 590,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "陶亢德",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0550.htm"
+  }
+ },
+ {
+  "id": "shuxin-0551",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 591,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0551.htm"
+  }
+ },
+ {
+  "id": "shuxin-0552",
+  "title": "致姚克",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 592,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-05",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "姚克",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0552.htm"
+  }
+ },
+ {
+  "id": "shuxin-0553",
+  "title": "致陳鐵耕",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 593,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-06",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "陳鐵耕",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0553.htm"
+  }
+ },
+ {
+  "id": "shuxin-0554",
+  "title": "致吳渤",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 594,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-06",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "吳渤",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0554.htm"
+  }
+ },
+ {
+  "id": "shuxin-0555",
+  "title": "致羅清楨",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 595,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-07",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "羅清楨",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0555.htm"
+  }
+ },
+ {
+  "id": "shuxin-0556",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 596,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-09",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0556.htm"
+  }
+ },
+ {
+  "id": "shuxin-1442",
+  "title": "致高植",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 597,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-09",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "高植",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1442.htm"
+  },
+  "yearNote": "據編者注，寫於1933年12月9日"
+ },
+ {
+  "id": "shuxin-0557",
+  "title": "致母親",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 598,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-19",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "母親",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0557.htm"
+  }
+ },
+ {
+  "id": "shuxin-0558",
+  "title": "致吳渤",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 599,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-19",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "吳渤",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0558.htm"
+  }
+ },
+ {
+  "id": "shuxin-0559",
+  "title": "致何白濤",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 600,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-19",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "何白濤",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0559.htm"
+  }
+ },
+ {
+  "id": "shuxin-0560",
+  "title": "致姚克",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 601,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-19",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "姚克",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0560.htm"
+  }
+ },
+ {
+  "id": "shuxin-0561",
+  "title": "致曹靖華",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 602,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "曹靖華",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0561.htm"
+  }
+ },
+ {
+  "id": "shuxin-0562",
+  "title": "致鄭野夫",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 603,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭野夫",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0562.htm"
+  }
+ },
+ {
+  "id": "shuxin-0563",
+  "title": "致徐懋庸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 604,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "徐懋庸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0563.htm"
+  }
+ },
+ {
+  "id": "shuxin-0564",
+  "title": "致鄭振鐸",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 605,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-20",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "鄭振鐸",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0564.htm"
+  }
+ },
+ {
+  "id": "shuxin-0565",
+  "title": "致黎烈文",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 606,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-24",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "黎烈文",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0565.htm"
+  }
+ },
+ {
+  "id": "shuxin-0566",
+  "title": "致李小峯",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 607,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-26",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "李小峯",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0566.htm"
+  }
+ },
+ {
+  "id": "shuxin-0567",
+  "title": "致王熙之",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 608,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-26",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "王熙之",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0567.htm"
+  }
+ },
+ {
+  "id": "shuxin-0568",
+  "title": "致羅清楨",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 609,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-26",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "羅清楨",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0568.htm"
+  }
+ },
+ {
+  "id": "shuxin-0569",
+  "title": "致臺靜農",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 610,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-27",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "臺靜農",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0569.htm"
+  }
+ },
+ {
+  "id": "shuxin-1366",
+  "title": "致增田涉",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 611,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-27",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "增田涉",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/1366.htm"
+  }
+ },
+ {
+  "id": "shuxin-0570",
+  "title": "致陶亢德",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 612,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-28",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "陶亢德",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0570.htm"
+  }
+ },
+ {
+  "id": "shuxin-0571",
+  "title": "致王志",
+  "collection": "shuxin",
+  "vol1938": null,
+  "kind": "書信",
+  "order": 613,
+  "year": 1933,
+  "yearBasis": "written",
+  "written": {
+   "date": "1933-12-28",
+   "calendar": "solar",
+   "source": "信末署日"
+  },
+  "recipient": "王志",
+  "group": "1933年",
+  "source": {
+   "name": "虛閣網（《魯迅全集》1981年版書信正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/xin/0571.htm"
+  }
  }
 ]

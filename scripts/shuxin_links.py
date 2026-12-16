@@ -120,7 +120,7 @@ def shift(date, n):
 
 def shuxin_works():
     with open(os.path.join(DATA, "works.json"), encoding="utf-8") as f:
-        ws = [w for w in json.load(f) if w["collection"] == "shuxin"]
+        ws = [w for w in json.load(f) if w["collection"] == "shuxin" and w.get("written")]
     return sorted(ws, key=lambda w: (w["written"]["date"], w["order"]))
 
 
@@ -146,6 +146,10 @@ def generate():
         if prev and prev["status"] in ("confirmed", "rejected"):
             e.update({k: prev[k] for k in ("confidence", "reason", "status", "diary")})
             used.update((x["date"], x["sentence"], who) for x in prev["diary"])
+            entries.append(e)
+            continue
+        if len(date) < 10:
+            e.update(confidence="none", reason="僅知年月，無法配對", status="none", diary=[])
             entries.append(e)
             continue
         if date < "1912-05-05":

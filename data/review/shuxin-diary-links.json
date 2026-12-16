@@ -1,9 +1,9 @@
 {
  "_說明": "《書信》集各信⇄日記配對審閱清單。auto/confirmed 建置時建立雙向連結；pending 待人工（改 confirmed 或 rejected）；none 找不到對應記載；rejected 不連。重跑 scripts/shuxin_links.py 保留人工已定項。",
  "counts": {
-  "none": 132,
+  "none": 236,
   "pending": 2,
-  "auto": 207
+  "auto": 375
  },
  "entries": [
   {
@@ -4809,6 +4809,3838 @@
      "sentence": "下午寄孫用信並《勇敢的約翰》十一本，內一本托其轉贈欽文"
     }
    ]
+  },
+  {
+   "id": "shuxin-1331",
+   "work": "shuxin-1331",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1932-01-05",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-01-06",
+     "sentence": "寄增田君信並《鐵流》及《文藝新聞》等一包"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0339",
+   "work": "shuxin-0339",
+   "title": "致曹靖華",
+   "recipient": "曹靖華",
+   "date": "1932-01-08",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1332",
+   "work": "shuxin-1332",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1932-01-16",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0340",
+   "work": "shuxin-0340",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-02-22",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-02-22",
+     "sentence": "寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0341",
+   "work": "shuxin-0341",
+   "title": "致李秉中",
+   "recipient": "李秉中",
+   "date": "1932-02-29",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0342",
+   "work": "shuxin-0342",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-03-02",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-03-02",
+     "sentence": "下午寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0343",
+   "work": "shuxin-0343",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-03-15",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-03-15",
+     "sentence": "夜寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0344",
+   "work": "shuxin-0344",
+   "title": "致開明書店",
+   "recipient": "開明書店",
+   "date": "1932-03-16",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 2 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-03-18",
+     "sentence": "上午三弟來，即托其致開明書店信索款"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0345",
+   "work": "shuxin-0345",
+   "title": "致母親",
+   "recipient": "母親",
+   "date": "1932-03-20",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-03-21",
+     "sentence": "午後寄母親信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0346",
+   "work": "shuxin-0346",
+   "title": "致李秉中",
+   "recipient": "李秉中",
+   "date": "1932-03-20",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-03-21",
+     "sentence": "寄秉中信並海嬰一歲時照相一枚"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0347",
+   "work": "shuxin-0347",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-03-22",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-03-22",
+     "sentence": "得季巿信，十七日發，晚復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0348",
+   "work": "shuxin-0348",
+   "title": "致許欽文",
+   "recipient": "許欽文",
+   "date": "1932-03-28",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-03-28",
+     "sentence": "得欽文信，廿四日發，下午復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0349",
+   "work": "shuxin-0349",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1932-04-06",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-04-06",
+     "sentence": "寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0350",
+   "work": "shuxin-0350",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-04-11",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-04-11",
+     "sentence": "午後得季巿信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0351",
+   "work": "shuxin-0351",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1932-04-13",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1333",
+   "work": "shuxin-1333",
+   "title": "致內山完造",
+   "recipient": "內山完造",
+   "date": "1932-04-13",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0352",
+   "work": "shuxin-0352",
+   "title": "致曹靖華",
+   "recipient": "曹靖華",
+   "date": "1932-04-23",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0353",
+   "work": "shuxin-0353",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1932-04-23",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-04-24",
+     "sentence": "寄靜農信，附與霽野箋，托其轉交"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0354",
+   "work": "shuxin-0354",
+   "title": "致李霽野",
+   "recipient": "李霽野",
+   "date": "1932-04-23",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0355",
+   "work": "shuxin-0355",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1932-04-24",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-04-25",
+     "sentence": "晚寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1334",
+   "work": "shuxin-1334",
+   "title": "致內山完造",
+   "recipient": "內山完造",
+   "date": "1932-04-27",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0356",
+   "work": "shuxin-0356",
+   "title": "致李秉中",
+   "recipient": "李秉中",
+   "date": "1932-05-03",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-05-04",
+     "sentence": "寄秉中信，謝其鐫贈印章"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1335",
+   "work": "shuxin-1335",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1932-05-09",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-05-09",
+     "sentence": "得增田君信，一日發，即復，並寄周刊兩種，《北斗》一本"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1336",
+   "work": "shuxin-1336",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1932-05-13",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0357",
+   "work": "shuxin-0357",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1932-05-14",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-05-14",
+     "sentence": "夜寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0358",
+   "work": "shuxin-0358",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-05-14",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-05-15",
+     "sentence": "寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1337",
+   "work": "shuxin-1337",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1932-05-22",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1338",
+   "work": "shuxin-1338",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1932-05-31",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-06-01",
+     "sentence": "寄增田君信並《北斗》（二卷二期）及《中國論壇》等一卷"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1339",
+   "work": "shuxin-1339",
+   "title": "致高良富子",
+   "recipient": "高良富子",
+   "date": "1932-06-02",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-06-03",
+     "sentence": "寄高良富子教授信，謝其贈書"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0359",
+   "work": "shuxin-0359",
+   "title": "致李秉中",
+   "recipient": "李秉中",
+   "date": "1932-06-04",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0360",
+   "work": "shuxin-0360",
+   "title": "致李霽野",
+   "recipient": "李霽野",
+   "date": "1932-06-05",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-06-05",
+     "sentence": "得霽野信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0361",
+   "work": "shuxin-0361",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1932-06-05",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0362",
+   "work": "shuxin-0362",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-06-18",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-06-18",
+     "sentence": "夜寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0363",
+   "work": "shuxin-0363",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1932-06-18",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0364",
+   "work": "shuxin-0364",
+   "title": "致曹靖華",
+   "recipient": "曹靖華",
+   "date": "1932-06-24",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-06-25",
+     "sentence": "寄靖華信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0365",
+   "work": "shuxin-0365",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-06-26",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-06-26",
+     "sentence": "下午寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1340",
+   "work": "shuxin-1340",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1932-06-28",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-06-28",
+     "sentence": "得增田君信，下午復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0366",
+   "work": "shuxin-0366",
+   "title": "致母親",
+   "recipient": "母親",
+   "date": "1932-07-02",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-07-03",
+     "sentence": "午後寄母親信並廣平抱海嬰照片一張"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0367",
+   "work": "shuxin-0367",
+   "title": "致李霽野",
+   "recipient": "李霽野",
+   "date": "1932-07-02",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0368",
+   "work": "shuxin-0368",
+   "title": "致曹靖華",
+   "recipient": "曹靖華",
+   "date": "1932-07-05",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-07-06",
+     "sentence": "寄靖華信並日文《鐵流》一本，《文學》二本"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1341",
+   "work": "shuxin-1341",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1932-07-18",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0369",
+   "work": "shuxin-0369",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-08-01",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-08-02",
+     "sentence": "午後寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0370",
+   "work": "shuxin-0370",
+   "title": "致李霽野、臺靜農、韋叢蕪",
+   "recipient": "李霽野、臺靜農、韋叢蕪",
+   "date": "1932-08-05",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1342",
+   "work": "shuxin-1342",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1932-08-09",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0371",
+   "work": "shuxin-0371",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-08-12",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-08-13",
+     "sentence": "午後寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0372",
+   "work": "shuxin-0372",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1932-08-15",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0373",
+   "work": "shuxin-0373",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1932-08-15",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-08-16",
+     "sentence": "寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0375",
+   "work": "shuxin-0375",
+   "title": "致杜海生",
+   "recipient": "杜海生",
+   "date": "1932-08-17",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0374",
+   "work": "shuxin-0374",
+   "title": "致許壽裳（1）",
+   "recipient": "許壽裳",
+   "date": "1932-08-17",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-08-17",
+     "sentence": "上午寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0376",
+   "work": "shuxin-0376",
+   "title": "致許壽裳（2）",
+   "recipient": "許壽裳",
+   "date": "1932-08-17",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-08-18",
+     "sentence": "上午寄季巿信並《文始》一本"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0377",
+   "work": "shuxin-0377",
+   "title": "致曹靖華",
+   "recipient": "曹靖華",
+   "date": "1932-09-11",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-09-12",
+     "sentence": "下午寄靖華信，附復肖三箋"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0378",
+   "work": "shuxin-0378",
+   "title": "致蕭三",
+   "recipient": "蕭三",
+   "date": "1932-09-11",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0379",
+   "work": "shuxin-0379",
+   "title": "致鄭伯奇",
+   "recipient": "鄭伯奇",
+   "date": "1932-09-20",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0380",
+   "work": "shuxin-0380",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-09-28",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-09-28",
+     "sentence": "下午得季巿信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0381",
+   "work": "shuxin-0381",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1932-09-28",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-09-29",
+     "sentence": "上午寄靜農信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0382",
+   "work": "shuxin-0382",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1932-10-02",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-10-03",
+     "sentence": "上午寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1343",
+   "work": "shuxin-1343",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1932-10-02",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-10-02",
+     "sentence": "下午得增田君信，九月二十七日發，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0383",
+   "work": "shuxin-0383",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1932-10-20",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-10-20",
+     "sentence": "寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0384",
+   "work": "shuxin-0384",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-10-25",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-10-25",
+     "sentence": "下午寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0385",
+   "work": "shuxin-0385",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-11-03",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-11-03",
+     "sentence": "得季巿信，晚復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0386",
+   "work": "shuxin-0386",
+   "title": "致鄭伯奇",
+   "recipient": "鄭伯奇",
+   "date": "1932-11-06",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1344",
+   "work": "shuxin-1344",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1932-11-07",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 2 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-11-09",
+     "sentence": "寄增田君信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1345",
+   "work": "shuxin-1345",
+   "title": "致山本初枝",
+   "recipient": "山本初枝",
+   "date": "1932-11-07",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1346",
+   "work": "shuxin-1346",
+   "title": "致內山完造",
+   "recipient": "內山完造",
+   "date": "1932-11-13",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0387",
+   "work": "shuxin-0387",
+   "title": "致許廣平（1）",
+   "recipient": "許廣平",
+   "date": "1932-11-13",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-11-13",
+     "sentence": "寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0388",
+   "work": "shuxin-0388",
+   "title": "致許廣平（2）",
+   "recipient": "許廣平",
+   "date": "1932-11-13",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-11-14",
+     "sentence": "寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0389",
+   "work": "shuxin-0389",
+   "title": "致許廣平",
+   "recipient": "許廣平",
+   "date": "1932-11-15",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 2 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-11-17",
+     "sentence": "上午寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0390",
+   "work": "shuxin-0390",
+   "title": "致許廣平（1）",
+   "recipient": "許廣平",
+   "date": "1932-11-20",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-11-20",
+     "sentence": "寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0391",
+   "work": "shuxin-0391",
+   "title": "致許廣平（2）",
+   "recipient": "許廣平",
+   "date": "1932-11-20",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-11-21",
+     "sentence": "上午寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0392",
+   "work": "shuxin-0392",
+   "title": "致許廣平",
+   "recipient": "許廣平",
+   "date": "1932-11-23",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-11-23",
+     "sentence": "得廣平信，二十日發，下午復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0393",
+   "work": "shuxin-0393",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-11-26",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-11-26",
+     "sentence": "上午寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0394",
+   "work": "shuxin-0394",
+   "title": "致許廣平",
+   "recipient": "許廣平",
+   "date": "1932-11-26",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-11-26",
+     "sentence": "寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0395",
+   "work": "shuxin-0395",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1932-11-30",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-12-01",
+     "sentence": "寄靜農信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0396",
+   "work": "shuxin-0396",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1932-12-02",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0397",
+   "work": "shuxin-0397",
+   "title": "致曹靖華",
+   "recipient": "曹靖華",
+   "date": "1932-12-12",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 2 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-12-14",
+     "sentence": "午後寄靖華信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0398",
+   "work": "shuxin-0398",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1932-12-13",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-12-14",
+     "sentence": "寄靜農信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1347",
+   "work": "shuxin-1347",
+   "title": "致山本初枝",
+   "recipient": "山本初枝",
+   "date": "1932-12-15",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1348",
+   "work": "shuxin-1348",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1932-12-19",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-12-19",
+     "sentence": "得增田君信並質疑，十日發，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0399",
+   "work": "shuxin-0399",
+   "title": "致王志之",
+   "recipient": "王志之",
+   "date": "1932-12-21",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0400",
+   "work": "shuxin-0400",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1932-12-23",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-12-24",
+     "sentence": "寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0401",
+   "work": "shuxin-0401",
+   "title": "致張冰醒",
+   "recipient": "張冰醒",
+   "date": "1932-12-26",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1932-12-26",
+     "sentence": "得張冰醒信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0402",
+   "work": "shuxin-0402",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-01-02",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-01-03",
+     "sentence": "寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0403",
+   "work": "shuxin-0403",
+   "title": "致趙家璧",
+   "recipient": "趙家璧",
+   "date": "1933-01-08",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0404",
+   "work": "shuxin-0404",
+   "title": "致王志之",
+   "recipient": "王志之",
+   "date": "1933-01-09",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-01-09",
+     "sentence": "寄王志之信並稿"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0405",
+   "work": "shuxin-0405",
+   "title": "致郁達夫",
+   "recipient": "郁達夫",
+   "date": "1933-01-10",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-01-10",
+     "sentence": "寄達夫自寫詩二幅並信，丐其寫字"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0406",
+   "work": "shuxin-0406",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-01-15",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-01-15",
+     "sentence": "寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0407",
+   "work": "shuxin-0407",
+   "title": "致趙家璧",
+   "recipient": "趙家璧",
+   "date": "1933-01-16",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0408",
+   "work": "shuxin-0408",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1933-01-19",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-01-20",
+     "sentence": "寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0409",
+   "work": "shuxin-0409",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1933-01-26",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0410",
+   "work": "shuxin-0410",
+   "title": "致張天翼",
+   "recipient": "張天翼",
+   "date": "1933-02-01",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0411",
+   "work": "shuxin-0411",
+   "title": "致王志之",
+   "recipient": "王志之",
+   "date": "1933-02-02",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-02-03",
+     "sentence": "午後寄王志之信並張天翼自傳"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0412",
+   "work": "shuxin-0412",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1933-02-02",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-02-03",
+     "sentence": "寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0413",
+   "work": "shuxin-0413",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-02-05",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-02-06",
+     "sentence": "寄鄭振鐸信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0414",
+   "work": "shuxin-0414",
+   "title": "致趙家璧",
+   "recipient": "趙家璧",
+   "date": "1933-02-06",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0415",
+   "work": "shuxin-0415",
+   "title": "致曹靖華",
+   "recipient": "曹靖華",
+   "date": "1933-02-09",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0416",
+   "work": "shuxin-0416",
+   "title": "致趙家璧",
+   "recipient": "趙家璧",
+   "date": "1933-02-10",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0417",
+   "work": "shuxin-0417",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1933-02-12",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-02-13",
+     "sentence": "寄靜農信並《豎琴》六本"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0418",
+   "work": "shuxin-0418",
+   "title": "致程琪英",
+   "recipient": "程琪英",
+   "date": "1933-02-13",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0419",
+   "work": "shuxin-0419",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-02-14",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0420",
+   "work": "shuxin-0420",
+   "title": "致黎烈文",
+   "recipient": "黎烈文",
+   "date": "1933-02-23",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-02-24",
+     "sentence": "上午寄黎烈文信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0421",
+   "work": "shuxin-0421",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-02-26",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-02-27",
+     "sentence": "寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0422",
+   "work": "shuxin-0422",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1933-03-01",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1350",
+   "work": "shuxin-1350",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1933-03-01",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-03-02",
+     "sentence": "寄增田君信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0423",
+   "work": "shuxin-0423",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1933-03-02",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-03-03",
+     "sentence": "下午寄季巿信並代買書二本"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0424",
+   "work": "shuxin-0424",
+   "title": "致姚克",
+   "recipient": "姚克",
+   "date": "1933-03-05",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-03-05",
+     "sentence": "得姚克信二封，下午復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0425",
+   "work": "shuxin-0425",
+   "title": "致趙家璧",
+   "recipient": "趙家璧",
+   "date": "1933-03-10",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-03-10",
+     "sentence": "得趙家璧信，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0426",
+   "work": "shuxin-0426",
+   "title": "致李霽野",
+   "recipient": "李霽野",
+   "date": "1933-03-10",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-03-10",
+     "sentence": "寄李霽野信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0427",
+   "work": "shuxin-0427",
+   "title": "致開明書店",
+   "recipient": "開明書店",
+   "date": "1933-03-11",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-03-11",
+     "sentence": "晚寄開明書店信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0428",
+   "work": "shuxin-0428",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1933-03-11",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 2 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-03-13",
+     "sentence": "下午寄靜農信並照片一枚"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0429",
+   "work": "shuxin-0429",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-03-15",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0430",
+   "work": "shuxin-0430",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-03-20",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-03-21",
+     "sentence": "午後寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0431",
+   "work": "shuxin-0431",
+   "title": "致姚克",
+   "recipient": "姚克",
+   "date": "1933-03-22",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-03-22",
+     "sentence": "得姚克信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0432",
+   "work": "shuxin-0432",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1933-03-25",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-03-25",
+     "sentence": "下午寄靜農信並《蕭伯納在上海》六本"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0433",
+   "work": "shuxin-0433",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-03-25",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-03-25",
+     "sentence": "寄小峯信並校稿"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0434",
+   "work": "shuxin-0434",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-03-31",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-03-31",
+     "sentence": "寄小峯信並校稿"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1351",
+   "work": "shuxin-1351",
+   "title": "致山本初枝",
+   "recipient": "山本初枝",
+   "date": "1933-04-01",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1352",
+   "work": "shuxin-1352",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1933-04-02",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-04-03",
+     "sentence": "寄增田君信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0435",
+   "work": "shuxin-0435",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-04-05",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-04-05",
+     "sentence": "夜寄小峯信並校稿五葉"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0436",
+   "work": "shuxin-0436",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-04-13",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0437",
+   "work": "shuxin-0437",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1933-04-16",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-04-16",
+     "sentence": "下午寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1353",
+   "work": "shuxin-1353",
+   "title": "致內山嘉吉",
+   "recipient": "內山嘉吉",
+   "date": "1933-04-19",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0438",
+   "work": "shuxin-0438",
+   "title": "致姚克",
+   "recipient": "姚克",
+   "date": "1933-04-20",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-04-20",
+     "sentence": "寄姚克信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0439",
+   "work": "shuxin-0439",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-04-20",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-04-20",
+     "sentence": "寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0440",
+   "work": "shuxin-0440",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-04-26",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0441",
+   "work": "shuxin-0441",
+   "title": "致施蟄存",
+   "recipient": "施蟄存",
+   "date": "1933-05-01",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0442",
+   "work": "shuxin-0442",
+   "title": "致王志之",
+   "recipient": "王志之",
+   "date": "1933-05-03",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0443",
+   "work": "shuxin-0443",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-05-03",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-05-03",
+     "sentence": "下午得小峯信並《兩地書》版稅泉百二十五，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0444",
+   "work": "shuxin-0444",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1933-05-03",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-05-03",
+     "sentence": "晚得季巿信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0445",
+   "work": "shuxin-0445",
+   "title": "致黎烈文（1）",
+   "recipient": "黎烈文",
+   "date": "1933-05-04",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-05-04",
+     "sentence": "下午得黎烈文信，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0446",
+   "work": "shuxin-0446",
+   "title": "致黎烈文（2）",
+   "recipient": "黎烈文",
+   "date": "1933-05-04",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0447",
+   "work": "shuxin-0447",
+   "title": "致曹聚仁",
+   "recipient": "曹聚仁",
+   "date": "1933-05-07",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-05-07",
+     "sentence": "得曹聚仁信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0448",
+   "work": "shuxin-0448",
+   "title": "致章廷謙",
+   "recipient": "章廷謙",
+   "date": "1933-05-08",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-05-09",
+     "sentence": "午後寄矛塵信並《兩地書》二"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0449",
+   "work": "shuxin-0449",
+   "title": "致鄒韜奮",
+   "recipient": "鄒韜奮",
+   "date": "1933-05-09",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-05-09",
+     "sentence": "寄鄒韜奮信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0450",
+   "work": "shuxin-0450",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1933-05-10",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-05-10",
+     "sentence": "午後寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0451",
+   "work": "shuxin-0451",
+   "title": "致王志之",
+   "recipient": "王志之",
+   "date": "1933-05-10",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-05-10",
+     "sentence": "得志之信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0452",
+   "work": "shuxin-0452",
+   "title": "致姚克",
+   "recipient": "姚克",
+   "date": "1933-05-11",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-05-11",
+     "sentence": "夜寄姚克信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0453",
+   "work": "shuxin-0453",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-05-14",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-05-15",
+     "sentence": "得小峯信並本月分版稅二百，《墳》二十本，又《兩地書》五百本版稅百二十五元，即復，並交廣平印證五百枚"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1354",
+   "work": "shuxin-1354",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1933-05-20",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-05-20",
+     "sentence": "晚寄增田君信並《太平天國野史》一本"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0454",
+   "work": "shuxin-0454",
+   "title": "致周茨石",
+   "recipient": "周茨石",
+   "date": "1933-05-25",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0455",
+   "work": "shuxin-0455",
+   "title": "致黎烈文",
+   "recipient": "黎烈文",
+   "date": "1933-05-27",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0456",
+   "work": "shuxin-0456",
+   "title": "致曹聚仁",
+   "recipient": "曹聚仁",
+   "date": "1933-05-30",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-05-30",
+     "sentence": "下午寄曹聚仁信並稿"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0457",
+   "work": "shuxin-0457",
+   "title": "致曹聚仁",
+   "recipient": "曹聚仁",
+   "date": "1933-06-03",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0458",
+   "work": "shuxin-0458",
+   "title": "致黎烈文",
+   "recipient": "黎烈文",
+   "date": "1933-06-07",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-06-08",
+     "sentence": "寄黎烈文信並稿二"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0459",
+   "work": "shuxin-0459",
+   "title": "致姚克",
+   "recipient": "姚克",
+   "date": "1933-06-18",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-06-18",
+     "sentence": "得姚克信，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0460",
+   "work": "shuxin-0460",
+   "title": "致曹聚仁",
+   "recipient": "曹聚仁",
+   "date": "1933-06-18",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0461",
+   "work": "shuxin-0461",
+   "title": "致趙家璧",
+   "recipient": "趙家璧",
+   "date": "1933-06-19",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-06-20",
+     "sentence": "寄趙家璧信並印證四千枚"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0462",
+   "work": "shuxin-0462",
+   "title": "致林語堂",
+   "recipient": "林語堂",
+   "date": "1933-06-20",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0463",
+   "work": "shuxin-0463",
+   "title": "致榴花社",
+   "recipient": "榴花社",
+   "date": "1933-06-20",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0464",
+   "work": "shuxin-0464",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-06-25",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-06-26",
+     "sentence": "寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1355",
+   "work": "shuxin-1355",
+   "title": "致山本初枝",
+   "recipient": "山本初枝",
+   "date": "1933-06-25",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1356",
+   "work": "shuxin-1356",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1933-06-25",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-06-26",
+     "sentence": "寄增田君信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0465",
+   "work": "shuxin-0465",
+   "title": "致王志之",
+   "recipient": "王志之",
+   "date": "1933-06-26",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-06-27",
+     "sentence": "上午寄王志之信並《兩地書》一本"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0466",
+   "work": "shuxin-0466",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1933-06-28",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-06-28",
+     "sentence": "得靜農信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0467",
+   "work": "shuxin-0467",
+   "title": "致羅清楨",
+   "recipient": "羅清楨",
+   "date": "1933-07-06",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0468",
+   "work": "shuxin-0468",
+   "title": "致黎烈文",
+   "recipient": "黎烈文",
+   "date": "1933-07-08",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0469",
+   "work": "shuxin-0469",
+   "title": "致曹聚仁",
+   "recipient": "曹聚仁",
+   "date": "1933-07-11",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0470",
+   "work": "shuxin-0470",
+   "title": "致母親",
+   "recipient": "母親",
+   "date": "1933-07-11",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-07-12",
+     "sentence": "上午寄母親信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1357",
+   "work": "shuxin-1357",
+   "title": "致山本初枝",
+   "recipient": "山本初枝",
+   "date": "1933-07-11",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1358",
+   "work": "shuxin-1358",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1933-07-11",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-07-12",
+     "sentence": "寄增田君信並海嬰照相一張，《兩地書》及《雜感選集》各一本"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0471",
+   "work": "shuxin-0471",
+   "title": "致黎烈文",
+   "recipient": "黎烈文",
+   "date": "1933-07-14",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-07-14",
+     "sentence": "下午寄黎烈文信並稿"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0472",
+   "work": "shuxin-0472",
+   "title": "致羅清楨",
+   "recipient": "羅清楨",
+   "date": "1933-07-18",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0473",
+   "work": "shuxin-0473",
+   "title": "致施蟄存",
+   "recipient": "施蟄存",
+   "date": "1933-07-18",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0474",
+   "work": "shuxin-0474",
+   "title": "致黎烈文",
+   "recipient": "黎烈文",
+   "date": "1933-07-22",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-07-22",
+     "sentence": "得黎烈文信，夜復，附稿一篇"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0475",
+   "work": "shuxin-0475",
+   "title": "致黎烈文",
+   "recipient": "黎烈文",
+   "date": "1933-07-29",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-07-29",
+     "sentence": "晚寄黎烈文信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0476",
+   "work": "shuxin-0476",
+   "title": "致呂蓬尊",
+   "recipient": "呂蓬尊",
+   "date": "1933-08-01",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-08-01",
+     "sentence": "得呂蓬尊信，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0477",
+   "work": "shuxin-0477",
+   "title": "致何家駿、陳企霞",
+   "recipient": "何家駿、陳企霞",
+   "date": "1933-08-01",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-08-01",
+     "sentence": "得陳企霞等信，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0478",
+   "work": "shuxin-0478",
+   "title": "致胡今虛",
+   "recipient": "胡今虛",
+   "date": "1933-08-01",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0479",
+   "work": "shuxin-0479",
+   "title": "致科學新聞社",
+   "recipient": "科學新聞社",
+   "date": "1933-08-01",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0480",
+   "work": "shuxin-0480",
+   "title": "致黎烈文",
+   "recipient": "黎烈文",
+   "date": "1933-08-03",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0481",
+   "work": "shuxin-0481",
+   "title": "致趙家璧",
+   "recipient": "趙家璧",
+   "date": "1933-08-04",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0482",
+   "work": "shuxin-0482",
+   "title": "致趙家璧",
+   "recipient": "趙家璧",
+   "date": "1933-08-07",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-08-07",
+     "sentence": "寄趙家璧信並木版書序一篇"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0483",
+   "work": "shuxin-0483",
+   "title": "致李霽野",
+   "recipient": "李霽野",
+   "date": "1933-08-09",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-08-09",
+     "sentence": "得霽野信，附與靖華箋及其版稅二百五十五元，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0484",
+   "work": "shuxin-0484",
+   "title": "致杜衡",
+   "recipient": "杜衡",
+   "date": "1933-08-10",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0485",
+   "work": "shuxin-0485",
+   "title": "致董永舒",
+   "recipient": "董永舒",
+   "date": "1933-08-13",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0486",
+   "work": "shuxin-0486",
+   "title": "致杜衡",
+   "recipient": "杜衡",
+   "date": "1933-08-14",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0487",
+   "work": "shuxin-0487",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1933-08-20",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0488",
+   "work": "shuxin-0488",
+   "title": "致杜衡",
+   "recipient": "杜衡",
+   "date": "1933-08-20",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0489",
+   "work": "shuxin-0489",
+   "title": "致杜衡",
+   "recipient": "杜衡",
+   "date": "1933-08-27",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-08-28",
+     "sentence": "上午寄杜衡信並稿一篇，書兩本，又蕭蔘譯稿一篇"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0490",
+   "work": "shuxin-0490",
+   "title": "致開明書店",
+   "recipient": "開明書店",
+   "date": "1933-08-30",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-08-30",
+     "sentence": "上午寄開明書店信，附未名社函"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0491",
+   "work": "shuxin-0491",
+   "title": "致曹聚仁",
+   "recipient": "曹聚仁",
+   "date": "1933-09-01",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-09-01",
+     "sentence": "得曹聚仁信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0494",
+   "work": "shuxin-0494",
+   "title": "致曹聚仁",
+   "recipient": "曹聚仁",
+   "date": "1933-09-07",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-09-08",
+     "sentence": "寄曹聚仁信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0492",
+   "work": "shuxin-0492",
+   "title": "致曹靖華（1）",
+   "recipient": "曹靖華",
+   "date": "1933-09-07",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0493",
+   "work": "shuxin-0493",
+   "title": "致曹靖華（2）",
+   "recipient": "曹靖華",
+   "date": "1933-09-07",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0495",
+   "work": "shuxin-0495",
+   "title": "致杜衡",
+   "recipient": "杜衡",
+   "date": "1933-09-10",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-09-11",
+     "sentence": "上午寄杜衡信並譯稿一篇"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0496",
+   "work": "shuxin-0496",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1933-09-19",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0497",
+   "work": "shuxin-0497",
+   "title": "致黎烈文",
+   "recipient": "黎烈文",
+   "date": "1933-09-20",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-09-21",
+     "sentence": "上午寄黎烈文信並稿二篇"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0498",
+   "work": "shuxin-0498",
+   "title": "致曹聚仁",
+   "recipient": "曹聚仁",
+   "date": "1933-09-21",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-09-22",
+     "sentence": "晨寄曹聚仁信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0499",
+   "work": "shuxin-0499",
+   "title": "致姚克",
+   "recipient": "姚克",
+   "date": "1933-09-24",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-09-24",
+     "sentence": "得姚克信二函，並梁以俅君所作畫像一幅，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1359",
+   "work": "shuxin-1359",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1933-09-24",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0500",
+   "work": "shuxin-0500",
+   "title": "致羅清楨",
+   "recipient": "羅清楨",
+   "date": "1933-09-29",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0501",
+   "work": "shuxin-0501",
+   "title": "致胡今虛",
+   "recipient": "胡今虛",
+   "date": "1933-09-29",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0502",
+   "work": "shuxin-0502",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-09-29",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1360",
+   "work": "shuxin-1360",
+   "title": "致山本初枝",
+   "recipient": "山本初枝",
+   "date": "1933-09-29",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1441",
+   "work": "shuxin-1441",
+   "title": "致母親",
+   "recipient": "母親",
+   "date": "1933-09-29",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-09-30",
+     "sentence": "上午寄母親信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0503",
+   "work": "shuxin-0503",
+   "title": "致姚克",
+   "recipient": "姚克",
+   "date": "1933-10-02",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-02",
+     "sentence": "上午得姚克信，午後復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0504",
+   "work": "shuxin-0504",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-10-02",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-03",
+     "sentence": "寄振鐸信並還箋樣"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0505",
+   "work": "shuxin-0505",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-10-03",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-04",
+     "sentence": "上午寄西諦信並泉四百"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0506",
+   "work": "shuxin-0506",
+   "title": "致胡今虛",
+   "recipient": "胡今虛",
+   "date": "1933-10-07",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1361",
+   "work": "shuxin-1361",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1933-10-07",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-07",
+     "sentence": "得增田君信，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0507",
+   "work": "shuxin-0507",
+   "title": "致趙家璧",
+   "recipient": "趙家璧",
+   "date": "1933-10-08",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0508",
+   "work": "shuxin-0508",
+   "title": "致胡今虛",
+   "recipient": "胡今虛",
+   "date": "1933-10-09",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0509",
+   "work": "shuxin-0509",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-10-11",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-11",
+     "sentence": "上午得西諦信，午後復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0510",
+   "work": "shuxin-0510",
+   "title": "致陶亢德",
+   "recipient": "陶亢德",
+   "date": "1933-10-18",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0511",
+   "work": "shuxin-0511",
+   "title": "致鄭振鐸（1）",
+   "recipient": "鄭振鐸",
+   "date": "1933-10-19",
+   "confidence": "medium",
+   "reason": "同日數信，依序對應日記各句",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-19",
+     "sentence": "午後得振鐸信並箋樣一包，《北平圖書館輿圖版畫展覽會目錄》三本，下午復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0512",
+   "work": "shuxin-0512",
+   "title": "致鄭振鐸（2）",
+   "recipient": "鄭振鐸",
+   "date": "1933-10-19",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-19",
+     "sentence": "晚又寄西諦信，並還箋樣及贈《僞自由書》一本"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0513",
+   "work": "shuxin-0513",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-10-21",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-21",
+     "sentence": "上午得西諦信，下午復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0514",
+   "work": "shuxin-0514",
+   "title": "致曹靖華",
+   "recipient": "曹靖華",
+   "date": "1933-10-21",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0515",
+   "work": "shuxin-0515",
+   "title": "致王熙之",
+   "recipient": "王熙之",
+   "date": "1933-10-21",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0516",
+   "work": "shuxin-0516",
+   "title": "致姚克",
+   "recipient": "姚克",
+   "date": "1933-10-21",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0517",
+   "work": "shuxin-0517",
+   "title": "致陶亢德",
+   "recipient": "陶亢德",
+   "date": "1933-10-23",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-23",
+     "sentence": "得陶亢德信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0518",
+   "work": "shuxin-0518",
+   "title": "致羅清楨",
+   "recipient": "羅清楨",
+   "date": "1933-10-26",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0519",
+   "work": "shuxin-0519",
+   "title": "致陶亢德",
+   "recipient": "陶亢德",
+   "date": "1933-10-27",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-27",
+     "sentence": "午後得陶亢德信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0520",
+   "work": "shuxin-0520",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-10-27",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-27",
+     "sentence": "得西諦信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0521",
+   "work": "shuxin-0521",
+   "title": "致胡今虛",
+   "recipient": "胡今虛",
+   "date": "1933-10-27",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-28",
+     "sentence": "上午得胡今虛信，午後復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0522",
+   "work": "shuxin-0522",
+   "title": "致胡今虛",
+   "recipient": "胡今虛",
+   "date": "1933-10-28",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1349",
+   "work": "shuxin-1349",
+   "title": "致山本初枝",
+   "recipient": "山本初枝",
+   "date": "1933-10-30",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1362",
+   "work": "shuxin-1362",
+   "title": "致山本初枝",
+   "recipient": "山本初枝",
+   "date": "1933-10-30",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0523",
+   "work": "shuxin-0523",
+   "title": "致曹靖華",
+   "recipient": "曹靖華",
+   "date": "1933-10-31",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-10-31",
+     "sentence": "得靖華信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0524",
+   "work": "shuxin-0524",
+   "title": "致陶亢德",
+   "recipient": "陶亢德",
+   "date": "1933-11-02",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-02",
+     "sentence": "得陶亢德信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0525",
+   "work": "shuxin-0525",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-11-03",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-03",
+     "sentence": "得西諦信並箋樣一卷，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0526",
+   "work": "shuxin-0526",
+   "title": "致姚克",
+   "recipient": "姚克",
+   "date": "1933-11-05",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0527",
+   "work": "shuxin-0527",
+   "title": "致曹靖華",
+   "recipient": "曹靖華",
+   "date": "1933-11-08",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-08",
+     "sentence": "午後寄靖華信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0528",
+   "work": "shuxin-0528",
+   "title": "致吳渤",
+   "recipient": "吳渤",
+   "date": "1933-11-09",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0529",
+   "work": "shuxin-0529",
+   "title": "致曹聚仁",
+   "recipient": "曹聚仁",
+   "date": "1933-11-10",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-10",
+     "sentence": "午後寄曹聚仁信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0530",
+   "work": "shuxin-0530",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-11-11",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-11",
+     "sentence": "上午得西諦信，午後復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0531",
+   "work": "shuxin-0531",
+   "title": "致吳渤",
+   "recipient": "吳渤",
+   "date": "1933-11-12",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0532",
+   "work": "shuxin-0532",
+   "title": "致母親",
+   "recipient": "母親",
+   "date": "1933-11-12",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-13",
+     "sentence": "上午寄母親信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0533",
+   "work": "shuxin-0533",
+   "title": "致杜衡",
+   "recipient": "杜衡",
+   "date": "1933-11-12",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0534",
+   "work": "shuxin-0534",
+   "title": "致陶亢德",
+   "recipient": "陶亢德",
+   "date": "1933-11-13",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-13",
+     "sentence": "得陶亢德信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0535",
+   "work": "shuxin-0535",
+   "title": "致曹聚仁",
+   "recipient": "曹聚仁",
+   "date": "1933-11-13",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1363",
+   "work": "shuxin-1363",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1933-11-13",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-13",
+     "sentence": "晚寄增田君信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0536",
+   "work": "shuxin-0536",
+   "title": "致曹靖華",
+   "recipient": "曹靖華",
+   "date": "1933-11-14",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-14",
+     "sentence": "得靖華信並蘇聯作家木刻五十六幅，晚復，並附《四十一》後記一篇"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1364",
+   "work": "shuxin-1364",
+   "title": "致山本初枝",
+   "recipient": "山本初枝",
+   "date": "1933-11-14",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0538",
+   "work": "shuxin-0538",
+   "title": "致姚克",
+   "recipient": "姚克",
+   "date": "1933-11-15",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0537",
+   "work": "shuxin-0537",
+   "title": "致徐懋庸（1）",
+   "recipient": "徐懋庸",
+   "date": "1933-11-15",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-15",
+     "sentence": "得徐懋庸信並《托爾斯泰傳》一本，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0539",
+   "work": "shuxin-0539",
+   "title": "致吳渤",
+   "recipient": "吳渤",
+   "date": "1933-11-16",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-16",
+     "sentence": "午後得吳渤信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0540",
+   "work": "shuxin-0540",
+   "title": "致徐懋庸",
+   "recipient": "徐懋庸",
+   "date": "1933-11-17",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-18",
+     "sentence": "午後寄徐懋庸信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0541",
+   "work": "shuxin-0541",
+   "title": "致徐懋庸",
+   "recipient": "徐懋庸",
+   "date": "1933-11-19",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-19",
+     "sentence": "得徐懋庸信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0542",
+   "work": "shuxin-0542",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-11-20",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-20",
+     "sentence": "下午得西諦信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0543",
+   "work": "shuxin-0543",
+   "title": "致曹聚仁",
+   "recipient": "曹聚仁",
+   "date": "1933-11-20",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-20",
+     "sentence": "寄曹聚仁信並稿"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0544",
+   "work": "shuxin-0544",
+   "title": "致蕭三",
+   "recipient": "蕭三",
+   "date": "1933-11-24",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0545",
+   "work": "shuxin-0545",
+   "title": "致曹靖華（1）",
+   "recipient": "曹靖華",
+   "date": "1933-11-25",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-11-26",
+     "sentence": "上午寄靖華信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0546",
+   "work": "shuxin-0546",
+   "title": "致曹靖華（2）",
+   "recipient": "曹靖華",
+   "date": "1933-11-25",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1367",
+   "work": "shuxin-1367",
+   "title": "致內山完造",
+   "recipient": "內山完造",
+   "date": "1933-12",
+   "confidence": "none",
+   "reason": "僅知年月，無法配對",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0547",
+   "work": "shuxin-0547",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-12-02",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-02",
+     "sentence": "午後得西諦信並《北平箋譜》序稿，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1365",
+   "work": "shuxin-1365",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1933-12-02",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-02",
+     "sentence": "得增田君信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0548",
+   "work": "shuxin-0548",
+   "title": "致陳鐵耕",
+   "recipient": "陳鐵耕",
+   "date": "1933-12-04",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-04",
+     "sentence": "夜寄鐵耕信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0549",
+   "work": "shuxin-0549",
+   "title": "致羅清楨",
+   "recipient": "羅清楨",
+   "date": "1933-12-05",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-05",
+     "sentence": "午後得羅清楨信並木刻七幅，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0550",
+   "work": "shuxin-0550",
+   "title": "致陶亢德",
+   "recipient": "陶亢德",
+   "date": "1933-12-05",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-05",
+     "sentence": "得陶亢德信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0551",
+   "work": "shuxin-0551",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-12-05",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-05",
+     "sentence": "寄西諦信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0552",
+   "work": "shuxin-0552",
+   "title": "致姚克",
+   "recipient": "姚克",
+   "date": "1933-12-05",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0553",
+   "work": "shuxin-0553",
+   "title": "致陳鐵耕",
+   "recipient": "陳鐵耕",
+   "date": "1933-12-06",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0554",
+   "work": "shuxin-0554",
+   "title": "致吳渤",
+   "recipient": "吳渤",
+   "date": "1933-12-06",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-06",
+     "sentence": "得吳渤信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0555",
+   "work": "shuxin-0555",
+   "title": "致羅清楨",
+   "recipient": "羅清楨",
+   "date": "1933-12-07",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-07",
+     "sentence": "得羅清楨信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0556",
+   "work": "shuxin-0556",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-12-09",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-10",
+     "sentence": "上午寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-1442",
+   "work": "shuxin-1442",
+   "title": "致高植",
+   "recipient": "高植",
+   "date": "1933-12-09",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-09",
+     "sentence": "得高植信，午後復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0557",
+   "work": "shuxin-0557",
+   "title": "致母親",
+   "recipient": "母親",
+   "date": "1933-12-19",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-19",
+     "sentence": "寄母親信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0558",
+   "work": "shuxin-0558",
+   "title": "致吳渤",
+   "recipient": "吳渤",
+   "date": "1933-12-19",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0559",
+   "work": "shuxin-0559",
+   "title": "致何白濤",
+   "recipient": "何白濤",
+   "date": "1933-12-19",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-19",
+     "sentence": "下午得何白濤信並木刻三幅，晚復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0560",
+   "work": "shuxin-0560",
+   "title": "致姚克",
+   "recipient": "姚克",
+   "date": "1933-12-19",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0561",
+   "work": "shuxin-0561",
+   "title": "致曹靖華",
+   "recipient": "曹靖華",
+   "date": "1933-12-20",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-20",
+     "sentence": "得靖華信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0562",
+   "work": "shuxin-0562",
+   "title": "致鄭野夫",
+   "recipient": "鄭野夫",
+   "date": "1933-12-20",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-20",
+     "sentence": "得鄭野夫信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0563",
+   "work": "shuxin-0563",
+   "title": "致徐懋庸",
+   "recipient": "徐懋庸",
+   "date": "1933-12-20",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-20",
+     "sentence": "得徐懋庸信，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0564",
+   "work": "shuxin-0564",
+   "title": "致鄭振鐸",
+   "recipient": "鄭振鐸",
+   "date": "1933-12-20",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-20",
+     "sentence": "得西諦信，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0565",
+   "work": "shuxin-0565",
+   "title": "致黎烈文",
+   "recipient": "黎烈文",
+   "date": "1933-12-24",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-24",
+     "sentence": "得黎烈文信並贈自譯《醫學的勝利》一本，下午復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0566",
+   "work": "shuxin-0566",
+   "title": "致李小峯",
+   "recipient": "李小峯",
+   "date": "1933-12-26",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-26",
+     "sentence": "午後寄小峯信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0567",
+   "work": "shuxin-0567",
+   "title": "致王熙之",
+   "recipient": "王熙之",
+   "date": "1933-12-26",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0568",
+   "work": "shuxin-0568",
+   "title": "致羅清楨",
+   "recipient": "羅清楨",
+   "date": "1933-12-26",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0569",
+   "work": "shuxin-0569",
+   "title": "致臺靜農",
+   "recipient": "臺靜農",
+   "date": "1933-12-27",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-1366",
+   "work": "shuxin-1366",
+   "title": "致增田涉",
+   "recipient": "增田涉",
+   "date": "1933-12-27",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-27",
+     "sentence": "下午得增田君信，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0570",
+   "work": "shuxin-0570",
+   "title": "致陶亢德",
+   "recipient": "陶亢德",
+   "date": "1933-12-28",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1933-12-29",
+     "sentence": "上午寄陶亢德信並志之來稿二篇"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0571",
+   "work": "shuxin-0571",
+   "title": "致王志",
+   "recipient": "王志",
+   "date": "1933-12-28",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
   }
  ]
 }
