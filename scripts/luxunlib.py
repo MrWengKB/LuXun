@@ -24,7 +24,7 @@ def by_year():
     """尚未錄入正文的年份才列逐日外部連結（1932 年已錄入，不列）。"""
     res = {}
     for d, n, note in entries():
-        if d.year in (1932, 1933):
+        if d.year >= 1932:
             continue
         res.setdefault(d.year, {}).setdefault(d.month, []).append(
             {"day": d.day, "date": d.isoformat(), "url": f"{BASE}{n}/", "note": note})

@@ -1,9 +1,9 @@
 {
  "_說明": "日記篇名連結審閱清單。把 pending 改為 confirmed（連結）或 rejected（不連結）；多個 candidates 時，建置取第一個。執行 scripts/diary_links.py 會保留人工已定的 confirmed/rejected。",
  "counts": {
-  "auto": 276,
+  "auto": 344,
   "confirmed": 0,
-  "pending": 34,
+  "pending": 66,
   "rejected": 0
  },
  "entries": [
@@ -4926,6 +4926,1550 @@
      "id": "weiziyou",
      "title": "偽自由書",
      "url": "works/weiziyou/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-01-15",
+   "title": "一天的工作",
+   "context": "往良友圖書公司交《一天的工作》附記一篇，印證四千。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-30",
+     "title": "一天的工作",
+     "url": "works/translations.html#t-tr-30"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-016",
+     "title": "一天的工作",
+     "url": "works/buyi-yiwen/buyi-yiwen-016.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-02-03",
+   "title": "南腔北調集",
+   "context": "克力》一本，譯者所贈。下午編《南腔北調集》訖。晚蘊如及三弟來，",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "nanqiang",
+     "title": "南腔北調集",
+     "url": "works/nanqiang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-03-01",
+   "title": "南腔北調集",
+   "context": "馬書店信並版稅二百，夜復。校《南腔北調集》起。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "nanqiang",
+     "title": "南腔北調集",
+     "url": "works/nanqiang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-03-12",
+   "title": "吶喊",
+   "context": "木刻一卷。理髮。北新書局持來《吶喊》等十本，付印證五千。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "nahan",
+     "title": "吶喊",
+     "url": "works/nahan/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-03-16",
+   "title": "南腔北調集",
+   "context": "一側面》一本，二元八角。夜校《南腔北調集》訖。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "nanqiang",
+     "title": "南腔北調集",
+     "url": "works/nanqiang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-04-11",
+   "title": "唐宋傳奇集",
+   "context": "說稿。夜得小峯信並版稅二百，《唐宋傳奇集》紙版一包，書面鋅版兩",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "tangsong",
+     "title": "唐宋傳奇集",
+     "url": "works/tangsong/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-05-17",
+   "title": "唐宋傳奇集",
+   "context": "誼，爲之黯然。下午費君來並交《唐宋傳奇集》合本十冊，又得小峯信",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "tangsong",
+     "title": "唐宋傳奇集",
+     "url": "works/tangsong/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-05-18",
+   "title": "孔乙己",
+   "context": "紫佩信，即復。得劉峴信並木刻《孔乙己》一本，單片十一張，夜",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "nahan-003",
+     "title": "孔乙己",
+     "url": "works/nahan/nahan-003.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-05-19",
+   "title": "唐宋傳奇集",
+   "context": "收條，囑其改寫。達夫來，贈以《唐宋傳奇集》、《南腔北調集》各一",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "tangsong",
+     "title": "唐宋傳奇集",
+     "url": "works/tangsong/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-05-19",
+   "title": "南腔北調集",
+   "context": "達夫來，贈以《唐宋傳奇集》、《南腔北調集》各一本。晚蘊如及三弟",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "nanqiang",
+     "title": "南腔北調集",
+     "url": "works/nanqiang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-06-01",
+   "title": "唐宋傳奇集",
+   "context": "》寄原作者，計三包十二本。以《唐宋傳奇集》各一本寄增田及霧城。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "tangsong",
+     "title": "唐宋傳奇集",
+     "url": "works/tangsong/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-06-06",
+   "title": "小約翰",
+   "context": "一本，十元。下午北新書局送來《小約翰》及《桃色之云》紙版各",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-13",
+     "title": "小約翰",
+     "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-06-06",
+   "title": "兩地書",
+   "context": "《桃色之云》紙版各一副，付以《兩地書》印證千五百。寄烈文信",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-06-15",
+   "title": "兩地書",
+   "context": "角。北新書局送來版稅二百，又《兩地書》者一百。夜同廣平往光",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-06-17",
+   "title": "南腔北調集",
+   "context": "期。晴，風。午後得北平翻印本《南腔北調集》一本，似靜農寄來。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "nanqiang",
+     "title": "南腔北調集",
+     "url": "works/nanqiang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-06-21",
+   "title": "準風月談",
+   "context": "，下午復。夜風較大而旋止。編《準風月談》起。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "zhunfengyue",
+     "title": "准風月談",
+     "url": "works/zhunfengyue/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-07-04",
+   "title": "小說",
+   "context": "上午得梁得所信並《小說》半月刊。得《オブロモ",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "guxiaoshuo-007",
+     "title": "小說",
+     "url": "works/guxiaoshuo/guxiaoshuo-007.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-07-16",
+   "title": "準風月談",
+   "context": "韋素園》文一篇，三千餘字。校《準風月談》起。浴。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "zhunfengyue",
+     "title": "准風月談",
+     "url": "works/zhunfengyue/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-08-20",
+   "title": "門外文談",
+   "context": "下午得小山信。得羅生信。晚寫《門外文談》訖，約萬字。夜蘊如及",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "qiejieting-019",
+     "title": "門外文談",
+     "url": "works/qiejieting/qiejieting-019.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-08-22",
+   "title": "門外文談",
+   "context": "保宗同復羅生信。寄吳景崧信並《門外文談》稿一篇。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "qiejieting-019",
+     "title": "門外文談",
+     "url": "works/qiejieting/qiejieting-019.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-09-03",
+   "title": "毀滅",
+   "context": "之介信，即復。復李天元信並寄《毀滅》及《雜感選集》各一本",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-26",
+     "title": "毀滅",
+     "url": "works/translations.html#t-tr-26"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-014",
+     "title": "毀滅",
+     "url": "works/buyi-yiwen/buyi-yiwen-014.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-10-27",
+   "title": "準風月談",
+   "context": "。得劉峴信並木刻一卷。午後寫《準風月談》後記畢。下午復西諦信",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "zhunfengyue",
+     "title": "准風月談",
+     "url": "works/zhunfengyue/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-11-14",
+   "title": "桃色的云",
+   "context": "復。下午河清來。生活書店送來《桃色的云》十本。內山書店送來英",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-09",
+     "title": "桃色的雲",
+     "url": "works/translations.html#t-tr-09"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-004",
+     "title": "桃色的云",
+     "url": "works/buyi-yiwen/buyi-yiwen-004.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-11-25",
+   "title": "準風月談",
+   "context": "向》稿一篇。下午西諦來。夜校《準風月談》訖。九時熱三十七度五",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "zhunfengyue",
+     "title": "准風月談",
+     "url": "works/zhunfengyue/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-12-04",
+   "title": "小約翰",
+   "context": "髮。得蕭軍信。晚河清來並持來《小約翰》十本。夜風。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-13",
+     "title": "小約翰",
+     "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-12-10",
+   "title": "桃色的云",
+   "context": "即復。得蕭軍信，下午復，並寄《桃色的云》、《小約翰》、《豎琴",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-09",
+     "title": "桃色的雲",
+     "url": "works/translations.html#t-tr-09"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-004",
+     "title": "桃色的云",
+     "url": "works/buyi-yiwen/buyi-yiwen-004.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-12-10",
+   "title": "小約翰",
+   "context": "，下午復，並寄《桃色的云》、《小約翰》、《豎琴》、《一天的",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-13",
+     "title": "小約翰",
+     "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-12-10",
+   "title": "豎琴",
+   "context": "寄《桃色的云》、《小約翰》、《豎琴》、《一天的工作》各一",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-12-10",
+   "title": "一天的工作",
+   "context": "云》、《小約翰》、《豎琴》、《一天的工作》各一本。寄紫佩信並書",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-30",
+     "title": "一天的工作",
+     "url": "works/translations.html#t-tr-30"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-016",
+     "title": "一天的工作",
+     "url": "works/buyi-yiwen/buyi-yiwen-016.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-12-14",
+   "title": "小約翰",
+   "context": "共泉四元三角。晚烈文來，贈以《小約翰》一本。河清來並交《譯",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-13",
+     "title": "小約翰",
+     "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-12-18",
+   "title": "雪",
+   "context": "園豫菜館定菜。下午得河清信並《雪》一本，《譯文》五本。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "yecao-008",
+     "title": "雪",
+     "url": "works/yecao/yecao-008.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-12-19",
+   "title": "準風月談",
+   "context": "上午復金肇野信。《準風月談》出版，分贈相識者。內",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "zhunfengyue",
+     "title": "准風月談",
+     "url": "works/zhunfengyue/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1934-12-21",
+   "title": "集外集",
+   "context": "午前以《集外集》序稿寄楊霽云。午晴。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "jiwaiji",
+     "title": "集外集",
+     "url": "works/jiwaiji/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-01-07",
+   "title": "臉譜臆測",
+   "context": "一本。得阿芷信並檢查官所禁之《臉譜臆測》稿一篇。下午得趙家璧",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "qiejieting-026",
+     "title": "臉譜臆測",
+     "url": "works/qiejieting/qiejieting-026.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-01-23",
+   "title": "小說舊聞鈔",
+   "context": "復。得孟十還信，即復。夜重訂《小說舊聞鈔》畢。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "xiaoshuojiuwen",
+     "title": "小說舊聞鈔",
+     "url": "works/xiaoshuojiuwen/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-02-07",
+   "title": "準風月談",
+   "context": "，午後復。下午復增田君信並寄《準風月談》一本。又寄紫佩、唐訶",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "zhunfengyue",
+     "title": "准風月談",
+     "url": "works/zhunfengyue/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-02-14",
+   "title": "僞自由書",
+   "context": "並寄《南北集》等三本。寄周濤《僞自由書》等二本。復金肇野信。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "weiziyou",
+     "title": "偽自由書",
+     "url": "works/weiziyou/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-02-15",
+   "title": "死魂靈",
+   "context": "夜寄陳望道信並短文二。譯《死魂靈》一段。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-03-12",
+   "title": "死魂靈",
+   "context": "寄木刻四幅。寄谷非信。下午譯《死魂靈》第一及第二章訖，約二",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-03-25",
+   "title": "小約翰",
+   "context": "》稿費十一元二角。收生活書店《小約翰》及《桃色的云》版稅百",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-13",
+     "title": "小約翰",
+     "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-03-25",
+   "title": "桃色的云",
+   "context": "二角。收生活書店《小約翰》及《桃色的云》版稅百五十。得李樺信",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-09",
+     "title": "桃色的雲",
+     "url": "works/translations.html#t-tr-09"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-004",
+     "title": "桃色的云",
+     "url": "works/buyi-yiwen/buyi-yiwen-004.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-03-28",
+   "title": "豎琴",
+   "context": "信並泉百五十。午後得良友公司《豎琴》等版稅百五十，又三十",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-04-05",
+   "title": "死魂靈",
+   "context": "諦信。得曹聚仁信。得靖華所寄《死魂靈》插畫十二張。下午內山",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-04-10",
+   "title": "表",
+   "context": "橋醫院治齒齦。晚雨。夜再校閱《表》一過。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-15",
+     "title": "表",
+     "url": "works/translations.html#t-tr-15"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-022",
+     "title": "表",
+     "url": "works/buyi-yiwen/buyi-yiwen-022.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-04-30",
+   "title": "準風月談",
+   "context": "上午達夫來，贈以《準風月談》一本。同廣平攜海嬰往",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "zhunfengyue",
+     "title": "准風月談",
+     "url": "works/zhunfengyue/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-05-03",
+   "title": "集外集",
+   "context": "上午得烈文信。收《集外集》一本。午後復羅清楨信",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "jiwaiji",
+     "title": "集外集",
+     "url": "works/jiwaiji/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-05-14",
+   "title": "集外集",
+   "context": "上午得阿芷信。得學昭信。得《集外集》八本。夜河清來。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "jiwaiji",
+     "title": "集外集",
+     "url": "works/jiwaiji/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-05-23",
+   "title": "死魂靈",
+   "context": "個、香腸一條。午後寄西諦信並《死魂靈》第三至四章譯稿。買《",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-05-26",
+   "title": "小說舊聞鈔",
+   "context": "克力糖各二合，白鯗四片。夜校《小說舊聞鈔》起。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "xiaoshuojiuwen",
+     "title": "小說舊聞鈔",
+     "url": "works/xiaoshuojiuwen/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-06-11",
+   "title": "死魂靈",
+   "context": "麒所寄木刻八幅，稿一篇。夜譯《死魂靈》第五章起。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-06-24",
+   "title": "死魂靈",
+   "context": "先生來爲海嬰診。晚學昭來。譯《死魂靈》至第六章訖，二章共約",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-07-04",
+   "title": "死魂靈",
+   "context": "角。得孟十還信，下午復。夜譯《死魂靈》第七章起。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-07-16",
+   "title": "小說舊聞鈔",
+   "context": "明甫來談。夜浴。費君送來再版《小說舊聞鈔》十本。復懋庸信。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "xiaoshuojiuwen",
+     "title": "小說舊聞鈔",
+     "url": "works/xiaoshuojiuwen/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-07-17",
+   "title": "小說舊聞鈔",
+   "context": "即復。得李霽野信，即復。夜付《小說舊聞鈔》印證千。浴。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "xiaoshuojiuwen",
+     "title": "小說舊聞鈔",
+     "url": "works/xiaoshuojiuwen/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-07-20",
+   "title": "小約翰",
+   "context": "巿來。晚三弟來。黃河清來。收《小約翰》及《桃色之云》版稅百",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-13",
+     "title": "小約翰",
+     "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-07-26",
+   "title": "準風月談",
+   "context": "贈。寄靖華雜誌一包。寄王思遠《準風月談》三本。寄李樺精裝《引",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "zhunfengyue",
+     "title": "准風月談",
+     "url": "works/zhunfengyue/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-07-27",
+   "title": "死魂靈",
+   "context": "即復。得明甫信，即復。下午譯《死魂靈》至第八章訖，合前章共",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-08-05",
+   "title": "死魂靈",
+   "context": "家集》一部五十八本，十元。譯《死魂靈》第九章起。晚三弟來，",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-08-15",
+   "title": "表",
+   "context": "上午收生活書店所贈《表》十本。得母親信，附與",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-15",
+     "title": "表",
+     "url": "works/translations.html#t-tr-15"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-022",
+     "title": "表",
+     "url": "works/buyi-yiwen/buyi-yiwen-022.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-08-16",
+   "title": "豎琴",
+   "context": "上午得良友公司信並《豎琴》等板稅百八十元，系九",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-08-28",
+   "title": "死魂靈",
+   "context": "上午譯《死魂靈》至第十章訖，兩章共約",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-08-30",
+   "title": "表",
+   "context": "上午往生活書店付譯稿，並買《表》十五本，共泉四元二角",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-15",
+     "title": "表",
+     "url": "works/translations.html#t-tr-15"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-022",
+     "title": "表",
+     "url": "works/buyi-yiwen/buyi-yiwen-022.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-09-04",
+   "title": "門外文談",
+   "context": "午後以《門外文談》被刪之文寄谷非。得《",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "qiejieting-019",
+     "title": "門外文談",
+     "url": "works/qiejieting/qiejieting-019.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-09-15",
+   "title": "壞孩子和別的奇聞",
+   "context": "上午編契訶夫小說八篇訖，定名《壞孩子和別的奇聞》。午後得張慧所寄木刻",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-28",
+     "title": "壞孩子和別的奇聞",
+     "url": "works/translations.html#t-tr-28"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-024",
+     "title": "壞孩子和別的奇聞",
+     "url": "works/buyi-yiwen/buyi-yiwen-024.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-09-16",
+   "title": "死魂靈",
+   "context": "午後寄河清信。寄張瑩信。夜譯《死魂靈》第十一章起。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-09-17",
+   "title": "表",
+   "context": "文學大系》一部。往生活書店買《表》十本。往北新書局取《",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-15",
+     "title": "表",
+     "url": "works/translations.html#t-tr-15"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-022",
+     "title": "表",
+     "url": "works/buyi-yiwen/buyi-yiwen-022.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-09-17",
+   "title": "中國小說史略",
+   "context": "店買《表》十本。往北新書局取《中國小說史略》五本。往商務印書館訪",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "xiaoshuoshilue",
+     "title": "中國小說史略",
+     "url": "works/xiaoshuoshilue/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-09-28",
+   "title": "死魂靈",
+   "context": "。蘊如攜阿菩來，三弟來。夜譯《死魂靈》第十一章畢，約二萬二",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-09-29",
+   "title": "死魂靈",
+   "context": "晚費慎祥來並贈北瓜二枚。夜譯《死魂靈》第一部附錄起。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-10-06",
+   "title": "死魂靈",
+   "context": "得李樺信。下午寄烈文信。夜譯《死魂靈》第一部附錄完，約一萬",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-10-17",
+   "title": "表",
+   "context": "，三元八角。贈曹聚仁、徐懋庸《表》及《俄羅斯童話》各一",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-15",
+     "title": "表",
+     "url": "works/translations.html#t-tr-15"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-022",
+     "title": "表",
+     "url": "works/buyi-yiwen/buyi-yiwen-022.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-10-24",
+   "title": "死魂靈",
+   "context": "上午得魏金枝信。得河清信並《死魂靈》校稿，即開校。夜雨。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-10-27",
+   "title": "中國小說史略",
+   "context": "集社會學原理》一本，贈以日譯《中國小說史略》一本。午後同廣平攜海",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "xiaoshuoshilue",
+     "title": "中國小說史略",
+     "url": "works/xiaoshuoshilue/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-10-31",
+   "title": "死魂靈",
+   "context": "本，二元五角。夜吳朗西來。校《死魂靈》第一部訖。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-11-16",
+   "title": "死魂靈",
+   "context": "上午吳朗西來並贈《死魂靈》布面裝訂本五本。午後",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-12-19",
+   "title": "路",
+   "context": "等二包。明甫來並贈《桃園》及《路》各一本。晚張因來。復",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "sanxian-015",
+     "title": "路",
+     "url": "works/sanxian/sanxian-015.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-12-26",
+   "title": "故事新編",
+   "context": "下午得阿芷信。晚編《故事新編》並作序訖，共六萬餘字",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "gushixinbian",
+     "title": "故事新編",
+     "url": "works/gushixinbian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1935-12-27",
+   "title": "藥用植物",
+   "context": "re》十一本。得趙景深信。以《藥用植物》版權售與商務印書館，",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-17",
+     "title": "藥用植物",
+     "url": "works/translations.html#t-tr-17"
+    }
+   ]
+  },
+  {
+   "date": "1936-01-06",
+   "title": "花邊文學",
+   "context": "。得靖華信。得桂太郎信。夜編《花邊文學》訖。雨。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "bianwen",
+     "title": "花邊文學",
+     "url": "works/bianwen/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-01-16",
+   "title": "故事新編",
+   "context": "夜河清來。校《故事新編》畢。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "gushixinbian",
+     "title": "故事新編",
+     "url": "works/gushixinbian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-01-28",
+   "title": "故事新編",
+   "context": "片五十幅，楊廷賓君寄。下午得《故事新編》平裝及精裝各十本。夜",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "gushixinbian",
+     "title": "故事新編",
+     "url": "works/gushixinbian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-01-31",
+   "title": "故事新編",
+   "context": "《羊》一本，贈以《引玉集》及《故事新編》各一本。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "gushixinbian",
+     "title": "故事新編",
+     "url": "works/gushixinbian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-02-03",
+   "title": "故事新編",
+   "context": "伽信。得增田君信，晚復，並寄《故事新編》。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "gushixinbian",
+     "title": "故事新編",
+     "url": "works/gushixinbian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-02-25",
+   "title": "死魂靈",
+   "context": "往融光戲院觀《土宮祕密》。譯《死魂靈》第二部起。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-02-28",
+   "title": "故事新編",
+   "context": "後得黃蘋蓀信。晚吳朗西來並付《故事新編》等版稅泉二百五十八元",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "gushixinbian",
+     "title": "故事新編",
+     "url": "works/gushixinbian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-02-29",
+   "title": "故事新編",
+   "context": "二包。得楊霽云信，即復，並寄《故事新編》一本。下午李太太持來",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "gushixinbian",
+     "title": "故事新編",
+     "url": "works/gushixinbian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-03-25",
+   "title": "死魂靈",
+   "context": "。明甫來。夜蕭軍、悄吟來。譯《死魂靈》第一章訖。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-04-07",
+   "title": "寫於深夜裏",
+   "context": "譯叢》一本。晚雷雨一陳。夜作《寫於深夜裏》訖，約七千字。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "qiejietingmo-007",
+     "title": "寫於深夜裡",
+     "url": "works/qiejietingmo/qiejietingmo-007.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-04-10",
+   "title": "清明時節",
+   "context": "信。見張天翼見贈《萬仞約》及《清明時節》各一本。晚小雨。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "bianwen-017",
+     "title": "清明時節",
+     "url": "works/bianwen/bianwen-017.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-04-14",
+   "title": "花邊文學",
+   "context": "《作家》三本。得章雪村信。校《花邊文學》起。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "bianwen",
+     "title": "花邊文學",
+     "url": "works/bianwen/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-05-08",
+   "title": "死魂靈",
+   "context": "並還泉百五十。晚張因來。夜譯《死魂靈》二部三章起。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-05-12",
+   "title": "豎琴",
+   "context": "上午收《豎琴》版稅百一元五角二分。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-05-14",
+   "title": "豎琴",
+   "context": "上午寄章雪村信。寄靖華信並《豎琴》版稅二十六元。夜得河",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-05-29",
+   "title": "一天的工作",
+   "context": "來，爲作札紹介於須藤醫院。得《一天的工作》版稅百另六元九角二分",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-30",
+     "title": "一天的工作",
+     "url": "works/translations.html#t-tr-30"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-016",
+     "title": "一天的工作",
+     "url": "works/buyi-yiwen/buyi-yiwen-016.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-07-10",
+   "title": "花邊文學",
+   "context": "一合，贈以荔枝一筐。夜校重排《花邊文學》訖。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "bianwen",
+     "title": "花邊文學",
+     "url": "works/bianwen/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-07-24",
+   "title": "故事新編",
+   "context": "說序》一篇，照相一枚，又別寄《故事新編》一本。寄增田君《作家",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "gushixinbian",
+     "title": "故事新編",
+     "url": "works/gushixinbian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-07-28",
+   "title": "花邊文學",
+   "context": "上午得曹白信並木刻《花邊文學》封面一枚。下午得《版",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "bianwen",
+     "title": "花邊文學",
+     "url": "works/bianwen/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-09-17",
+   "title": "二心集",
+   "context": "起。寄增田君《作家》（六）、《二心集》各一本。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "erxin",
+     "title": "二心集",
+     "url": "works/erxin/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-09-20",
+   "title": "女吊",
+   "context": "須藤先生來注射。烈文來。晚作《女吊》一篇訖，三千字。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "qiejietingmo-028",
+     "title": "女吊",
+     "url": "works/qiejietingmo/qiejietingmo-028.html"
+    }
+   ]
+  },
+  {
+   "date": "1936-09-26",
+   "title": "死魂靈",
+   "context": "攜阿菩來。晚吳朗西來並贈再版《死魂靈》特製本一本。夜三弟來",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-yiwen-025",
+     "title": "死魂靈",
+     "url": "works/buyi-yiwen/buyi-yiwen-025.html"
     }
    ]
   }

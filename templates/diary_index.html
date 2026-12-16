@@ -2,8 +2,8 @@
 {% block title %}魯迅日記｜{{ SITE_TITLE }}{% endblock %}
 {% block main %}
 <h1>魯迅日記</h1>
-<p class="lead">一九一二年五月五日至一九三六年十月十八日。日記原以干支紀年，日期本身即公曆。目前已錄入 1912—1933 年（1922 年僅存許壽裳摘錄斷片，1932 年 1 月 31 日無日記）；1934—1936 年尚待錄入。</p>
-<p class="draft-note scan-note">缺漏部分<strong>正在解析掃描中，將陸續補入</strong>。補入之前，讀者可暫時查閱外部網站<a href="{{ lib_url }}" target="_blank" rel="noopener">魯迅圖書館・魯迅日記 ↗</a>（外部網站，新分頁開啟，內容與本站無關）。</p>
+<p class="lead">一九一二年五月五日至一九三六年十月十八日。日記原以干支紀年，日期本身即公曆。目前 1912—1936 年均已錄入。1922 年原稿已佚，僅存許壽裳摘錄之斷片；1932 年 1 月 31 日、1936 年 6 月 6 日至 30 日無日記。</p>
+<p class="source">外部參照：<a href="{{ lib_url }}" target="_blank" rel="noopener">魯迅圖書館・魯迅日記 ↗</a>（外部網站，新分頁開啟，內容與本站無關）。</p>
 <ul class="diary-years">
 {% for y in diary_years %}<li><a href="{{ y }}.html">{{ y }}</a>{% if dcounts[y] %} <small>{{ dcounts[y] }} 日</small>{% endif %}{% if y in scanning %} <small>{% if dcounts[y] %}部分{% endif %}掃描中</small>{% elif y == 1922 %} <small>斷片</small>{% endif %}</li>{% endfor %}
 </ul>
