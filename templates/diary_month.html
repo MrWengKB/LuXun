@@ -18,7 +18,7 @@
 {% for d in days %}
 <div class="diary-day ydd" id="d-{{ d.date }}">
   <h3 class="dd"><a class="dl-date" href="{{ d.md }}.html">{{ d.day }}日</a></h3>{% if d.weather %} <span class="wx">{{ d.weather }}</span>{% endif %}{% if d.flag is defined %}<span class="flag" title="{{ d.flag }}">※</span>{% endif %}{% if d.works or d.letters %} <a class="dl-n" href="{{ d.md }}.html" title="本日作品／書信">{{ d.works|length + d.letters|length }} 篇作品／書信</a>{% endif %}
-  {% if d.nodiary is defined %}<span class="dt dl-snip">（無日記條目）</span>{% else %}<span class="dt">{{ d.html }}</span>{% endif %}
+  {% if d.nodiary is defined %}<span class="dt dl-snip">（無日記條目）</span>{% else %}{% if d.html %}<span class="dt">{{ d.html }}</span>{% endif %}{% endif %}
 </div>
 {% endfor %}
 </div>

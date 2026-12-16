@@ -14,7 +14,7 @@
 <p class="empty">本站日記無此日條目（缺漏或原稿未記）。以下為繫於本日的作品。</p>
 {% else %}
 <div class="diary-day">
-  <span class="dt">{{ d.html }}</span>
+  {% if d.html %}<span class="dt">{{ d.html }}</span>{% endif %}
   {% if d.alt is defined %}<span class="dt alt-version">〔{{ d.alt.source }}〕{% if d.alt.weather %}<span class="wx">{{ d.alt.weather }}</span> {% endif %}{{ d.alt.text }}</span>{% endif %}
   {% if d.flag is defined %}<span class="flag" title="{{ d.flag }}">※</span>{% endif %}
 </div>
