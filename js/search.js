@@ -24,44 +24,59 @@
     return o;
   }
 
-  // 簡繁通檢：索引存的是繁體正文。查詢中的每個字展開成「自身＋本站出現過、可化為該字的繁體字」，
+  // 簡繁通檢：索引存的是繁體正文。詞中每個字展開成「自身＋本站出現過、可化為該字的繁體字」，
   // 各種寫法分別查，結果合併去重（輸入繁體字只查該字，輸入簡體字連同對應各繁體字一併查）。
+  // 回傳：每個以空格隔開的詞 → 該詞的各種寫法（已加引號）。
   function expand(q) {
     var words = q.replace(/["“”「」]/g, " ").split(/\s+/).filter(Boolean);
-    var slots = [];
-    words.forEach(function (w, wi) {
-      if (wi) slots.push(null);
-      Array.from(w).forEach(function (ch) {
+    return words.map(function (w) {
+      var slots = Array.from(w).map(function (ch) {
         var alts = FOLD.R[ch] ? Array.from(FOLD.R[ch]) : [ch];
         if (alts.indexOf(ch) < 0) alts.unshift(ch);
-        slots.push(alts);
+        return alts;
       });
+      function size() { return slots.reduce(function (n, a) { return n * a.length; }, 1); }
+      while (size() > CAP) { // 太多組合時，從候選最多的字開始只留前面的
+        var best = -1;
+        slots.forEach(function (a, i) { if (a.length > 1 && (best < 0 || a.length > slots[best].length)) best = i; });
+        if (best < 0) break;
+        slots[best] = slots[best].slice(0, slots[best].length - 1);
+      }
+      var out = [""];
+      slots.forEach(function (a) {
+        var next = [];
+        out.forEach(function (x) { a.forEach(function (c) { next.push(x + c); }); });
+        out = next;
+      });
+      // 引號 → Pagefind 做整詞連續匹配（否則 CJK 會拆成單字、各字散在頁面任何處即算符合）
+      return out.map(function (x) { return '"' + x + '"'; });
     });
-    function size() { return slots.reduce(function (n, a) { return a ? n * a.length : n; }, 1); }
-    while (size() > CAP) { // 太多組合時，從候選最多的字開始只留前面的
-      var best = -1;
-      slots.forEach(function (a, i) { if (a && a.length > 1 && (best < 0 || a.length > slots[best].length)) best = i; });
-      if (best < 0) break;
-      slots[best] = slots[best].slice(0, slots[best].length - 1);
-    }
-    // 每個詞加引號 → Pagefind 做整詞連續匹配（否則 CJK 會拆成單字、各字散在頁面任何處即算符合）
-    var out = ['"'];
-    slots.forEach(function (a) {
-      if (!a) { out = out.map(function (x) { return x + '" "'; }); return; }
-      var next = [];
-      out.forEach(function (x) { a.forEach(function (c) { next.push(x + c); }); });
-      out = next;
+  }
+
+  // 多個詞時，Pagefind 的多組引號並用不可靠，故每個詞分別查，再於前端取交集（須同時出現）。
+  function searchWord(pf, variants) {
+    return Promise.all(variants.map(function (v) { return pf.search(v); })).then(function (rs) {
+      var seen = {}, all = [];
+      rs.forEach(function (r) { r.results.forEach(function (x) { if (!seen[x.id]) { seen[x.id] = x; all.push(x); } }); });
+      all.sort(function (a, b) { return (b.score || 0) - (a.score || 0); });
+      return all;
     });
-    return out.map(function (x) { return x + '"'; });
   }
 
   function searchAll(pf, q) {
-    return Promise.all(expand(q).map(function (v) { return pf.search(v); })).then(function (rs) {
-      if (rs.length === 1) return rs[0];
-      var seen = {}, all = [];
-      rs.forEach(function (r) { r.results.forEach(function (x) { if (!seen[x.id]) { seen[x.id] = 1; all.push(x); } }); });
-      all.sort(function (a, b) { return (b.score || 0) - (a.score || 0); });
-      return { results: all };
+    return Promise.all(expand(q).map(function (v) { return searchWord(pf, v); })).then(function (lists) {
+      if (!lists.length) return { results: [] };
+      if (lists.length === 1) return { results: lists[0] };
+      // 以第一個詞的結果順序與摘要為準，只留其他詞也命中的頁面
+      var keep = lists[0].map(function (x) { return x.id; });
+      lists.slice(1).forEach(function (l) {
+        var m = {};
+        l.forEach(function (x) { m[x.id] = 1; });
+        keep = keep.filter(function (i) { return m[i]; });
+      });
+      var ok = {};
+      keep.forEach(function (i) { ok[i] = 1; });
+      return { results: lists[0].filter(function (x) { return ok[x.id]; }) };
     });
   }
 
