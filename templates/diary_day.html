@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}魯迅日記 {{ y }}年{{ month }}月{{ d.day }}日｜{{ SITE_TITLE }}{% endblock %}
+{% block desc %}魯迅日記 {{ y }}年{{ month }}月{{ d.day }}日（星期{{ d.wd }}）{% if d.weather %}，{{ d.weather }}{% endif %}。{% endblock %}
+{% block bodyclass %}page-diary page-diary-day{% endblock %}
+{% block main %}
+<nav class="year-nav top">
+  {% if prev %}<a rel="prev" href="{% if prev.date[:4] == d.date[:4] %}{{ prev.md }}.html{% else %}../{{ prev.date[:4] }}/{{ prev.md }}.html{% endif %}">← {{ prev.date[5:7]|int }}月{{ prev.date[8:]|int }}日</a>{% else %}<span></span>{% endif %}
+  <a href="../{{ y }}.html#m-{{ month }}">{{ y }}年{{ month }}月</a>
+  {% if next %}<a rel="next" href="{{ next.md }}.html">{{ next.date[5:7]|int }}月{{ next.date[8:]|int }}日 →</a>{% else %}<span></span>{% endif %}
+</nav>
+<article class="diary-page" data-pagefind-body data-pagefind-meta="coll:魯迅日記">
+<h1 data-pagefind-meta="title">魯迅日記 {{ y }}年{{ month }}月{{ d.day }}日 <small>星期{{ d.wd }}{% if d.weather %}｜{{ d.weather }}{% endif %}</small></h1>
+{% if d.nodiary is defined %}
+<p class="empty">本站日記無此日條目（缺漏或原稿未記）。以下為繫於本日的作品。</p>
+{% else %}
+<div class="diary-day">
+  <span class="dt">{{ d.html }}</span>
+  {% if d.alt is defined %}<span class="dt alt-version">〔{{ d.alt.source }}〕{% if d.alt.weather %}<span class="wx">{{ d.alt.weather }}</span> {% endif %}{{ d.alt.text }}</span>{% endif %}
+  {% if d.flag is defined %}<span class="flag" title="{{ d.flag }}">※</span>{% endif %}
+</div>
+{% endif %}
+{% if d.works or d.letters %}
+<section class="day-works" data-pagefind-ignore>
+{% if d.works %}<h2>本日作品</h2>
+<ul class="work-list">{% for w in d.works %}<li>{% if w.hasText %}<a class="t" href="{{ root }}{{ w.url }}">{{ w.title }}</a>{% else %}<span class="t">{{ w.title }}</span>{% endif %} <span class="c">《{{ w.coll.title }}》</span></li>{% endfor %}</ul>{% endif %}
+{% if d.letters %}<h2>本日書信</h2>
+<ul class="work-list">{% for l in d.letters %}<li><a class="t" href="{{ root }}{{ l.url }}">{{ l.label }}</a></li>{% endfor %}</ul>{% endif %}
+</section>
+{% endif %}
+</article>
+<p class="source" data-pagefind-ignore><a href="{{ root }}nianpu/{{ y }}.html">→ {{ y }} 年年譜</a>｜<a href="../{{ y }}.html">{{ y }} 年日記</a>。{% if d.flag is defined %}標「※」者，維基文庫原文日期標記缺漏或有誤，依前後日序推定，待對照影印本核實。{% endif %}底本：維基文庫《魯迅日記》（已刪注釋）；底本字形：{{ SCRIPT_LABEL['s2t'] }}{% if simp %}；本頁簡體字形由繁體文本經 OpenCC t2s 轉換{% endif %}。</p>
+{% endblock %}

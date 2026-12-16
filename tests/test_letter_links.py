@@ -31,8 +31,8 @@ class LetterLinksTest(unittest.TestCase):
                 wh = f.read()
             self.assertIn(f'id="{p["anchor"]}"', wh)
             for d in [x["date"] for x in p["diary"]]:
-                self.assertIn(f"diary/{d[:4]}.html#d-{d}", wh)
-                with open(os.path.join(ROOT, f"diary/{d[:4]}.html"), encoding="utf-8") as f:
+                self.assertIn(f"diary/{d[:4]}/{d[5:]}.html", wh)
+                with open(os.path.join(ROOT, f"diary/{d[:4]}/{d[5:]}.html"), encoding="utf-8") as f:
                     self.assertIn(f"{p['work']}.html#{p['anchor']}", f.read())
 
 

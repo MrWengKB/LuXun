@@ -46,3 +46,14 @@ document.addEventListener("click", function (e) {
   try { localStorage.setItem("luxun-script", a.getAttribute("data-script")); } catch (err) {}
   a.href = a.getAttribute("href") + location.search + location.hash;
 });
+
+// 舊網址 diary/YYYY.html#d-YYYY-MM-DD → 新的每日頁 diary/YYYY/MM-DD.html（年頁每日列保留原錨點 id）
+(function () {
+  var h = location.hash.match(/^#d-(\d{4})-(\d\d)-(\d\d)$/);
+  if (!h || !/diary\/\d{4}\.html$/.test(location.pathname)) return;
+  document.addEventListener("DOMContentLoaded", function () {
+    var li = document.getElementById(h[0].slice(1));
+    var a = li && li.querySelector("a.dl-date");
+    if (a) location.replace(a.href);
+  });
+})();

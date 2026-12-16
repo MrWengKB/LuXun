@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}{{ y.year }}年｜{{ y.reignLabel }}｜魯迅年譜{% endblock %}
-{% block desc %}魯迅年譜 {{ y.year }} 年（{{ y.reignLabel }}，{{ y.ganzhi }}，{{ y.ageLabel }}）：許壽裳年譜原文、補註與本年作品。{% endblock %}
+{% block desc %}魯迅年譜 {{ y.year }} 年（{{ y.reignLabel }}，{{ y.ganzhi }}，{{ y.ageLabel }}）：許壽裳年譜原文與補註。{% endblock %}
 {% block bodyclass %}page-year{% endblock %}
 {% block main %}
 <nav class="year-nav top">
@@ -30,7 +30,7 @@
   {% for n in notes %}
     <li id="n-{{ loop.index }}"{% if n.flag is defined %} class="flagged"{% endif %}>
       <span class="when">{{ n.display }}{% if n.calendar is defined %}<span class="cal">{{ '陽曆' if n.calendar == 'solar' else ('陰曆' if n.calendar == 'lunar' else '') }}</span>{% endif %}</span>
-      <span class="what">{{ n.text | safe }}{% if n.diary is defined and n.diary %} <a class="diary-link" href="../diary/{{ n.diary[:4] }}.html#d-{{ n.diary }}">日記</a>{% endif %}</span>
+      <span class="what">{{ n.text | safe }}{% if n.diary is defined and n.diary %} <a class="diary-link" href="../diary/{{ n.diary[:4] }}/{{ n.diary[5:] }}.html">日記</a>{% endif %}</span>
       {% if n.xcheck is defined %}<span class="xcheck">互校：{{ n.xcheck }}</span>{% endif %}
       {% if n.flag is defined %}<span class="flag" title="待考">待考：{{ n.flag }}</span>{% endif %}
     </li>
@@ -43,32 +43,15 @@
 </section>
 
 <section class="works-of-year">
-  <h2>本年作品{% if nwork %}<small>（{{ nwork }}）</small>{% endif %}</h2>
-  {% if groups %}
-  <p class="legend">繫年依據：<b>寫</b>＝文末署寫作日期　<b>刊</b>＝首次發表　<b>集</b>＝集內年份標題　<b>編</b>＝編定或出版　<b>估</b>＝估定</p>
-  {% for g in groups %}
-  <h3>{{ g.kind }}</h3>
-  <ul class="work-list">
-    {% for w in g.rows %}
-    {% if w.isTranslation is defined %}
-    <li id="t-{{ w.id }}"><span class="d">{{ w.listDate | md }}</span> <span class="t">《{{ w.title }}》</span>{% if w.author is defined %} <span class="c">{{ w.author }}</span>{% endif %}<span class="mark">譯</span></li>
-    {% else %}
-    <li id="w-{{ w.id }}"><span class="d">{{ w.listDate | md }}</span> {% if w.hasText %}<a class="t" href="../{{ w.url }}">{{ w.title }}</a>{% else %}<span class="t">{{ w.title }}</span>{% endif %} <span class="c">《{{ w.coll.title }}》</span><span class="mark" title="{{ BASIS_NAME[w.yearBasis] }}">{{ BASIS_MARK[w.yearBasis] }}</span></li>
-    {% endif %}
-    {% endfor %}
-  </ul>
-  {% endfor %}
-  {% else %}
-  <p class="empty">本年無作品繫年。</p>
-  {% endif %}
   {% if published %}
-  <h3>本年出版</h3>
+  <h2>本年出版</h2>
   <ul class="work-list">
     {% for c in published %}
     <li>{% if c.isTranslation is defined %}<span class="t">《{{ c.title }}》</span><span class="mark">譯</span>{% else %}<a class="t" href="../works/{{ c.id }}/index.html">《{{ c.title }}》</a>{% endif %}{% if c.published.publisher is defined %} <span class="c">{{ c.published.publisher }}</span>{% endif %}</li>
     {% endfor %}
   </ul>
   {% endif %}
+  <p class="source">本年作品與書信：已繫於某日者，見該日{% if diary %}<a href="../diary/{{ y.year }}.html">日記頁</a>{% else %}日頁{% endif %}；全部篇目見<a href="../works/index.html">全集</a>。</p>
 </section>
 
 {% if y.year >= 1912 %}

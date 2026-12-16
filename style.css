@@ -213,3 +213,13 @@ blockquote.letter p, .sign { text-indent:0 !important; }
 details summary { cursor: pointer; font-family: var(--sans); font-size: .9rem; }
 .nianpu-hits { padding-left: 1.2rem; }
 a.pn { text-decoration-style: dotted; text-decoration-color: #777; }
+
+/* 日記每日頁／月份列表 */
+.day-list { list-style: none; padding: 0; margin: 0; }
+.day-list .dl-row { padding: .3rem 0; border-bottom: 1px dotted var(--line); scroll-margin-top: 5rem; overflow-wrap: anywhere; }
+.day-list .dl-date { font-weight: bold; display: inline-block; min-width: 3.2em; }
+.day-list .wx, .day-list .dl-snip { color: #444; }
+.day-list .dl-n { font-family: var(--sans); font-size: .75rem; color: var(--red); border: 1px solid var(--red-soft); border-radius: 2px; padding: 0 .25rem; white-space: nowrap; }
+.diary-page .diary-day { padding-left: 0; text-indent: 0; margin: 1rem 0; }
+.diary-page h1 small { font-size: .55em; color: #444; font-weight: normal; }
+.letter-inline { text-decoration: underline; text-underline-offset: .2em; }

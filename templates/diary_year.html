@@ -7,7 +7,7 @@
   <a href="index.html">日記總目</a>
   {% if next %}<a rel="next" href="{{ next }}.html">{{ next }} →</a>{% else %}<span></span>{% endif %}
 </nav>
-<h1 data-pagefind-meta="title">魯迅日記 {{ y }} 年 <small>{{ ym.reignLabel }}｜{{ ym.ganzhi }}</small></h1>
+<h1>魯迅日記 {{ y }} 年 <small>{{ ym.reignLabel }}｜{{ ym.ganzhi }}</small></h1>
 <p><a href="../nianpu/{{ y }}.html">→ 見 {{ y }} 年年譜</a></p>
 {% if scanning %}<p class="draft-note scan-note">{{ scanning }}，<strong>正在解析掃描中，將陸續補入</strong>。在補入之前，讀者可暫時查閱外部網站<a href="{{ lib_url }}" target="_blank" rel="noopener">魯迅圖書館・魯迅日記 ↗</a>（外部網站，新分頁開啟，內容與本站無關）。{% if lib_start %}<a href="{{ lib_start }}" target="_blank" rel="noopener">從 {{ y }} 年 1 月 1 日起讀 ↗</a>（外部網站）{% endif %}</p>
 {% elif y == 1922 %}<p class="draft-note scan-note">1922 年日記原稿已佚，本站所錄僅為許壽裳摘錄之斷片。外部網站<a href="{{ lib_url }}" target="_blank" rel="noopener">魯迅圖書館・魯迅日記 ↗</a>可供參照（新分頁開啟）。</p>
@@ -21,18 +21,13 @@
 {% if months %}
 <p class="month-nav">{% for m in months %}<a href="#m-{{ m }}">{{ m }}月</a> {% endfor %}</p>
 {% for m, ds in months.items() %}
-<section class="diary-month" id="m-{{ m }}" data-pagefind-body>
+<section class="diary-month" id="m-{{ m }}" data-pagefind-ignore>
 <h2>{{ m }}月</h2>
+<ul class="day-list">
 {% for d in ds %}
-<div class="diary-day">
-  <h3 class="dd" id="d-{{ d.date }}"><a href="#d-{{ d.date }}">{{ d.day }}日</a></h3>{% if d.weather %} <span class="wx">{{ d.weather }}</span>{% endif %}
-  <span class="dt">{{ d.html }}</span>
-  {% if d.alt is defined %}<span class="dt alt-version">〔{{ d.alt.source }}〕{% if d.alt.weather %}<span class="wx">{{ d.alt.weather }}</span> {% endif %}{{ d.alt.text }}</span>{% endif %}
-  {% if d.flag is defined %}<span class="flag" title="{{ d.flag }}">※</span>{% endif %}
-  {% for w in d.works %}<a class="work-ref" href="../{{ w.url }}">〈{{ w.title }}〉</a>{% endfor %}
-  {% for l in d.letters %}<a class="work-ref letter-ref" href="../{{ l.url }}">〈{{ l.label }}〉</a>{% endfor %}
-</div>
+<li class="dl-row" id="d-{{ d.date }}"><a class="dl-date" href="{{ y }}/{{ d.md }}.html">{{ d.day }}日</a>{% if d.weather %} <span class="wx">{{ d.weather }}</span>{% endif %} <span class="dl-snip">{% if d.nodiary is defined %}（無日記條目）{% else %}{{ d.snippet }}{% endif %}</span>{% if d.flag is defined %}<span class="flag" title="{{ d.flag }}">※</span>{% endif %}{% if d.works or d.letters %} <span class="dl-n" title="本日作品／書信">{{ d.works|length + d.letters|length }} 篇</span>{% endif %}</li>
 {% endfor %}
+</ul>
 </section>
 {% endfor %}
 {% elif ext_months %}

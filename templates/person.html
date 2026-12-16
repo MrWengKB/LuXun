@@ -13,7 +13,7 @@
 
 <h2 id="diary">日記中的出現</h2>
 {% if st.n %}
-<p>1912–1936 日記中共出現 <b>{{ st.n }}</b> 次，見於 <b>{{ st.days|length }}</b> 日。首次：<a href="../diary/{{ st.days[0][:4] }}.html#d-{{ st.days[0] }}">{{ st.days[0] }}</a>；末次：<a href="../diary/{{ st.days[-1][:4] }}.html#d-{{ st.days[-1] }}">{{ st.days[-1] }}</a>。</p>
+<p>1912–1936 日記中共出現 <b>{{ st.n }}</b> 次，見於 <b>{{ st.days|length }}</b> 日。首次：<a href="../diary/{{ st.days[0][:4] }}/{{ st.days[0][5:] }}.html">{{ st.days[0] }}</a>；末次：<a href="../diary/{{ st.days[-1][:4] }}/{{ st.days[-1][5:] }}.html">{{ st.days[-1] }}</a>。</p>
 <div class="byyear" data-pagefind-ignore>
 {% for y, n in byyear %}<div class="by-row"><span class="by-y">{% if n %}<a href="../diary/{{ y }}.html">{{ y }}</a>{% else %}{{ y }}{% endif %}</span><span class="by-bar" style="width:{{ (n * 100 / maxn)|round(1) }}%"></span><span class="by-n">{{ n or '' }}</span></div>
 {% endfor %}
@@ -47,7 +47,7 @@
 {% if st.days %}
 <h2 id="days">相關日記</h2>
 <div data-pagefind-ignore>
-{% for y, ds in daysby %}<details><summary>{{ y }} 年（{{ ds|length }} 日）</summary><p class="daylist">{% for d in ds %}<a href="../diary/{{ y }}.html#d-{{ d }}">{{ d[5:7]|int }}月{{ d[8:]|int }}日</a>{% if not loop.last %}、{% endif %}{% endfor %}</p></details>
+{% for y, ds in daysby %}<details><summary>{{ y }} 年（{{ ds|length }} 日）</summary><p class="daylist">{% for d in ds %}<a href="../diary/{{ y }}/{{ d[5:] }}.html">{{ d[5:7]|int }}月{{ d[8:]|int }}日</a>{% if not loop.last %}、{% endif %}{% endfor %}</p></details>
 {% endfor %}
 </div>
 {% endif %}
