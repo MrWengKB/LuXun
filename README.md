@@ -2,7 +2,7 @@
 
 站名取自〈自題小像〉「風雨如磐闇故園，寄意寒星荃不察」。
 
-繁體中文靜態網站：魯迅全集（一九三八年版二十卷結構＋補遺）、魯迅年譜（1881–1936 每年一頁）、魯迅日記。
+繁體中文靜態網站（另有簡體版，見下）：魯迅全集（一九三八年版二十卷結構＋補遺）、魯迅年譜（1881–1936 每年一頁）、魯迅日記。
 
 ## 結構
 
@@ -18,12 +18,21 @@
 pip install -r requirements.txt
 python3 -m unittest discover -s tests
 python3 scripts/gen_years.py   # 只在年份欄位規則改動時需要
-python3 scripts/build.py
+python3 scripts/build.py          # 同時產生簡體頁 s/ 與 js/fold.js
 python3 scripts/build_search.py   # 需要 Node.js；重建 pagefind/ 搜尋索引（須與 HTML 一併提交）
 python3 scripts/diary_links.py    # 日記篇名連結清單；只在日記或作品篇目改動時需要
 ```
 
 建置時會驗證：每篇作品都有 1881–1936 的繫年、id 唯一、年譜頁的作品錨點與作品頁互通，否則失敗。
+
+## 簡繁切換與簡繁通檢
+
+- **預設繁體**，頁首右側「简／繁」切換；選擇記在 `localStorage["luxun-script"]`（`s`／`t`），之後各頁自動導向對應版本，並保留搜尋字串與錨點。簡體頁位於 `s/`，路徑與繁體完全對應（`works/a/b.html` ↔ `s/works/a/b.html`），所以錨點、頁內連結都不變。
+- **簡體版由建置預先產生**：`scripts/build.py` 渲染每頁繁體 HTML 後，由 `scripts/scriptconv.py` 以 OpenCC `t2s`（詞級轉換，處理髮／發、後／后、幹／乾等一對多）轉文字節點與 alt／title／content 屬性；id、href、data-*、`<script>`／`<style>` 不動。專名若 OpenCC 轉錯，加到 `data/s_overrides.json`（`{"繁體詞": "簡體詞"}`）。不採前端即時轉換：1200 多頁與日記體量下，前端要帶詞典（OpenCC-js 約數百 KB）、逐頁走 DOM、轉換前會閃繁體；預產生零執行成本、結果可審、無一對多誤轉。代價是倉庫多約 19 MB HTML。
+- **簡體頁不進 Pagefind 索引**（`build_search.py` 的 glob 只含 `works/`、`nianpu/`、`diary/`），索引體積不變，仍分全集、年譜、日記三區。
+- **通檢在查詢端做**：`js/fold.js`（建置時由全站實際出現的字產生，約 64 KB）有簡→繁展開表 `R`。查詢的每個字展開成「自身＋本站出現過、可化為該字的繁體字」（如「发」→發、髮），各寫法分別查詢後合併去重，組合數上限 24。輸入繁體字只查該字本身；簡體頁的搜尋結果連到 `s/` 簡體頁，摘要與篇名以 `T2S` 單字表轉簡體顯示。
+- **底本字形**：頁尾（作品頁、日記年頁）註明來源與字形。作品由 `works.json` 的 `source.name` 推定（`build.py` 的 `SCRIPT_BY_SOURCE`）：Commons 掃描＝一九三八年版繁體原貌；虛閣網、馬克思主義文庫＝簡體來源（一九八一年版系統）轉繁體；維基文庫＝繁體錄入稿，其中簡體頁已轉繁體（資料未記逐篇是否為簡體頁，故不逐篇斷言）。個別作品可在 `source.script` 填 `orig`／`s2t`／`ws` 覆寫。簡體頁另註明簡體字形由繁體經 OpenCC t2s 轉換，非原書字形。
+- 已知限制：OpenCC t2s 不轉「著」（「看著」不會變「看着」）；搜尋摘要為逐字轉換，個別一對多字（如「乾」）可能與整頁詞級轉換不同。
 
 ## 階段二：正文抓取與繫年
 

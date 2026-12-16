@@ -52,5 +52,5 @@
 {% else %}
 <p class="empty">本年日記正文正在解析掃描中，將陸續補入。</p>
 {% endif %}
-<p class="source">底本：維基文庫《魯迅日記》（簡體頁以 OpenCC s2t 轉為繁體）。篇名與書名凡已確認者加連結（清單見 data/review/diary-links.json）。標「※」者，維基文庫原文日期標記缺漏或有誤，依前後日序推定，待對照影印本核實。</p>
+<p class="source">底本：{{ meta.source if meta.source is defined and meta.source.startswith('維基文庫') else ('維基文庫《魯迅日記》' if meta.source is not defined else '魯迅日記逐日文本（已刪注釋與注釋編號）') }}。底本字形：{{ SCRIPT_LABEL['s2t'] }}{% if simp %}；本頁簡體字形由繁體文本經 OpenCC t2s 轉換{% endif %}。篇名與書名凡已確認者加連結（清單見 data/review/diary-links.json）。標「※」者，維基文庫原文日期標記缺漏或有誤，依前後日序推定，待對照影印本核實。</p>
 {% endblock %}

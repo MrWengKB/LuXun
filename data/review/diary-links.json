@@ -1,9 +1,9 @@
 {
  "_說明": "日記篇名連結審閱清單。把 pending 改為 confirmed（連結）或 rejected（不連結）；多個 candidates 時，建置取第一個。執行 scripts/diary_links.py 會保留人工已定的 confirmed/rejected。",
  "counts": {
-  "auto": 189,
+  "auto": 276,
   "confirmed": 0,
-  "pending": 24,
+  "pending": 34,
   "rejected": 0
  },
  "entries": [
@@ -18,6 +18,12 @@
      "id": "tr-03",
      "title": "域外小說集",
      "url": "works/translations.html#t-tr-03"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-049",
+     "title": "域外小說集",
+     "url": "works/buyi-yiwen/buyi-yiwen-049.html"
     }
    ]
   },
@@ -200,6 +206,12 @@
      "id": "tr-03",
      "title": "域外小說集",
      "url": "works/translations.html#t-tr-03"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-049",
+     "title": "域外小說集",
+     "url": "works/buyi-yiwen/buyi-yiwen-049.html"
     }
    ]
   },
@@ -346,6 +358,12 @@
      "id": "tr-03",
      "title": "域外小說集",
      "url": "works/translations.html#t-tr-03"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-049",
+     "title": "域外小說集",
+     "url": "works/buyi-yiwen/buyi-yiwen-049.html"
     }
    ]
   },
@@ -456,6 +474,12 @@
      "id": "tr-08",
      "title": "愛羅先珂童話集",
      "url": "works/translations.html#t-tr-08"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-051",
+     "title": "愛羅先珂童話集",
+     "url": "works/buyi-yiwen/buyi-yiwen-051.html"
     }
    ]
   },
@@ -470,6 +494,20 @@
      "id": "kuaiji",
      "title": "會稽郡故書雜集",
      "url": "works/kuaiji/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1923-03-23",
+   "title": "聊齋志異",
+   "context": "至直隸書局買石印《夷堅志》及《聊齋志異》各一部，各一元八角。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "xiaoshuojiuwen-022",
+     "title": "聊齋志異",
+     "url": "works/xiaoshuojiuwen/xiaoshuojiuwen-022.html"
     }
    ]
   },
@@ -656,6 +694,20 @@
    ]
   },
   {
+   "date": "1923-11-20",
+   "title": "耳食錄",
+   "context": "校取薪水泉十二元，即在書肆買《耳食錄》一部八冊，《池上草堂",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "xiaoshuojiuwen-028",
+     "title": "耳食錄",
+     "url": "works/xiaoshuojiuwen/xiaoshuojiuwen-028.html"
+    }
+   ]
+  },
+  {
    "date": "1923-12-07",
    "title": "吶喊",
    "context": "壽山、楊仲和以《桃色之雲》、《吶喊》各一冊。得陳蓉鏡夫人",
@@ -694,6 +746,20 @@
      "id": "nahan",
      "title": "吶喊",
      "url": "works/nahan/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1924-01-05",
+   "title": "西遊補",
+   "context": "。下午寄胡適之信並文稿一篇，《西遊補》兩本。夜服補瀉丸二粒",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "xiaoshuojiuwen-014",
+     "title": "西遊補",
+     "url": "works/xiaoshuojiuwen/xiaoshuojiuwen-014.html"
     }
    ]
   },
@@ -1360,6 +1426,20 @@
    ]
   },
   {
+   "date": "1926-02-09",
+   "title": "儒林外史",
+   "context": "贈《吳稚暉學術論著》一本，買《儒林外史》一部，九角。下午季巿",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "xiaoshuojiuwen-024",
+     "title": "儒林外史",
+     "url": "works/xiaoshuojiuwen/xiaoshuojiuwen-024.html"
+    }
+   ]
+  },
+  {
    "date": "1926-02-15",
    "title": "出了象牙之塔",
    "context": "午董秋芳來，贈餅餌兩合，贈以《出了象牙之塔》、《雨天的書》各一冊",
@@ -1536,6 +1616,12 @@
      "id": "tr-13",
      "title": "小約翰",
      "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
     }
    ]
   },
@@ -1766,6 +1852,12 @@
      "id": "tr-13",
      "title": "小約翰",
      "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
     }
    ]
   },
@@ -1822,6 +1914,12 @@
      "id": "tr-13",
      "title": "小約翰",
      "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
     }
    ]
   },
@@ -1836,6 +1934,12 @@
      "id": "tr-13",
      "title": "小約翰",
      "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
     }
    ]
   },
@@ -1850,6 +1954,12 @@
      "id": "tr-13",
      "title": "小約翰",
      "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
     }
    ]
   },
@@ -1898,6 +2008,12 @@
      "id": "tr-13",
      "title": "小約翰",
      "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
     }
    ]
   },
@@ -2028,6 +2144,12 @@
      "id": "tr-13",
      "title": "小約翰",
      "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
     }
    ]
   },
@@ -2126,6 +2248,12 @@
      "id": "tr-13",
      "title": "小約翰",
      "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
     }
    ]
   },
@@ -2210,6 +2338,12 @@
      "id": "tr-13",
      "title": "小約翰",
      "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
     }
    ]
   },
@@ -2322,6 +2456,12 @@
      "id": "tr-13",
      "title": "小約翰",
      "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
     }
    ]
   },
@@ -2360,6 +2500,20 @@
    ]
   },
   {
+   "date": "1928-07-16",
+   "title": "紅樓夢",
+   "context": "石印《還魂記》一部四本，王刻《紅樓夢》一部廿四本，《百美新",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "xiaoshuojiuwen-026",
+     "title": "紅樓夢",
+     "url": "works/xiaoshuojiuwen/xiaoshuojiuwen-026.html"
+    }
+   ]
+  },
+  {
    "date": "1928-07-17",
    "title": "朝花夕拾",
    "context": "金溟若來，未見。得錢君?信並《朝花夕拾》書面兩千枚。",
@@ -2384,6 +2538,12 @@
      "id": "tr-13",
      "title": "小約翰",
      "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
     }
    ]
   },
@@ -2570,6 +2730,12 @@
      "id": "tr-20",
      "title": "壁下譯叢",
      "url": "works/translations.html#t-tr-20"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-054",
+     "title": "壁下譯叢",
+     "url": "works/buyi-yiwen/buyi-yiwen-054.html"
     }
    ]
   },
@@ -2584,6 +2750,12 @@
      "id": "tr-20",
      "title": "壁下譯叢",
      "url": "works/translations.html#t-tr-20"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-054",
+     "title": "壁下譯叢",
+     "url": "works/buyi-yiwen/buyi-yiwen-054.html"
     }
    ]
   },
@@ -2598,6 +2770,12 @@
      "id": "tr-13",
      "title": "小約翰",
      "url": "works/translations.html#t-tr-13"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-052",
+     "title": "小約翰",
+     "url": "works/buyi-yiwen/buyi-yiwen-052.html"
     }
    ]
   },
@@ -3282,6 +3460,20 @@
    ]
   },
   {
+   "date": "1931-11-29",
+   "title": "華光天王傳",
+   "context": "。晴。午後同三弟往中國書店買《華光天王傳》一本，一元。又至藝苑",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "xiaoshuojiuwen-013",
+     "title": "華光天王傳",
+     "url": "works/xiaoshuojiuwen/xiaoshuojiuwen-013.html"
+    }
+   ]
+  },
+  {
    "date": "1931-12-14",
    "title": "毀滅",
    "context": "。寄靖華《鐵流》八本，寄欽文《毀滅》、《鐵流》各一本。下",
@@ -3298,6 +3490,1442 @@
      "id": "buyi-yiwen-014",
      "title": "毀滅",
      "url": "works/buyi-yiwen/buyi-yiwen-014.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-01-17",
+   "title": "毀滅",
+   "context": "。下午得沈子余信。贈曲傳政君《毀滅》一本。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-26",
+     "title": "毀滅",
+     "url": "works/translations.html#t-tr-26"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-014",
+     "title": "毀滅",
+     "url": "works/buyi-yiwen/buyi-yiwen-014.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-01-25",
+   "title": "毀滅",
+   "context": "嬰往福民醫院診。午後寄古安華《毀滅》、《鐵流》各五本，《",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-26",
+     "title": "毀滅",
+     "url": "works/translations.html#t-tr-26"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-014",
+     "title": "毀滅",
+     "url": "works/buyi-yiwen/buyi-yiwen-014.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-03-22",
+   "title": "唐宋傳奇集",
+   "context": "三弟舊寓取紙版，擇存三種，爲《唐宋傳奇集》、《近代美術史潮論》",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "tangsong",
+     "title": "唐宋傳奇集",
+     "url": "works/tangsong/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-03-22",
+   "title": "近代美術史潮論",
+   "context": "擇存三種，爲《唐宋傳奇集》、《近代美術史潮論》及《桃色之云》。下午",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-18",
+     "title": "近代美術史潮論",
+     "url": "works/translations.html#t-tr-18"
+    }
+   ]
+  },
+  {
+   "date": "1932-04-24",
+   "title": "三閒集",
+   "context": "九二八及二九年短評訖，名之曰《三閒集》，並作序言。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "sanxian",
+     "title": "三閒集",
+     "url": "works/sanxian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-04-26",
+   "title": "三閒集",
+   "context": "。得小峯信並版稅泉百，即付以《三閒集》稿，並《唐宋傳奇集》",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "sanxian",
+     "title": "三閒集",
+     "url": "works/sanxian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-04-26",
+   "title": "唐宋傳奇集",
+   "context": "泉百，即付以《三閒集》稿，並《唐宋傳奇集》、《桃色之云》紙版各",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "tangsong",
+     "title": "唐宋傳奇集",
+     "url": "works/tangsong/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-04-26",
+   "title": "二心集",
+   "context": "九三十至卅一年雜文訖，名之曰《二心集》，並作序。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "erxin",
+     "title": "二心集",
+     "url": "works/erxin/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-04-27",
+   "title": "毀滅",
+   "context": "付光華書局《鐵流》一八四本，《毀滅》一○二本，五折計值，",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-26",
+     "title": "毀滅",
+     "url": "works/translations.html#t-tr-26"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-014",
+     "title": "毀滅",
+     "url": "works/buyi-yiwen/buyi-yiwen-014.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-05-21",
+   "title": "水滸傳",
+   "context": "及內山嘉吉夫人。寄增田君信並《水滸傳》等八種十六本。寄康嗣",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "xiaoshuojiuwen-004",
+     "title": "水滸傳",
+     "url": "works/xiaoshuojiuwen/xiaoshuojiuwen-004.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-06-18",
+   "title": "毀滅",
+   "context": "六日發。下午寄靜農《鐵流》、《毀滅》各二本一包。夜寄季巿",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-26",
+     "title": "毀滅",
+     "url": "works/translations.html#t-tr-26"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-014",
+     "title": "毀滅",
+     "url": "works/buyi-yiwen/buyi-yiwen-014.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-08-16",
+   "title": "中國小說史略",
+   "context": "元信並還小說稿。復靜農信並贈《中國小說史略》一本。寄小峯信。午從",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "xiaoshuoshilue",
+     "title": "中國小說史略",
+     "url": "works/xiaoshuoshilue/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-08-23",
+   "title": "二心集",
+   "context": "將《二心集》稿售去，得泉六百。下",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "erxin",
+     "title": "二心集",
+     "url": "works/erxin/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-09-13",
+   "title": "豎琴",
+   "context": "說家二十人集》上冊訖，名之曰《豎琴》。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-09-14",
+   "title": "三閒集",
+   "context": "下午得小峯信並版稅百五十元，《三閒集》二十本。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "sanxian",
+     "title": "三閒集",
+     "url": "works/sanxian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-09-19",
+   "title": "一天的工作",
+   "context": "說家二十人集》下冊訖，名之曰《一天的工作》。得山本夫人信。晚季",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-30",
+     "title": "一天的工作",
+     "url": "works/translations.html#t-tr-30"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-016",
+     "title": "一天的工作",
+     "url": "works/buyi-yiwen/buyi-yiwen-016.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-09-19",
+   "title": "三閒集",
+   "context": "得山本夫人信。晚季巿來，贈以《三閒集》二本。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "sanxian",
+     "title": "三閒集",
+     "url": "works/sanxian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-09-21",
+   "title": "三閒集",
+   "context": "陳。以《淑姿的信》寄季巿，以《三閒集》寄靜農及霽野。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "sanxian",
+     "title": "三閒集",
+     "url": "works/sanxian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-09-22",
+   "title": "三閒集",
+   "context": "熊文鈞信，還小說稿。寄增田君《三閒集》一本。從內山書店買東",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "sanxian",
+     "title": "三閒集",
+     "url": "works/sanxian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-10-02",
+   "title": "毀滅",
+   "context": "。上午達夫來，贈以《鐵流》、《毀滅》、《三閒集》各一本。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-26",
+     "title": "毀滅",
+     "url": "works/translations.html#t-tr-26"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-014",
+     "title": "毀滅",
+     "url": "works/buyi-yiwen/buyi-yiwen-014.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-10-02",
+   "title": "三閒集",
+   "context": "來，贈以《鐵流》、《毀滅》、《三閒集》各一本。下午得增田君",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "sanxian",
+     "title": "三閒集",
+     "url": "works/sanxian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-10-03",
+   "title": "豎琴",
+   "context": "篠崎醫院診，付泉十元四角。以《豎琴》付良友公司出版，改名",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-10-15",
+   "title": "朝花夕拾",
+   "context": "上午寄母親信。寄真吾信並《朝花夕拾》、《三閒集》各一本。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "zhaohua",
+     "title": "朝花夕拾",
+     "url": "works/zhaohua/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-10-15",
+   "title": "三閒集",
+   "context": "信。寄真吾信並《朝花夕拾》、《三閒集》各一本。同廣平攜海嬰",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "sanxian",
+     "title": "三閒集",
+     "url": "works/sanxian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-10-31",
+   "title": "兩地書",
+   "context": "買雜書二本，一元五角。夜排比《兩地書》訖，凡分三集。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-11-04",
+   "title": "一天的工作",
+   "context": "以《一天的工作》歸良友公司出版，午後",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-30",
+     "title": "一天的工作",
+     "url": "works/translations.html#t-tr-30"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-016",
+     "title": "一天的工作",
+     "url": "works/buyi-yiwen/buyi-yiwen-016.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-11-04",
+   "title": "豎琴",
+   "context": "二百四十，分與文尹六十。夜校《豎琴》。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1932-11-07",
+   "title": "豎琴",
+   "context": "來爲海嬰診。上午寄鄭君平信並《豎琴》校稿。下午得欽文信，",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-01-06",
+   "title": "三閒集",
+   "context": "畢遂赴知味觀夜飯。得小峯信並《三閒集》二本，雜書二本。夜校",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "sanxian",
+     "title": "三閒集",
+     "url": "works/sanxian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-01-10",
+   "title": "三閒集",
+   "context": "贈。寄靖華再版《鐵流》兩本，《三閒集》、《二心集》各一本。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "sanxian",
+     "title": "三閒集",
+     "url": "works/sanxian/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-01-10",
+   "title": "二心集",
+   "context": "版《鐵流》兩本，《三閒集》、《二心集》各一本。寄增田君《文",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "erxin",
+     "title": "二心集",
+     "url": "works/erxin/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-01-13",
+   "title": "兩地書",
+   "context": "因緣》一函托其持呈母親。複閱《兩地書》訖。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-01-14",
+   "title": "兩地書",
+   "context": "小峯信及版稅泉百五十，即付以《兩地書》稿一半，贈以《魯迅全",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-01-17",
+   "title": "豎琴",
+   "context": "復。午後微雪。收良友公司所贈《豎琴》十冊。下午往人權保障",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-01-18",
+   "title": "豎琴",
+   "context": "往良友公司付以印證二千，併購《豎琴》二十本，付泉十四元四",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-01-19",
+   "title": "豎琴",
+   "context": "詩箋二，其一爲柳亞子所寫。以《豎琴》十本寄靖華，又贈雪峯",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-01-24",
+   "title": "豎琴",
+   "context": "峯塔磚中佛經一紙贈辛島君。以《豎琴》一本贈適夷。蘊如來。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-02-03",
+   "title": "豎琴",
+   "context": "天馬書店信並校稿。致起應信並《豎琴》兩本。茅盾及其夫人攜",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-02-13",
+   "title": "豎琴",
+   "context": "午後復程琪英信。寄靜農信並《豎琴》六本。得內山嘉吉君信",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-02-16",
+   "title": "彷徨",
+   "context": "元七角。得林語堂信。寄程琪英《彷徨》等六本共一包。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "panghuang",
+     "title": "彷徨",
+     "url": "works/panghuang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-03-02",
+   "title": "吶喊",
+   "context": "華信，一月末發。晚得小峯信並《吶喊》等六本。山縣氏索小說",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "nahan",
+     "title": "吶喊",
+     "url": "works/nahan/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-03-02",
+   "title": "彷徨",
+   "context": "。積毀可銷骨，空留紙上聲。”《彷徨》云：“寂寞新文苑，平",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "panghuang",
+     "title": "彷徨",
+     "url": "works/panghuang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-03-09",
+   "title": "豎琴",
+   "context": "季巿來，贈以《豎琴》兩本，《初期白話詩稿",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-03-14",
+   "title": "墳",
+   "context": "午後得開明書店信。得紫佩所寄《墳》一本。下午往開明書店",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "fen",
+     "title": "墳",
+     "url": "works/fen/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-03-14",
+   "title": "二心集",
+   "context": "九十六元七角七分支票一枚。買《二心集》一本。得小峯信並本月",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "erxin",
+     "title": "二心集",
+     "url": "works/erxin/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-03-28",
+   "title": "一天的工作",
+   "context": "得趙家璧信並良友圖書公司所贈《一天的工作》十本，又自買二十五本",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-30",
+     "title": "一天的工作",
+     "url": "works/translations.html#t-tr-30"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-016",
+     "title": "一天的工作",
+     "url": "works/buyi-yiwen/buyi-yiwen-016.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-03-30",
+   "title": "一天的工作",
+   "context": "上午以《一天的工作》十本寄靖華，又以六本",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-30",
+     "title": "一天的工作",
+     "url": "works/translations.html#t-tr-30"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-016",
+     "title": "一天的工作",
+     "url": "works/buyi-yiwen/buyi-yiwen-016.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-04-01",
+   "title": "一天的工作",
+   "context": "後復施蟄存信。下午寄蔣徑三以《一天的工作》一本。往內山書店，得",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-30",
+     "title": "一天的工作",
+     "url": "works/translations.html#t-tr-30"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-016",
+     "title": "一天的工作",
+     "url": "works/buyi-yiwen/buyi-yiwen-016.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-04-06",
+   "title": "兩地書",
+   "context": "一本。得黎烈文信，即復。晚校《兩地書》訖。三弟偕西諦來，即",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-04-18",
+   "title": "兩地書",
+   "context": "下午得小峯信並《兩地書》版稅百五十，即付印證",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-04-19",
+   "title": "兩地書",
+   "context": "定座。下午發請柬。得小峯信並《兩地書》版稅泉百，並贈書二十",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-04-20",
+   "title": "兩地書",
+   "context": "寄自來火公司信。寄姚克信。以《兩地書》寄語堂及季巿。買《一",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-04-21",
+   "title": "十月",
+   "context": "。得靖華信並稿一篇，又插畫本《十月》及譯本《一月九日》各",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-25",
+     "title": "十月",
+     "url": "works/translations.html#t-tr-25"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-013",
+     "title": "十月",
+     "url": "works/buyi-yiwen/buyi-yiwen-013.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-05-03",
+   "title": "兩地書",
+   "context": "下午得小峯信並《兩地書》版稅泉百二十五，即復",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-05-03",
+   "title": "十月",
+   "context": "得文學社信。得神州國光社信並《十月》二十本。給三弟信。夜",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-25",
+     "title": "十月",
+     "url": "works/translations.html#t-tr-25"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-013",
+     "title": "十月",
+     "url": "works/buyi-yiwen/buyi-yiwen-013.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-05-05",
+   "title": "豎琴",
+   "context": "，付泉二元四角。往良友公司買《豎琴》及《一天的工作》各五",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-05-05",
+   "title": "一天的工作",
+   "context": "四角。往良友公司買《豎琴》及《一天的工作》各五本，《雨》及《一",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-30",
+     "title": "一天的工作",
+     "url": "works/translations.html#t-tr-30"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-016",
+     "title": "一天的工作",
+     "url": "works/buyi-yiwen/buyi-yiwen-016.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-05-09",
+   "title": "兩地書",
+   "context": "付泉二元四角。午後寄矛塵信並《兩地書》二。以書分寄季巿、靜",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-05-11",
+   "title": "兩地書",
+   "context": "李守常泉五十元，托其轉交，又《兩地書》等二包，托其轉送。下",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-05-15",
+   "title": "墳",
+   "context": "。得小峯信並本月分版稅二百，《墳》二十本，又《兩地書》",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "fen",
+     "title": "墳",
+     "url": "works/fen/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-05-15",
+   "title": "兩地書",
+   "context": "分版稅二百，《墳》二十本，又《兩地書》五百本版稅百二十五元",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-05-27",
+   "title": "兩地書",
+   "context": "後得小峯信並本月版稅二百，又《兩地書》版稅百二十五，即付以",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-06-24",
+   "title": "兩地書",
+   "context": "本，十五元八角。晚得小峯信並《兩地書》版稅一百二十五元，即",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-06-25",
+   "title": "兩地書",
+   "context": "王志之信。下午蔣徑三來，贈以《兩地書》一本。夜蘊如及三弟來",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-06-27",
+   "title": "兩地書",
+   "context": "上午寄王志之信並《兩地書》一本。寄《自由談》稿",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-06-27",
+   "title": "豎琴",
+   "context": "後得白兮信。得趙家璧信並再版《豎琴》及《一天的工作》各一",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-29",
+     "title": "豎琴",
+     "url": "works/translations.html#t-tr-29"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-055",
+     "title": "豎琴",
+     "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-06-27",
+   "title": "一天的工作",
+   "context": "。得趙家璧信並再版《豎琴》及《一天的工作》各一本，《母親》（作",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-30",
+     "title": "一天的工作",
+     "url": "works/translations.html#t-tr-30"
+    },
+    {
+     "type": "work",
+     "id": "buyi-yiwen-016",
+     "title": "一天的工作",
+     "url": "works/buyi-yiwen/buyi-yiwen-016.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-07-05",
+   "title": "兩地書",
+   "context": "第一輯一本。下午北新書局送來《兩地書》版稅泉百二十五，即付",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-07-12",
+   "title": "兩地書",
+   "context": "。寄增田君信並海嬰照相一張，《兩地書》及《雜感選集》各一本",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-07-20",
+   "title": "僞自由書",
+   "context": "上午得詩荃信。夜編《僞自由書》訖。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "weiziyou",
+     "title": "偽自由書",
+     "url": "works/weiziyou/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-07-28",
+   "title": "僞自由書",
+   "context": "信。得小峯信並版稅二百，付以《僞自由書》稿。爲協和付其次子在",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "weiziyou",
+     "title": "偽自由書",
+     "url": "works/weiziyou/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-07-30",
+   "title": "僞自由書",
+   "context": "文學》二期稿費二十二元。夜作《僞自由書》後記訖。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "weiziyou",
+     "title": "偽自由書",
+     "url": "works/weiziyou/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-08-02",
+   "title": "兩地書",
+   "context": "二十二元八角。晚得小峯信，並《兩地書》版稅百廿五，《雜感選",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-08-17",
+   "title": "僞自由書",
+   "context": "下午校《僞自由書》起。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "weiziyou",
+     "title": "偽自由書",
+     "url": "works/weiziyou/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-08-31",
+   "title": "野草",
+   "context": "所照照相二種各一枚，贈以自著《野草》等十本，《兩地書》一",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "yecao",
+     "title": "野草",
+     "url": "works/yecao/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-08-31",
+   "title": "兩地書",
+   "context": "枚，贈以自著《野草》等十本，《兩地書》一本，選集二種二本。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-09-04",
+   "title": "兩地書",
+   "context": "得小峯信並泉百二十五元，即付《兩地書》印證千。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-09-13",
+   "title": "山民牧唱",
+   "context": "）一本，共泉六元四角。夜補譯《山民牧唱》開手。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-27",
+     "title": "山民牧唱",
+     "url": "works/translations.html#t-tr-27"
+    }
+   ]
+  },
+  {
+   "date": "1933-09-24",
+   "title": "僞自由書",
+   "context": "如及三弟來。夜大雨，雷電。校《僞自由書》畢。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "weiziyou",
+     "title": "偽自由書",
+     "url": "works/weiziyou/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-09-26",
+   "title": "僞自由書",
+   "context": "生來爲海嬰診。得小峯信，即付《僞自由書》印證五千。晚往內山書",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "weiziyou",
+     "title": "偽自由書",
+     "url": "works/weiziyou/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-10-03",
+   "title": "離婚",
+   "context": "鐸信並還箋樣。得良友公司所贈《離婚》一本。買ノヴアーリス",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "panghuang-003",
+     "title": "離婚",
+     "url": "works/panghuang/panghuang-003.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-10-16",
+   "title": "僞自由書",
+   "context": "五角。得小峯信並版稅二百元，《僞自由書》二十本。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "weiziyou",
+     "title": "偽自由書",
+     "url": "works/weiziyou/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-10-19",
+   "title": "僞自由書",
+   "context": "。晚又寄西諦信，並還箋樣及贈《僞自由書》一本。森本君寄贈松蕈",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "weiziyou",
+     "title": "偽自由書",
+     "url": "works/weiziyou/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-10-26",
+   "title": "僞自由書",
+   "context": "信並寄照相一枚。下午寄王熙之《僞自由書》一本。寄增田君《僞自",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "weiziyou",
+     "title": "偽自由書",
+     "url": "works/weiziyou/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-10-26",
+   "title": "唐宋傳奇集",
+   "context": "。寄增田君《僞自由書》一本，《唐宋傳奇集》上下二本。贈曲傳政君",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "tangsong",
+     "title": "唐宋傳奇集",
+     "url": "works/tangsong/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-10-26",
+   "title": "兩地書",
+   "context": "本。贈曲傳政君《僞自由書》、《兩地書》各一本。夜得小峯信並",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-11-01",
+   "title": "兩地書",
+   "context": "。下午寄靖華《安得倫》四本，《兩地書》一本。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-11-03",
+   "title": "僞自由書",
+   "context": "上午葉洛聲來，贈以《僞自由書》一本。午後理髮。下午",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "weiziyou",
+     "title": "偽自由書",
+     "url": "works/weiziyou/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-12-02",
+   "title": "兩地書",
+   "context": "籍插畫展覽會。得小峯信，即付《兩地書》印證五百，《朝華夕拾",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "liangdishu",
+     "title": "兩地書",
+     "url": "works/liangdishu/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-12-25",
+   "title": "〈總退卻〉序",
+   "context": "《解放了的堂吉訶德》畢。夜作《〈總退卻〉序》一篇。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "nanqiang-051",
+     "title": "《總退卻》序",
+     "url": "works/nanqiang/nanqiang-051.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-12-26",
+   "title": "僞自由書",
+   "context": "信。復王熙之信並還詩稿，且贈《僞自由書》一本。下午復羅清楨信",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "weiziyou",
+     "title": "偽自由書",
+     "url": "works/weiziyou/index.html"
     }
    ]
   }

@@ -10951,7 +10951,7 @@
   "collection": "bianwen",
   "vol1938": 5,
   "kind": "雜文",
-  "order": 61,
+  "order": 62,
   "year": 1934,
   "yearBasis": "written",
   "group": "目錄",
@@ -10975,7 +10975,7 @@
   "collection": "bianwen",
   "vol1938": 5,
   "kind": "雜文",
-  "order": 62,
+  "order": 63,
   "year": 1934,
   "yearBasis": "published",
   "group": "目錄",
@@ -13870,7 +13870,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "雜文",
-  "order": 30,
+  "order": 31,
   "year": 1925,
   "yearBasis": "heading",
   "group": "一九二五年",
@@ -13885,7 +13885,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "序跋",
-  "order": 31,
+  "order": 32,
   "year": 1926,
   "yearBasis": "heading",
   "group": "一九二六年",
@@ -13900,7 +13900,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "序跋",
-  "order": 32,
+  "order": 33,
   "year": 1926,
   "yearBasis": "heading",
   "group": "一九二六年",
@@ -13911,17 +13911,28 @@
  },
  {
   "id": "jiwaiji-033",
-  "title": "通信",
+  "title": "通信（復黴江）",
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "書信",
-  "order": 33,
-  "year": 1926,
-  "yearBasis": "heading",
-  "group": "一九二六年",
+  "order": 30,
+  "year": 1925,
+  "yearBasis": "written",
+  "group": "一九二五年",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/通信"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/32.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅為消歧義頁，據虛閣網補入覆函；來信見「備考：來信（黴江）」"
+  },
+  "written": {
+   "date": "1925-09-01",
+   "calendar": "solar",
+   "source": "文末署「九月一日」，年據發表年"
+  },
+  "published": {
+   "date": "1925-09-04",
+   "venue": "《莽原》週刊第二十期",
+   "source": "據注釋所記首次發表日期"
   }
  },
  {
@@ -13930,7 +13941,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "雜文",
-  "order": 34,
+  "order": 35,
   "year": 1926,
   "yearBasis": "heading",
   "group": "一九二六年",
@@ -13945,7 +13956,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "雜文",
-  "order": 35,
+  "order": 36,
   "year": 1927,
   "yearBasis": "heading",
   "group": "一九二七年",
@@ -13960,7 +13971,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "雜文",
-  "order": 36,
+  "order": 37,
   "year": 1929,
   "yearBasis": "heading",
   "group": "一九二九年",
@@ -13975,7 +13986,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "雜文",
-  "order": 37,
+  "order": 39,
   "year": 1929,
   "yearBasis": "heading",
   "group": "一九二九年",
@@ -13990,7 +14001,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "序跋",
-  "order": 38,
+  "order": 40,
   "year": 1932,
   "yearBasis": "written",
   "group": "一九三二年",
@@ -14010,7 +14021,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "雜文",
-  "order": 39,
+  "order": 41,
   "year": 1933,
   "yearBasis": "heading",
   "group": "一九三三年",
@@ -14025,7 +14036,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "雜文",
-  "order": 40,
+  "order": 42,
   "year": 1912,
   "yearBasis": "heading",
   "group": "一九一二年",
@@ -14040,7 +14051,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "詩",
-  "order": 41,
+  "order": 43,
   "year": 1931,
   "yearBasis": "heading",
   "group": "一九三一年",
@@ -14055,7 +14066,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "雜文",
-  "order": 42,
+  "order": 44,
   "year": 1931,
   "yearBasis": "heading",
   "group": "一九三一年",
@@ -14070,7 +14081,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "詩",
-  "order": 43,
+  "order": 45,
   "year": 1931,
   "yearBasis": "heading",
   "group": "一九三一年",
@@ -14085,7 +14096,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "詩",
-  "order": 44,
+  "order": 46,
   "year": 1931,
   "yearBasis": "heading",
   "group": "一九三一年",
@@ -14100,7 +14111,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "詩",
-  "order": 45,
+  "order": 47,
   "year": 1932,
   "yearBasis": "written",
   "group": "一九三二年",
@@ -14121,7 +14132,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "雜文",
-  "order": 46,
+  "order": 48,
   "year": 1932,
   "yearBasis": "heading",
   "group": "一九三二年",
@@ -14136,7 +14147,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "詩",
-  "order": 47,
+  "order": 49,
   "year": 1933,
   "yearBasis": "heading",
   "group": "一九三三年",
@@ -14151,7 +14162,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "詩",
-  "order": 48,
+  "order": 50,
   "year": 1933,
   "yearBasis": "heading",
   "group": "一九三三年",
@@ -14166,7 +14177,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "詩",
-  "order": 49,
+  "order": 51,
   "year": 1933,
   "yearBasis": "written",
   "group": "一九三三年",
@@ -14186,7 +14197,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "雜文",
-  "order": 50,
+  "order": 52,
   "year": 1933,
   "yearBasis": "heading",
   "group": "一九三三年",
@@ -14201,7 +14212,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "詩",
-  "order": 51,
+  "order": 53,
   "year": 1933,
   "yearBasis": "heading",
   "group": "一九三三年",
@@ -14216,7 +14227,7 @@
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "詩",
-  "order": 52,
+  "order": 54,
   "year": 1933,
   "yearBasis": "heading",
   "group": "一九三三年",
@@ -16811,8 +16822,9 @@
   "year": 1926,
   "yearBasis": "edited",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/小說舊聞鈔/三國志演義"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/05.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄入片段，據虛閣網全文替換"
   },
   "yearNote": "1926年出版"
  },
@@ -16841,8 +16853,9 @@
   "year": 1926,
   "yearBasis": "edited",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/小說舊聞鈔/三遂平妖傳"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/07.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄入片段，據虛閣網全文替換"
   },
   "yearNote": "1926年出版"
  },
@@ -16867,7 +16880,7 @@
   "collection": "xiaoshuojiuwen",
   "vol1938": 10,
   "kind": "學術",
-  "order": 10,
+  "order": 11,
   "year": 1926,
   "yearBasis": "edited",
   "source": {
@@ -16882,12 +16895,13 @@
   "collection": "xiaoshuojiuwen",
   "vol1938": 10,
   "kind": "學術",
-  "order": 11,
+  "order": 13,
   "year": 1926,
   "yearBasis": "edited",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/小說舊聞鈔/西遊記"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/12.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄入片段，據虛閣網全文替換"
   },
   "yearNote": "1926年出版"
  },
@@ -17402,7 +17416,7 @@
   "collection": "buyi-guji",
   "vol1938": null,
   "kind": "序跋",
-  "order": 10,
+  "order": 11,
   "year": 1914,
   "yearBasis": "estimated",
   "source": {
@@ -17417,12 +17431,13 @@
   "collection": "buyi-guji",
   "vol1938": null,
   "kind": "序跋",
-  "order": 11,
+  "order": 12,
   "year": 1914,
   "yearBasis": "estimated",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/《魏子》序"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/gjxb/14.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄殘字，據虛閣網補全"
   },
   "yearNote": "輯校古籍序跋，成於1914—1915年間，年份待核"
  },
@@ -17432,7 +17447,7 @@
   "collection": "buyi-guji",
   "vol1938": null,
   "kind": "序跋",
-  "order": 12,
+  "order": 13,
   "year": 1914,
   "yearBasis": "estimated",
   "source": {
@@ -17447,7 +17462,7 @@
   "collection": "buyi-guji",
   "vol1938": null,
   "kind": "序跋",
-  "order": 13,
+  "order": 14,
   "year": 1915,
   "yearBasis": "estimated",
   "source": {
@@ -17462,7 +17477,7 @@
   "collection": "buyi-guji",
   "vol1938": null,
   "kind": "序跋",
-  "order": 14,
+  "order": 15,
   "year": 1924,
   "yearBasis": "written",
   "written": {
@@ -17481,7 +17496,7 @@
   "collection": "buyi-guji",
   "vol1938": null,
   "kind": "序跋",
-  "order": 15,
+  "order": 16,
   "year": 1927,
   "yearBasis": "edited",
   "source": {
@@ -17496,7 +17511,7 @@
   "collection": "buyi-guji",
   "vol1938": null,
   "kind": "序跋",
-  "order": 16,
+  "order": 17,
   "year": 1927,
   "yearBasis": "edited",
   "source": {
@@ -17513,12 +17528,17 @@
   "kind": "序跋",
   "order": 1,
   "year": 1903,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/月界旅行"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/001.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄目次或誤錄他篇，據虛閣網改為序跋全文"
   },
-  "yearNote": "據譯本出版年"
+  "written": {
+   "date": "1903",
+   "calendar": "solar",
+   "source": "文末署「癸卯新秋」"
+  }
  },
  {
   "id": "buyi-yiwen-002",
@@ -17526,7 +17546,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 2,
+  "order": 3,
   "year": 1921,
   "yearBasis": "written",
   "written": {
@@ -17546,7 +17566,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 3,
+  "order": 4,
   "year": 1921,
   "yearBasis": "written",
   "written": {
@@ -17565,14 +17585,19 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 4,
+  "order": 7,
   "year": 1922,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/桃色的云"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/025.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄目次或誤錄他篇，據虛閣網改為序跋全文"
   },
-  "yearNote": "據譯本年份"
+  "written": {
+   "date": "1922-07-02",
+   "calendar": "solar",
+   "source": "文末署"
+  }
  },
  {
   "id": "buyi-yiwen-005",
@@ -17580,7 +17605,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 5,
+  "order": 8,
   "year": 1923,
   "yearBasis": "estimated",
   "source": {
@@ -17595,15 +17620,20 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 6,
+  "order": 9,
   "year": 1924,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/苦闷的象征"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/034.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄目次或誤錄他篇，據虛閣網改為序跋全文"
   },
-  "yearNote": "據譯本年份",
-  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表",
+  "written": {
+   "date": "1924-11-22",
+   "calendar": "solar",
+   "source": "文末署"
+  }
  },
  {
   "id": "buyi-yiwen-007",
@@ -17611,14 +17641,19 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 7,
+  "order": 10,
   "year": 1925,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/出了象牙之塔"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/039.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄目次或誤錄他篇，據虛閣網改為序跋全文"
   },
-  "yearNote": "據譯本年份"
+  "written": {
+   "date": "1925-12-03",
+   "calendar": "solar",
+   "source": "文末署"
+  }
  },
  {
   "id": "buyi-yiwen-008",
@@ -17626,7 +17661,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 8,
+  "order": 14,
   "year": 1929,
   "yearBasis": "written",
   "written": {
@@ -17645,7 +17680,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 9,
+  "order": 15,
   "year": 1929,
   "yearBasis": "written",
   "written": {
@@ -17664,7 +17699,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 10,
+  "order": 16,
   "year": 1929,
   "yearBasis": "written",
   "written": {
@@ -17683,7 +17718,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 11,
+  "order": 17,
   "year": 1930,
   "yearBasis": "written",
   "written": {
@@ -17703,7 +17738,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 12,
+  "order": 18,
   "year": 1929,
   "yearBasis": "written",
   "written": {
@@ -17722,14 +17757,19 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 13,
-  "year": 1932,
-  "yearBasis": "estimated",
+  "order": 19,
+  "year": 1930,
+  "yearBasis": "written",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/十月"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/059.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄目次或誤錄他篇，據虛閣網改為序跋全文"
   },
-  "yearNote": "據譯本年份"
+  "written": {
+   "date": "1930-08-30",
+   "calendar": "solar",
+   "source": "文末署"
+  }
  },
  {
   "id": "buyi-yiwen-014",
@@ -17737,7 +17777,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 14,
+  "order": 20,
   "year": 1931,
   "yearBasis": "written",
   "written": {
@@ -17756,7 +17796,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 15,
+  "order": 21,
   "year": 1930,
   "yearBasis": "written",
   "written": {
@@ -17776,7 +17816,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 16,
+  "order": 23,
   "year": 1930,
   "yearBasis": "estimated",
   "source": {
@@ -17791,7 +17831,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 17,
+  "order": 24,
   "year": 1934,
   "yearBasis": "written",
   "written": {
@@ -17810,7 +17850,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 18,
+  "order": 25,
   "year": 1929,
   "yearBasis": "written",
   "written": {
@@ -17829,7 +17869,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 19,
+  "order": 26,
   "year": 1934,
   "yearBasis": "written",
   "written": {
@@ -17848,7 +17888,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 20,
+  "order": 27,
   "year": 1935,
   "yearBasis": "written",
   "written": {
@@ -17867,7 +17907,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 21,
+  "order": 28,
   "year": 1934,
   "yearBasis": "written",
   "written": {
@@ -17886,14 +17926,19 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 22,
+  "order": 29,
   "year": 1935,
-  "yearBasis": "estimated",
+  "yearBasis": "published",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/表"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/083.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄目次或誤錄他篇，據虛閣網改為序跋全文"
   },
-  "yearNote": "據譯本年份"
+  "published": {
+   "date": "1935-03",
+   "source": "據注釋所記首次發表日期",
+   "venue": "《譯文》月刊第二卷第一期"
+  }
  },
  {
   "id": "buyi-yiwen-023",
@@ -17901,7 +17946,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 23,
+  "order": 30,
   "year": 1935,
   "yearBasis": "written",
   "written": {
@@ -17920,7 +17965,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 24,
+  "order": 31,
   "year": 1935,
   "yearBasis": "written",
   "written": {
@@ -17939,7 +17984,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 25,
+  "order": 32,
   "year": 1935,
   "yearBasis": "estimated",
   "source": {
@@ -17955,7 +18000,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 26,
+  "order": 33,
   "year": 1935,
   "yearBasis": "estimated",
   "source": {
@@ -17970,7 +18015,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 27,
+  "order": 34,
   "year": 1935,
   "yearBasis": "estimated",
   "source": {
@@ -17985,7 +18030,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 28,
+  "order": 35,
   "year": 1935,
   "yearBasis": "estimated",
   "source": {
@@ -18000,7 +18045,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 29,
+  "order": 36,
   "year": 1935,
   "yearBasis": "estimated",
   "source": {
@@ -18015,7 +18060,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 30,
+  "order": 37,
   "year": 1935,
   "yearBasis": "estimated",
   "source": {
@@ -18030,7 +18075,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 31,
+  "order": 38,
   "year": 1921,
   "yearBasis": "written",
   "written": {
@@ -18049,7 +18094,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 32,
+  "order": 39,
   "year": 1921,
   "yearBasis": "written",
   "written": {
@@ -18068,7 +18113,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 33,
+  "order": 40,
   "year": 1921,
   "yearBasis": "estimated",
   "source": {
@@ -18083,7 +18128,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 34,
+  "order": 41,
   "year": 1935,
   "yearBasis": "written",
   "written": {
@@ -18103,7 +18148,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 35,
+  "order": 42,
   "year": 1929,
   "yearBasis": "written",
   "written": {
@@ -18122,7 +18167,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 36,
+  "order": 44,
   "year": 1931,
   "yearBasis": "written",
   "source": {
@@ -18142,7 +18187,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 37,
+  "order": 45,
   "year": 1933,
   "yearBasis": "written",
   "written": {
@@ -18161,7 +18206,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 38,
+  "order": 48,
   "year": 1903,
   "yearBasis": "written",
   "written": {
@@ -18180,7 +18225,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 39,
+  "order": 49,
   "year": 1920,
   "yearBasis": "written",
   "written": {
@@ -18199,7 +18244,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 40,
+  "order": 50,
   "year": 1935,
   "yearBasis": "written",
   "written": {
@@ -18219,7 +18264,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 41,
+  "order": 55,
   "year": 1935,
   "yearBasis": "estimated",
   "source": {
@@ -18234,7 +18279,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 42,
+  "order": 57,
   "year": 1935,
   "yearBasis": "estimated",
   "source": {
@@ -18249,7 +18294,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 43,
+  "order": 58,
   "year": 1921,
   "yearBasis": "written",
   "written": {
@@ -18268,7 +18313,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 44,
+  "order": 59,
   "year": 1921,
   "yearBasis": "estimated",
   "source": {
@@ -18283,7 +18328,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 45,
+  "order": 60,
   "year": 1921,
   "yearBasis": "estimated",
   "source": {
@@ -18298,7 +18343,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 46,
+  "order": 61,
   "year": 1928,
   "yearBasis": "written",
   "written": {
@@ -18317,7 +18362,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 47,
+  "order": 63,
   "year": 1928,
   "yearBasis": "estimated",
   "source": {
@@ -18332,7 +18377,7 @@
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
-  "order": 48,
+  "order": 65,
   "year": 1934,
   "yearBasis": "written",
   "written": {
@@ -18697,7 +18742,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 15,
+  "order": 16,
   "year": 1913,
   "yearBasis": "published",
   "source": {
@@ -18716,7 +18761,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 16,
+  "order": 17,
   "year": 1915,
   "yearBasis": "estimated",
   "source": {
@@ -18731,7 +18776,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 17,
+  "order": 18,
   "year": 1916,
   "yearBasis": "written",
   "source": {
@@ -18751,7 +18796,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 18,
+  "order": 19,
   "year": 1917,
   "yearBasis": "written",
   "source": {
@@ -18771,7 +18816,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 19,
+  "order": 20,
   "year": 1917,
   "yearBasis": "estimated",
   "source": {
@@ -18786,7 +18831,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 20,
+  "order": 21,
   "year": 1917,
   "yearBasis": "estimated",
   "source": {
@@ -18801,7 +18846,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 21,
+  "order": 22,
   "year": 1917,
   "yearBasis": "estimated",
   "source": {
@@ -18816,7 +18861,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 22,
+  "order": 23,
   "year": 1918,
   "yearBasis": "written",
   "source": {
@@ -18836,7 +18881,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 23,
+  "order": 24,
   "year": 1918,
   "yearBasis": "written",
   "source": {
@@ -18856,7 +18901,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 24,
+  "order": 25,
   "year": 1918,
   "yearBasis": "written",
   "source": {
@@ -18876,7 +18921,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 25,
+  "order": 27,
   "year": 1918,
   "yearBasis": "written",
   "source": {
@@ -18896,7 +18941,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 26,
+  "order": 28,
   "year": 1919,
   "yearBasis": "published",
   "source": {
@@ -18915,7 +18960,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 27,
+  "order": 29,
   "year": 1919,
   "yearBasis": "published",
   "source": {
@@ -18934,7 +18979,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 28,
+  "order": 30,
   "year": 1919,
   "yearBasis": "published",
   "source": {
@@ -18955,7 +19000,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 29,
+  "order": 31,
   "year": 1921,
   "yearBasis": "published",
   "source": {
@@ -18974,7 +19019,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 30,
+  "order": 32,
   "year": 1921,
   "yearBasis": "published",
   "source": {
@@ -18993,7 +19038,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 31,
+  "order": 33,
   "year": 1922,
   "yearBasis": "written",
   "source": {
@@ -19014,7 +19059,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 32,
+  "order": 34,
   "year": 1922,
   "yearBasis": "published",
   "source": {
@@ -19033,7 +19078,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 33,
+  "order": 35,
   "year": 1923,
   "yearBasis": "published",
   "source": {
@@ -19052,7 +19097,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 34,
+  "order": 36,
   "year": 1923,
   "yearBasis": "written",
   "source": {
@@ -19076,7 +19121,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "書信",
-  "order": 35,
+  "order": 37,
   "year": 1924,
   "yearBasis": "published",
   "source": {
@@ -19095,7 +19140,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 36,
+  "order": 38,
   "year": 1924,
   "yearBasis": "published",
   "source": {
@@ -19114,7 +19159,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 37,
+  "order": 39,
   "year": 1924,
   "yearBasis": "published",
   "source": {
@@ -19133,7 +19178,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 38,
+  "order": 40,
   "year": 1924,
   "yearBasis": "published",
   "source": {
@@ -19152,7 +19197,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 39,
+  "order": 41,
   "year": 1924,
   "yearBasis": "published",
   "source": {
@@ -19171,7 +19216,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "書信",
-  "order": 40,
+  "order": 42,
   "year": 1925,
   "yearBasis": "published",
   "source": {
@@ -19190,7 +19235,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 41,
+  "order": 43,
   "year": 1925,
   "yearBasis": "estimated",
   "source": {
@@ -19205,7 +19250,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 42,
+  "order": 44,
   "year": 1925,
   "yearBasis": "written",
   "source": {
@@ -19225,7 +19270,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 43,
+  "order": 45,
   "year": 1927,
   "yearBasis": "published",
   "source": {
@@ -19244,7 +19289,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 44,
+  "order": 46,
   "year": 1927,
   "yearBasis": "written",
   "source": {
@@ -19264,7 +19309,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 45,
+  "order": 47,
   "year": 1927,
   "yearBasis": "published",
   "source": {
@@ -19283,7 +19328,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 46,
+  "order": 48,
   "year": 1927,
   "yearBasis": "published",
   "source": {
@@ -19302,7 +19347,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 47,
+  "order": 49,
   "year": 1927,
   "yearBasis": "published",
   "source": {
@@ -19321,7 +19366,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 48,
+  "order": 50,
   "year": 1927,
   "yearBasis": "published",
   "source": {
@@ -19340,7 +19385,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 49,
+  "order": 51,
   "year": 1927,
   "yearBasis": "published",
   "source": {
@@ -19359,7 +19404,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 50,
+  "order": 52,
   "year": 1927,
   "yearBasis": "published",
   "source": {
@@ -19378,7 +19423,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 51,
+  "order": 53,
   "year": 1927,
   "yearBasis": "published",
   "source": {
@@ -19397,7 +19442,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 52,
+  "order": 54,
   "year": 1927,
   "yearBasis": "published",
   "source": {
@@ -19416,7 +19461,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 53,
+  "order": 55,
   "year": 1927,
   "yearBasis": "published",
   "source": {
@@ -19435,7 +19480,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 54,
+  "order": 56,
   "year": 1927,
   "yearBasis": "published",
   "source": {
@@ -19454,7 +19499,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 55,
+  "order": 57,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19473,7 +19518,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 56,
+  "order": 58,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19492,7 +19537,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 57,
+  "order": 59,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19511,7 +19556,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 58,
+  "order": 60,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19530,7 +19575,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 59,
+  "order": 61,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19549,7 +19594,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "書信",
-  "order": 60,
+  "order": 62,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19568,7 +19613,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 61,
+  "order": 63,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19587,7 +19632,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "書信",
-  "order": 62,
+  "order": 64,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19606,7 +19651,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 63,
+  "order": 65,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19625,7 +19670,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 64,
+  "order": 66,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19644,7 +19689,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "書信",
-  "order": 65,
+  "order": 67,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19663,7 +19708,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 66,
+  "order": 68,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19682,7 +19727,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 67,
+  "order": 69,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19701,7 +19746,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 68,
+  "order": 70,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -19720,7 +19765,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "書信",
-  "order": 69,
+  "order": 71,
   "year": 1929,
   "yearBasis": "published",
   "source": {
@@ -19739,7 +19784,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 70,
+  "order": 72,
   "year": 1929,
   "yearBasis": "written",
   "source": {
@@ -19763,7 +19808,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 71,
+  "order": 73,
   "year": 1930,
   "yearBasis": "published",
   "source": {
@@ -19782,7 +19827,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 72,
+  "order": 74,
   "year": 1930,
   "yearBasis": "published",
   "source": {
@@ -19801,7 +19846,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 74,
+  "order": 75,
   "year": 1930,
   "yearBasis": "written",
   "source": {
@@ -19821,7 +19866,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 75,
+  "order": 76,
   "year": 1930,
   "yearBasis": "written",
   "source": {
@@ -19841,7 +19886,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 76,
+  "order": 77,
   "year": 1931,
   "yearBasis": "written",
   "source": {
@@ -19861,7 +19906,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 77,
+  "order": 78,
   "year": 1931,
   "yearBasis": "published",
   "source": {
@@ -19880,7 +19925,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 78,
+  "order": 79,
   "year": 1931,
   "yearBasis": "written",
   "source": {
@@ -19900,7 +19945,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 79,
+  "order": 80,
   "year": 1931,
   "yearBasis": "published",
   "source": {
@@ -19919,7 +19964,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 80,
+  "order": 81,
   "year": 1931,
   "yearBasis": "published",
   "source": {
@@ -19938,7 +19983,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 81,
+  "order": 82,
   "year": 1931,
   "yearBasis": "published",
   "source": {
@@ -19957,7 +20002,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 82,
+  "order": 83,
   "year": 1932,
   "yearBasis": "published",
   "source": {
@@ -19976,7 +20021,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 83,
+  "order": 84,
   "year": 1926,
   "yearBasis": "estimated",
   "source": {
@@ -19991,7 +20036,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 84,
+  "order": 85,
   "year": 1932,
   "yearBasis": "published",
   "source": {
@@ -20010,7 +20055,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 85,
+  "order": 86,
   "year": 1932,
   "yearBasis": "written",
   "source": {
@@ -20030,7 +20075,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 86,
+  "order": 87,
   "year": 1933,
   "yearBasis": "published",
   "source": {
@@ -20049,7 +20094,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "書信",
-  "order": 87,
+  "order": 88,
   "year": 1933,
   "yearBasis": "published",
   "source": {
@@ -20068,7 +20113,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 88,
+  "order": 89,
   "year": 1933,
   "yearBasis": "published",
   "source": {
@@ -20087,7 +20132,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 89,
+  "order": 90,
   "year": 1934,
   "yearBasis": "written",
   "source": {
@@ -20107,7 +20152,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 90,
+  "order": 92,
   "year": 1934,
   "yearBasis": "written",
   "source": {
@@ -20127,7 +20172,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 91,
+  "order": 93,
   "year": 1934,
   "yearBasis": "published",
   "source": {
@@ -20146,7 +20191,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 92,
+  "order": 94,
   "year": 1934,
   "yearBasis": "written",
   "source": {
@@ -20166,7 +20211,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 93,
+  "order": 95,
   "year": 1934,
   "yearBasis": "written",
   "source": {
@@ -20186,7 +20231,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 94,
+  "order": 96,
   "year": 1934,
   "yearBasis": "written",
   "source": {
@@ -20206,7 +20251,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 95,
+  "order": 97,
   "year": 1934,
   "yearBasis": "written",
   "source": {
@@ -20226,7 +20271,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 96,
+  "order": 98,
   "year": 1934,
   "yearBasis": "written",
   "source": {
@@ -20246,7 +20291,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 97,
+  "order": 99,
   "year": 1934,
   "yearBasis": "published",
   "source": {
@@ -20265,7 +20310,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 98,
+  "order": 100,
   "year": 1934,
   "yearBasis": "estimated",
   "source": {
@@ -20280,7 +20325,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 99,
+  "order": 101,
   "year": 1934,
   "yearBasis": "written",
   "source": {
@@ -20300,7 +20345,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 100,
+  "order": 102,
   "year": 1934,
   "yearBasis": "estimated",
   "source": {
@@ -20315,7 +20360,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 101,
+  "order": 104,
   "year": 1935,
   "yearBasis": "published",
   "source": {
@@ -20334,7 +20379,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 102,
+  "order": 105,
   "year": 1935,
   "yearBasis": "published",
   "source": {
@@ -20353,7 +20398,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 103,
+  "order": 106,
   "year": 1935,
   "yearBasis": "published",
   "source": {
@@ -20372,7 +20417,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 104,
+  "order": 107,
   "year": 1935,
   "yearBasis": "published",
   "source": {
@@ -20391,7 +20436,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 105,
+  "order": 108,
   "year": 1936,
   "yearBasis": "published",
   "source": {
@@ -20410,7 +20455,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 106,
+  "order": 109,
   "year": 1936,
   "yearBasis": "written",
   "source": {
@@ -20430,7 +20475,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 107,
+  "order": 110,
   "year": 1936,
   "yearBasis": "written",
   "source": {
@@ -20454,7 +20499,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 108,
+  "order": 111,
   "year": 1936,
   "yearBasis": "written",
   "source": {
@@ -20474,7 +20519,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 109,
+  "order": 112,
   "year": 1936,
   "yearBasis": "published",
   "source": {
@@ -20493,7 +20538,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 110,
+  "order": 113,
   "year": 1936,
   "yearBasis": "written",
   "source": {
@@ -20513,7 +20558,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 111,
+  "order": 116,
   "year": 1909,
   "yearBasis": "written",
   "source": {
@@ -20534,7 +20579,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 112,
+  "order": 117,
   "year": 1912,
   "yearBasis": "published",
   "source": {
@@ -20553,7 +20598,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 113,
+  "order": 118,
   "year": 1914,
   "yearBasis": "published",
   "source": {
@@ -20572,7 +20617,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 114,
+  "order": 119,
   "year": 1919,
   "yearBasis": "published",
   "source": {
@@ -20591,7 +20636,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 115,
+  "order": 120,
   "year": 1921,
   "yearBasis": "published",
   "source": {
@@ -20610,7 +20655,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 116,
+  "order": 121,
   "year": 1925,
   "yearBasis": "published",
   "source": {
@@ -20629,7 +20674,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 117,
+  "order": 122,
   "year": 1925,
   "yearBasis": "published",
   "source": {
@@ -20648,7 +20693,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 118,
+  "order": 123,
   "year": 1925,
   "yearBasis": "published",
   "source": {
@@ -20667,7 +20712,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 119,
+  "order": 124,
   "year": 1925,
   "yearBasis": "published",
   "source": {
@@ -20686,7 +20731,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 120,
+  "order": 125,
   "year": 1925,
   "yearBasis": "published",
   "source": {
@@ -20705,7 +20750,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 121,
+  "order": 126,
   "year": 1925,
   "yearBasis": "published",
   "source": {
@@ -20724,7 +20769,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 122,
+  "order": 127,
   "year": 1925,
   "yearBasis": "published",
   "source": {
@@ -20743,7 +20788,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 123,
+  "order": 128,
   "year": 1925,
   "yearBasis": "published",
   "source": {
@@ -20762,7 +20807,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 124,
+  "order": 129,
   "year": 1925,
   "yearBasis": "published",
   "source": {
@@ -20781,7 +20826,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 125,
+  "order": 130,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -20800,7 +20845,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 126,
+  "order": 131,
   "year": 1928,
   "yearBasis": "published",
   "source": {
@@ -20819,7 +20864,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 127,
+  "order": 132,
   "year": 1929,
   "yearBasis": "published",
   "source": {
@@ -20838,7 +20883,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 128,
+  "order": 133,
   "year": 1929,
   "yearBasis": "estimated",
   "source": {
@@ -20853,7 +20898,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 129,
+  "order": 134,
   "year": 1931,
   "yearBasis": "published",
   "source": {
@@ -20872,7 +20917,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 130,
+  "order": 135,
   "year": 1931,
   "yearBasis": "published",
   "source": {
@@ -20891,7 +20936,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 131,
+  "order": 136,
   "year": 1931,
   "yearBasis": "estimated",
   "source": {
@@ -20906,7 +20951,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 132,
+  "order": 137,
   "year": 1931,
   "yearBasis": "written",
   "source": {
@@ -20926,7 +20971,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 133,
+  "order": 138,
   "year": 1934,
   "yearBasis": "published",
   "source": {
@@ -20945,7 +20990,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 134,
+  "order": 139,
   "year": 1934,
   "yearBasis": "published",
   "source": {
@@ -20964,7 +21009,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 135,
+  "order": 140,
   "year": 1934,
   "yearBasis": "published",
   "source": {
@@ -20983,7 +21028,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "書信",
-  "order": 136,
+  "order": 141,
   "year": 1934,
   "yearBasis": "published",
   "source": {
@@ -21002,7 +21047,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 137,
+  "order": 142,
   "year": 1934,
   "yearBasis": "estimated",
   "source": {
@@ -21017,7 +21062,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "書信",
-  "order": 138,
+  "order": 143,
   "year": 1935,
   "yearBasis": "published",
   "source": {
@@ -21036,7 +21081,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 139,
+  "order": 144,
   "year": 1936,
   "yearBasis": "published",
   "source": {
@@ -21055,7 +21100,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 140,
+  "order": 145,
   "year": 1936,
   "yearBasis": "published",
   "source": {
@@ -21074,7 +21119,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 141,
+  "order": 146,
   "year": 1936,
   "yearBasis": "published",
   "source": {
@@ -21093,7 +21138,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 142,
+  "order": 147,
   "year": 1898,
   "yearBasis": "written",
   "source": {
@@ -21113,7 +21158,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 143,
+  "order": 148,
   "year": 1898,
   "yearBasis": "written",
   "source": {
@@ -21133,7 +21178,7 @@
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
-  "order": 144,
+  "order": 151,
   "year": 1902,
   "yearBasis": "estimated",
   "source": {
@@ -21224,11 +21269,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：王度。OCR 初稿，待人工校對",
+  "note": "撰者：王度",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 199–207 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/01.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21241,11 +21286,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：無名氏。OCR 初稿，待人工校對",
+  "note": "撰者：無名氏",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 208–211 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/02.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21258,11 +21303,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：陳玄祐。OCR 初稿，待人工校對",
+  "note": "撰者：陳玄祐",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 212–213 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/03.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21275,11 +21320,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：沈既濟。OCR 初稿，待人工校對",
+  "note": "撰者：沈既濟",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 214–216 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/04.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21292,11 +21337,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：沈既濟。OCR 初稿，待人工校對",
+  "note": "撰者：沈既濟",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 217–224 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/05.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21309,11 +21354,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：李吉甫。OCR 初稿，待人工校對",
+  "note": "撰者：李吉甫",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 227–230 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/06.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21326,11 +21371,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：許堯佐。OCR 初稿，待人工校對",
+  "note": "撰者：許堯佐",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 231–233 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/07.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21343,11 +21388,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：李朝威。OCR 初稿，待人工校對",
+  "note": "撰者：李朝威",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 234–243 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/08.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21360,11 +21405,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：李景亮。OCR 初稿，待人工校對",
+  "note": "撰者：李景亮",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 244–248 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/09.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21377,11 +21422,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：蔣防。OCR 初稿，待人工校對",
+  "note": "撰者：蔣防",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 249–258 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/10.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21394,11 +21439,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：李公佐。OCR 初稿，待人工校對",
+  "note": "撰者：李公佐",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 259–260 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/11.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21411,11 +21456,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：李公佐。OCR 初稿，待人工校對",
+  "note": "撰者：李公佐",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 261–268 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/12.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21428,11 +21473,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：李公佐。OCR 初稿，待人工校對",
+  "note": "撰者：李公佐",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 269–270 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/13.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21445,11 +21490,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：李公佐。OCR 初稿，待人工校對",
+  "note": "撰者：李公佐",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 271–274 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/14.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21462,11 +21507,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：白行簡。OCR 初稿，待人工校對",
+  "note": "撰者：白行簡",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 275–283 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/15.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21479,11 +21524,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：白行簡。OCR 初稿，待人工校對",
+  "note": "撰者：白行簡",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 284–286 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/16.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21496,11 +21541,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：陳鴻。OCR 初稿，待人工校對",
+  "note": "撰者：陳鴻",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 287–292 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/17.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21513,11 +21558,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：陳鴻。OCR 初稿，待人工校對",
+  "note": "撰者：陳鴻",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 293–297 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/18.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21530,11 +21575,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：吳兢。OCR 初稿，待人工校對",
+  "note": "撰者：吳兢",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 298–300 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/19.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21547,11 +21592,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：元稹。OCR 初稿，待人工校對",
+  "note": "撰者：元稹",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 303–309 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/20.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21564,11 +21609,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：牛僧孺。OCR 初稿，待人工校對",
+  "note": "撰者：牛僧孺",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 310–314 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/21.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21581,11 +21626,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：沈亞之。OCR 初稿，待人工校對",
+  "note": "撰者：沈亞之",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 315–316 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/22.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21598,11 +21643,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：沈亞之。OCR 初稿，待人工校對",
+  "note": "撰者：沈亞之",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 317–318 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/23.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21615,11 +21660,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：沈亞之。OCR 初稿，待人工校對",
+  "note": "撰者：沈亞之",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 319–321 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/24.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21632,11 +21677,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：薛調。OCR 初稿，待人工校對",
+  "note": "撰者：薛調",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 322–327 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/25.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21649,11 +21694,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：柳珵。OCR 初稿，待人工校對",
+  "note": "撰者：柳珵",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 328–330 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/26.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21666,11 +21711,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：房千里。OCR 初稿，待人工校對",
+  "note": "撰者：房千里",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 331–332 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/27.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21683,11 +21728,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：皇甫枚。OCR 初稿，待人工校對",
+  "note": "撰者：皇甫枚",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 333–337 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/28.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21700,11 +21745,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：杜光庭。OCR 初稿，待人工校對",
+  "note": "撰者：杜光庭",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 338–342 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/29.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21717,11 +21762,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：無名氏。OCR 初稿，待人工校對",
+  "note": "撰者：無名氏",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 345–347 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/30.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21734,11 +21779,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：無名氏。OCR 初稿，待人工校對",
+  "note": "撰者：無名氏",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 348–357 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/31.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21751,11 +21796,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：無名氏。OCR 初稿，待人工校對",
+  "note": "撰者：無名氏",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 358–367 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/32.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21768,11 +21813,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：顏師古。OCR 初稿，待人工校對",
+  "note": "撰者：顏師古",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 371–374 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/33.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；站上合為一篇，依 1938 年版上下卷切開"
   }
  },
  {
@@ -21785,11 +21830,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：顏師古。OCR 初稿，待人工校對",
+  "note": "撰者：顏師古",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 375–378 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/33.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；站上合為一篇，依 1938 年版上下卷切開"
   }
  },
  {
@@ -21802,11 +21847,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：無名氏。OCR 初稿，待人工校對",
+  "note": "撰者：無名氏",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 379–385 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/34.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；站上合為一篇，依 1938 年版上下卷切開"
   }
  },
  {
@@ -21819,11 +21864,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：無名氏。OCR 初稿，待人工校對",
+  "note": "撰者：無名氏",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 386–392 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/34.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；站上合為一篇，依 1938 年版上下卷切開"
   }
  },
  {
@@ -21836,11 +21881,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：無名氏。OCR 初稿，待人工校對",
+  "note": "撰者：無名氏",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 393–397 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/35.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21853,11 +21898,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：無名氏。OCR 初稿，待人工校對",
+  "note": "撰者：無名氏",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 398–408 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/36.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21870,11 +21915,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：樂史。OCR 初稿，待人工校對",
+  "note": "撰者：樂史",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 411–415 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/37.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21887,11 +21932,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：樂史。OCR 初稿，待人工校對",
+  "note": "撰者：樂史",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 416–424 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/38.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；站上合為一篇，依 1938 年版上下卷切開"
   }
  },
  {
@@ -21904,11 +21949,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：樂史。OCR 初稿，待人工校對",
+  "note": "撰者：樂史",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 425–433 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/38.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；站上合為一篇，依 1938 年版上下卷切開"
   }
  },
  {
@@ -21921,11 +21966,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：張實。OCR 初稿，待人工校對",
+  "note": "撰者：張實",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 437–440 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/42.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21938,11 +21983,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：秦醇。OCR 初稿，待人工校對",
+  "note": "撰者：秦醇",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 441–446 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/43.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21955,11 +22000,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：秦醇。OCR 初稿，待人工校對",
+  "note": "撰者：秦醇",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 447–454 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/44.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21972,11 +22017,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：柳師尹。OCR 初稿，待人工校對",
+  "note": "撰者：柳師尹",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 455–460 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/45.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -21989,11 +22034,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：無名氏。OCR 初稿，待人工校對",
+  "note": "撰者：無名氏",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 461–465 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/46.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -22006,11 +22051,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：無名氏。OCR 初稿，待人工校對",
+  "note": "撰者：無名氏",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 466–470 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/47.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -22023,11 +22068,11 @@
   "year": 1927,
   "yearBasis": "edited",
   "yearNote": "《唐宋傳奇集》一九二七年編成，統繫於1927",
-  "note": "撰者：無名氏。OCR 初稿，待人工校對",
+  "note": "撰者：無名氏",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8610_(1948).pdf",
-   "note": "掃描第 471–476 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/tcq/48.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換；保留 1938 年版次序與分篇"
   }
  },
  {
@@ -22159,11 +22204,10 @@
   "year": 1911,
   "yearBasis": "edited",
   "yearNote": "輯成於1909—1911年，統繫於1911",
-  "note": "OCR 初稿，待人工校對（注文密排，已略去 OCR 無法辨識的零碎殘字）",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8608_(1948).pdf",
-   "note": "掃描第 442–445 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/gxs/46.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換"
   }
  },
  {
@@ -22176,11 +22220,10 @@
   "year": 1911,
   "yearBasis": "edited",
   "yearNote": "輯成於1909—1911年，統繫於1911",
-  "note": "OCR 初稿，待人工校對（注文密排，已略去 OCR 無法辨識的零碎殘字）",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8608_(1948).pdf",
-   "note": "掃描第 446–449 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/gxs/47.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換"
   }
  },
  {
@@ -22193,11 +22236,10 @@
   "year": 1911,
   "yearBasis": "edited",
   "yearNote": "輯成於1909—1911年，統繫於1911",
-  "note": "OCR 初稿，待人工校對（注文密排，已略去 OCR 無法辨識的零碎殘字）",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8608_(1948).pdf",
-   "note": "掃描第 450–453 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/gxs/48.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換"
   }
  },
  {
@@ -22210,11 +22252,10 @@
   "year": 1911,
   "yearBasis": "edited",
   "yearNote": "輯成於1909—1911年，統繫於1911",
-  "note": "OCR 初稿，待人工校對（注文密排，已略去 OCR 無法辨識的零碎殘字）",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8608_(1948).pdf",
-   "note": "掃描第 506–509 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/gxs/57.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換"
   }
  },
  {
@@ -22227,11 +22268,10 @@
   "year": 1911,
   "yearBasis": "edited",
   "yearNote": "輯成於1909—1911年，統繫於1911",
-  "note": "OCR 初稿，待人工校對（注文密排，已略去 OCR 無法辨識的零碎殘字）",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8608_(1948).pdf",
-   "note": "掃描第 538–547 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/gxs/63.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換"
   }
  },
  {
@@ -22244,11 +22284,10 @@
   "year": 1911,
   "yearBasis": "edited",
   "yearNote": "輯成於1909—1911年，統繫於1911",
-  "note": "OCR 初稿，待人工校對（注文密排，已略去 OCR 無法辨識的零碎殘字）",
   "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8608_(1948).pdf",
-   "note": "掃描第 548–551 頁，OCR 初稿"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/gxs/64.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；原為 OCR 初稿，據虛閣網正文替換（站上篇名作「詳異記」，疑誤）"
   }
  },
  {
@@ -22314,6 +22353,1449 @@
    "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8604_(1948).pdf",
    "note": "掃描第 388–422 頁，OCR 初稿"
   }
+ },
+ {
+  "title": "英烈傳",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 10,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/09.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-012"
+ },
+ {
+  "title": "華光天王傳",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 12,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/11.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-013"
+ },
+ {
+  "title": "西遊補",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 14,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/13.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-014"
+ },
+ {
+  "title": "金瓶梅 玉嬌李",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 15,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/14.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-015"
+ },
+ {
+  "title": "續金瓶梅",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 16,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/15.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-016"
+ },
+ {
+  "title": "三保太監西洋記",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 17,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/16.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-017"
+ },
+ {
+  "title": "封神傳衍義",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 18,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/17.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-018"
+ },
+ {
+  "title": "水滸後傳",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 19,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/18.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-019"
+ },
+ {
+  "title": "今古奇觀",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 20,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/19.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-020"
+ },
+ {
+  "title": "今古奇聞",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 21,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/20.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-021"
+ },
+ {
+  "title": "聊齋志異",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 22,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/21.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-022"
+ },
+ {
+  "title": "女仙外史",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 23,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/22.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-023"
+ },
+ {
+  "title": "儒林外史",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 24,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/23.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-024"
+ },
+ {
+  "title": "野叟曝言",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 25,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/24.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-025"
+ },
+ {
+  "title": "紅樓夢",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 26,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/25.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-026"
+ },
+ {
+  "title": "夜譚隨錄",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 27,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/26.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-027"
+ },
+ {
+  "title": "耳食錄",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 28,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/27.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-028"
+ },
+ {
+  "title": "閱微草堂筆記",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 29,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/28.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-029"
+ },
+ {
+  "title": "六合內外瑣言 蟫史",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 30,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/29.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-030"
+ },
+ {
+  "title": "燕山外史",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 31,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/30.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-031"
+ },
+ {
+  "title": "品花寶鑑",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 32,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/31.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-032"
+ },
+ {
+  "title": "花月痕",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 33,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/32.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-033"
+ },
+ {
+  "title": "包公案",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 34,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/33.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-034"
+ },
+ {
+  "title": "施公案",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 35,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/34.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-035"
+ },
+ {
+  "title": "三俠五義",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 36,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/35.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-036"
+ },
+ {
+  "title": "青樓夢",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 37,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/36.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-037"
+ },
+ {
+  "title": "官場現形記",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 38,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/37.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-038"
+ },
+ {
+  "title": "二十年目睹之怪現狀",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 39,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/38.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-039"
+ },
+ {
+  "title": "源流",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 40,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/39.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-040"
+ },
+ {
+  "title": "評刻",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 41,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/40.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-041"
+ },
+ {
+  "title": "禁黜",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 42,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/41.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-042"
+ },
+ {
+  "title": "雜說",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 43,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/42.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-043"
+ },
+ {
+  "title": "引用書目",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 44,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/46.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-044"
+ },
+ {
+  "title": "域外小說集",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 2,
+  "year": 1909,
+  "yearBasis": "written",
+  "written": {
+   "date": "1909-02-05",
+   "calendar": "solar",
+   "source": "序言署「己酉正月十五日」，農曆換算為公曆"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/002.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-049"
+ },
+ {
+  "title": "一個青年的夢",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 5,
+  "year": 1921,
+  "yearBasis": "written",
+  "written": {
+   "date": "1921-12-19",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/015.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-050"
+ },
+ {
+  "title": "愛羅先珂童話集",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 6,
+  "year": 1922,
+  "yearBasis": "written",
+  "written": {
+   "date": "1922-01-28",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/018.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-051"
+ },
+ {
+  "title": "小約翰",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 11,
+  "year": 1927,
+  "yearBasis": "written",
+  "written": {
+   "date": "1927-05-30",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/043.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-052"
+ },
+ {
+  "title": "思想·山水·人物",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 12,
+  "year": 1928,
+  "yearBasis": "written",
+  "written": {
+   "date": "1928-03-31",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/045.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-053"
+ },
+ {
+  "title": "壁下譯叢",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 13,
+  "year": 1929,
+  "yearBasis": "written",
+  "written": {
+   "date": "1929-04-20",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/048.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-054"
+ },
+ {
+  "title": "豎琴",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 22,
+  "year": 1932,
+  "yearBasis": "written",
+  "written": {
+   "date": "1932-09-10",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/065.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-055"
+ },
+ {
+  "title": "《人性的天才——迦爾洵》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 43,
+  "year": 1929,
+  "yearBasis": "written",
+  "written": {
+   "date": "1929-08-30",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/097.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-056"
+ },
+ {
+  "title": "《果戈理私觀》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 46,
+  "year": 1934,
+  "yearBasis": "published",
+  "published": {
+   "date": "1934-09",
+   "source": "據注釋所記首次發表日期",
+   "venue": "《譯文》月刊第一卷第一期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/100.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-057"
+ },
+ {
+  "title": "《藝術都會的巴黎》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 47,
+  "year": 1934,
+  "yearBasis": "published",
+  "published": {
+   "date": "1934-09",
+   "venue": "《譯文》月刊第一卷第一期",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/101.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-058"
+ },
+ {
+  "title": "《憶愛羅先珂華希理君》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 51,
+  "year": 1922,
+  "yearBasis": "published",
+  "published": {
+   "date": "1922-05-14",
+   "venue": "《晨報副鐫》",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/105.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-059"
+ },
+ {
+  "title": "《巴什庚之死》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 52,
+  "year": 1926,
+  "yearBasis": "written",
+  "written": {
+   "date": "1926-08",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/106.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-060"
+ },
+ {
+  "title": "《信州雜記》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 53,
+  "year": 1927,
+  "yearBasis": "written",
+  "written": {
+   "date": "1927-11-26",
+   "calendar": "solar",
+   "source": "文末署「一九二七，一一，二六」"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/107.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-061"
+ },
+ {
+  "title": "《〈雄雞和雜饌〉抄》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 54,
+  "year": 1928,
+  "yearBasis": "published",
+  "published": {
+   "date": "1928-12-27",
+   "source": "據注釋所記首次發表日期",
+   "venue": "《朝花》週刊第四期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/108.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-062"
+ },
+ {
+  "title": "《Vl．G．理定自傳》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 56,
+  "year": 1929,
+  "yearBasis": "written",
+  "written": {
+   "date": "1929-11-18",
+   "calendar": "solar",
+   "source": "文末署「一九二九年十一月十八夜」"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/110.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-063"
+ },
+ {
+  "title": "《農夫》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 62,
+  "year": 1928,
+  "yearBasis": "written",
+  "written": {
+   "date": "1928-10-27",
+   "calendar": "solar",
+   "source": "文末署「十月二十七日寫訖」，年據發表年"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/116.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-064"
+ },
+ {
+  "title": "《鼻子》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 64,
+  "year": 1934,
+  "yearBasis": "published",
+  "published": {
+   "date": "1934-09",
+   "source": "據注釋所記首次發表日期",
+   "venue": "《譯文》月刊第一卷第一期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/118.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-065"
+ },
+ {
+  "title": "《戀歌》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 66,
+  "year": 1935,
+  "yearBasis": "published",
+  "published": {
+   "date": "1935-08",
+   "source": "據注釋所記首次發表日期",
+   "venue": "《譯文》月刊第二卷第六期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/120.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-066"
+ },
+ {
+  "title": "《村婦》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 67,
+  "year": 1935,
+  "yearBasis": "published",
+  "published": {
+   "date": "1935-09",
+   "venue": "《譯文》月刊終刊號",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/121.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-067"
+ },
+ {
+  "title": "《跳蚤》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 68,
+  "year": 1928,
+  "yearBasis": "published",
+  "published": {
+   "date": "1928-11",
+   "venue": "《奔流》月刊第一卷第六期",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/122.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-068"
+ },
+ {
+  "title": "《坦波林之歌》譯者附記",
+  "collection": "buyi-yiwen",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 69,
+  "year": 1928,
+  "yearBasis": "published",
+  "published": {
+   "date": "1928-11",
+   "venue": "《奔流》月刊第一卷第六期",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/123.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-yiwen-069"
+ },
+ {
+  "title": "軍界痛言",
+  "collection": "buyi-jiwai",
+  "vol1938": null,
+  "kind": "雜文",
+  "order": 15,
+  "year": 1912,
+  "yearBasis": "published",
+  "published": {
+   "date": "1912-01-16",
+   "venue": "紹興《越鐸日報》第十四號「自由言論」欄，署名樹",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/010.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-jiwai-145"
+ },
+ {
+  "title": "《美術》雜誌第一期",
+  "collection": "buyi-jiwai",
+  "vol1938": null,
+  "kind": "雜文",
+  "order": 26,
+  "year": 1918,
+  "yearBasis": "published",
+  "published": {
+   "date": "1918-12-29",
+   "venue": "《每週評論》第二號「批評欄」，署名庚言",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/022.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-jiwai-146"
+ },
+ {
+  "title": "關於《鷺華》",
+  "collection": "buyi-jiwai",
+  "vol1938": null,
+  "kind": "雜文",
+  "order": 91,
+  "year": 1934,
+  "yearBasis": "written",
+  "written": {
+   "date": "1934-04",
+   "calendar": "solar",
+   "source": "注釋：據手跡編入，寫於1934年4月下旬"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/107.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-jiwai-147"
+ },
+ {
+  "title": "《中國新文學大系》小說二集編選感想",
+  "collection": "buyi-jiwai",
+  "vol1938": null,
+  "kind": "雜文",
+  "order": 103,
+  "year": 1935,
+  "yearBasis": "published",
+  "published": {
+   "date": "1935-02",
+   "venue": "《中國新文學大系》樣本（上海良友圖書印刷公司）",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/119.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-jiwai-148"
+ },
+ {
+  "title": "《中國礦產志》徵求資料廣告",
+  "collection": "buyi-jiwai",
+  "vol1938": null,
+  "kind": "雜文",
+  "order": 114,
+  "year": 1907,
+  "yearBasis": "published",
+  "published": {
+   "date": "1907-02-27",
+   "venue": "《中國礦產志》徵訂三版封底",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/134.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-jiwai-149"
+ },
+ {
+  "title": "《域外小說集》第一冊",
+  "collection": "buyi-jiwai",
+  "vol1938": null,
+  "kind": "雜文",
+  "order": 115,
+  "year": 1909,
+  "yearBasis": "published",
+  "published": {
+   "date": "1909-04-17",
+   "venue": "上海《時報》第一版",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/135.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-jiwai-150"
+ },
+ {
+  "title": "和仲弟送別元韻並跋",
+  "collection": "buyi-jiwai",
+  "vol1938": null,
+  "kind": "詩",
+  "order": 149,
+  "year": 1901,
+  "yearBasis": "written",
+  "written": {
+   "date": "1901-04",
+   "calendar": "solar",
+   "source": "注釋：錄自周作人日記，寫於1901年4月初；文末署「辛丑仲春」"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/180.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-jiwai-151"
+ },
+ {
+  "title": "挽丁耀卿",
+  "collection": "buyi-jiwai",
+  "vol1938": null,
+  "kind": "詩",
+  "order": 150,
+  "year": 1902,
+  "yearBasis": "written",
+  "written": {
+   "date": "1902-01-12",
+   "calendar": "solar",
+   "source": "注釋：錄自周作人日記，寫於1902年1月12日（農曆光緒二十七年十二月初三）"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/182.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-jiwai-152"
+ },
+ {
+  "title": "通信（復未名先生）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "書信",
+  "order": 34,
+  "group": "一九二六年",
+  "year": 1926,
+  "yearBasis": "published",
+  "published": {
+   "date": "1926-06-25",
+   "venue": "《莽原》半月刊第十二期",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/35.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；來信見「備考：來信（未名）」"
+  },
+  "id": "jiwaiji-053"
+ },
+ {
+  "title": "通訊（復逢漢先生）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "書信",
+  "order": 38,
+  "group": "一九二九年",
+  "year": 1929,
+  "yearBasis": "written",
+  "written": {
+   "date": "1929-06-25",
+   "calendar": "solar",
+   "source": "文末署「六月二十五日，于上海」，年據發表年"
+  },
+  "published": {
+   "date": "1929-07-20",
+   "venue": "《奔流》月刊第二卷第三期",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/38.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；來信見「備考：關於孫用先生的幾首譯詩（張逢漢）」"
+  },
+  "id": "jiwaiji-054"
+ },
+ {
+  "title": "《奔流》編校後記（一）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "序跋",
+  "order": 55,
+  "group": "一九二八年",
+  "year": 1928,
+  "yearBasis": "written",
+  "written": {
+   "date": "1928-06-05",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/54.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；站上分十二則"
+  },
+  "id": "jiwaiji-055"
+ },
+ {
+  "title": "《奔流》編校後記（二）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "序跋",
+  "order": 56,
+  "group": "一九二八年",
+  "year": 1928,
+  "yearBasis": "written",
+  "written": {
+   "date": "1928-07-04",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/55.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；站上分十二則"
+  },
+  "id": "jiwaiji-056"
+ },
+ {
+  "title": "《奔流》編校後記（三）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "序跋",
+  "order": 57,
+  "group": "一九二八年",
+  "year": 1928,
+  "yearBasis": "written",
+  "written": {
+   "date": "1928-08-11",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/56.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；站上分十二則"
+  },
+  "id": "jiwaiji-057"
+ },
+ {
+  "title": "《奔流》編校後記（四）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "序跋",
+  "order": 58,
+  "group": "一九二八年",
+  "year": 1928,
+  "yearBasis": "written",
+  "written": {
+   "date": "1928-09",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/57.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；站上分十二則"
+  },
+  "id": "jiwaiji-058"
+ },
+ {
+  "title": "《奔流》編校後記（五）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "序跋",
+  "order": 59,
+  "group": "一九二八年",
+  "year": 1928,
+  "yearBasis": "written",
+  "written": {
+   "date": "1928-10-26",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/58.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；站上分十二則"
+  },
+  "id": "jiwaiji-059"
+ },
+ {
+  "title": "《奔流》編校後記（六）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "序跋",
+  "order": 60,
+  "group": "一九二八年",
+  "year": 1928,
+  "yearBasis": "written",
+  "written": {
+   "date": "1928-11-18",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/59.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；站上分十二則"
+  },
+  "id": "jiwaiji-060"
+ },
+ {
+  "title": "《奔流》編校後記（七）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "序跋",
+  "order": 61,
+  "group": "一九二八年",
+  "year": 1928,
+  "yearBasis": "written",
+  "written": {
+   "date": "1928-12-23",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/60.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；站上分十二則"
+  },
+  "id": "jiwaiji-061"
+ },
+ {
+  "title": "《奔流》編校後記（八）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "序跋",
+  "order": 62,
+  "group": "一九二九年",
+  "year": 1929,
+  "yearBasis": "written",
+  "written": {
+   "date": "1929-01-18",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/61.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；站上分十二則"
+  },
+  "id": "jiwaiji-062"
+ },
+ {
+  "title": "《奔流》編校後記（九）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "序跋",
+  "order": 63,
+  "group": "一九二九年",
+  "year": 1929,
+  "yearBasis": "written",
+  "written": {
+   "date": "1929-03-25",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/62.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；站上分十二則"
+  },
+  "id": "jiwaiji-063"
+ },
+ {
+  "title": "《奔流》編校後記（十）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "序跋",
+  "order": 64,
+  "group": "一九二九年",
+  "year": 1929,
+  "yearBasis": "written",
+  "written": {
+   "date": "1929-05-10",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/63.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；站上分十二則"
+  },
+  "id": "jiwaiji-064"
+ },
+ {
+  "title": "《奔流》編校後記（十一）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "序跋",
+  "order": 65,
+  "group": "一九二九年",
+  "year": 1929,
+  "yearBasis": "written",
+  "written": {
+   "date": "1929-08-11",
+   "calendar": "solar",
+   "source": "文末署；「魯迅。八月十一日」年據前後期推定"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/64.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；站上分十二則"
+  },
+  "id": "jiwaiji-065"
+ },
+ {
+  "title": "《奔流》編校後記（十二）",
+  "collection": "jiwaiji",
+  "vol1938": 7,
+  "kind": "序跋",
+  "order": 66,
+  "group": "一九二九年",
+  "year": 1929,
+  "yearBasis": "written",
+  "written": {
+   "date": "1929-11-20",
+   "calendar": "solar",
+   "source": "文末署"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/jwj/65.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；站上分十二則"
+  },
+  "id": "jiwaiji-066"
+ },
+ {
+  "title": "論「花邊文學」",
+  "collection": "bianwen",
+  "vol1938": 5,
+  "kind": "雜文",
+  "order": 61,
+  "year": 1934,
+  "yearBasis": "published",
+  "published": {
+   "date": "1934-06-28",
+   "venue": "《申報·自由談》",
+   "source": "據注釋所記首次發表日期"
+  },
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/hbwx/28.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "bianwen-063"
+ },
+ {
+  "title": "《範子計然》序",
+  "collection": "buyi-guji",
+  "vol1938": null,
+  "kind": "序跋",
+  "order": 10,
+  "year": 1914,
+  "yearBasis": "estimated",
+  "yearNote": "寫作時間未詳（注釋：據手稿編入），依同期輯校古籍序跋估定",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/gjxb/12.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "id": "buyi-guji-017"
  },
  {
   "id": "shuxin-0001",
