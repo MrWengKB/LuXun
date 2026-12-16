@@ -401,7 +401,8 @@ def main():
             site.render("work.html", w["url"], w=w, c=c, text=text, sx=shuxin_by_work.get(w["id"]),
                         prev=items[j - 1] if j else None,
                         next=items[j + 1] if j + 1 < len(items) else None,
-                        diary_years=diary_years, diary_dates=diary_dates)
+                        diary_years=diary_years, diary_dates=diary_dates,
+                        diary_months={d[:7] for d in diary_dates})
     vols = defaultdict(list)
     for c in collections:
         vols[c.get("vol1938") or 0].append(c)
