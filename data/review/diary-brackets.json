@@ -580,5 +580,11 @@
   "mark": "［］",
   "ctx": "得劉［］鄂信",
   "handling": "原文括號內空白（缺字），保留，待核原稿"
+ },
+ {
+  "date": "1933-09-05",
+  "mark": "Hans ohne Brot",
+  "ctx": "德譯本《Hans ohne Brot》",
+  "handling": "原文作 Hans-ohne-Brot，依使用者核定改為 Hans ohne Brot"
  }
 ]
