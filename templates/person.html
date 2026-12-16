@@ -14,7 +14,7 @@
 {% if bio %}
 <h2 id="bio">簡介</h2>
 <p>{{ bio.text }}</p>
-<p class="source">{% for sname, surl, slabel in bio.sources %}{% if not loop.first %}；{% endif %}來源：<a href="{{ surl }}" target="_blank" rel="noopener">{{ slabel }}〈{{ sname }}〉</a>{% endfor %}（本站依其內容改寫；原條目以 CC BY-SA 4.0 授權）。</p>
+<p class="source">{% for sname, surl, slabel in bio.sources %}{% if not loop.first %}；{% endif %}來源：<a href="{{ surl }}" target="_blank" rel="noopener">{{ slabel }}〈{{ sname }}〉</a>{% endfor %}（本站依其內容改寫{% if '維基' in bio.sources[0][2] %}；原條目以 CC BY-SA 4.0 授權{% endif %}）。</p>
 {% endif %}
 <h2 id="diary">日記中的出現</h2>
 {% if st.n %}

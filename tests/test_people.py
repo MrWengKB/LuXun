@@ -32,7 +32,7 @@ class PeopleTest(unittest.TestCase):
 
     def test_kin_scope(self):
         self.assertEqual({p["name"] for p in self.people if p["cat"] == "kin"},
-                         {"朱安", "許廣平", "周海嬰", "周作人", "周建人"})
+                         {"朱安", "許廣平", "周海嬰", "周作人", "周建人", "周伯宜", "魯瑞", "王蘊如", "羽太信子", "羽太芳子"})
 
     def test_link_names(self):
         h = pl.link_names("午後有麟來。購《伏園集》一本。", "1925-01-04", self.m, {self.by["荊有麟"], self.by["孫伏園"]})

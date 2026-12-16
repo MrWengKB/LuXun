@@ -501,7 +501,7 @@ def main():
         if w["collection"] == "shuxin" and w.get("recipient"):
             for nm in re.split(r"[、，,]", w["recipient"]):
                 letters_by[nm.strip()].append(w)
-    KIN_ORDER = ["朱安", "周作人", "周建人", "許廣平", "周海嬰"]
+    KIN_ORDER = ["周伯宜", "魯瑞", "朱安", "周作人", "羽太信子", "周建人", "羽太芳子", "王蘊如", "許廣平", "周海嬰"]
     rows = []
     for p in ppages:
         r = pres[p["id"]]
