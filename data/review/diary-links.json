@@ -3,7 +3,7 @@
  "counts": {
   "auto": 344,
   "confirmed": 0,
-  "pending": 66,
+  "pending": 70,
   "rejected": 0
  },
  "entries": [
@@ -4184,6 +4184,20 @@
    ]
   },
   {
+   "date": "1933-03-03",
+   "title": "蕭伯納在上海",
+   "context": "佩信。夜寄黎烈文信並稿三。校《蕭伯納在上海》起。雨。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-jiwai-153",
+     "title": "《蕭伯納在上海》",
+     "url": "works/buyi-jiwai/buyi-jiwai-153.html"
+    }
+   ]
+  },
+  {
    "date": "1933-03-09",
    "title": "豎琴",
    "context": "季巿來，贈以《豎琴》兩本，《初期白話詩稿",
@@ -4200,6 +4214,20 @@
      "id": "buyi-yiwen-055",
      "title": "豎琴",
      "url": "works/buyi-yiwen/buyi-yiwen-055.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-03-13",
+   "title": "蕭伯納在上海",
+   "context": "弟。得幼漁告其女玨結婚柬。校《蕭伯納在上海》訖。",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-jiwai-153",
+     "title": "《蕭伯納在上海》",
+     "url": "works/buyi-jiwai/buyi-jiwai-153.html"
     }
    ]
   },
@@ -4228,6 +4256,34 @@
      "id": "erxin",
      "title": "二心集",
      "url": "works/erxin/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-03-24",
+   "title": "蕭伯納在上海",
+   "context": "、方保宗、楊幸之。得小峯信。《蕭伯納在上海》出版，由野草書店贈二",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-jiwai-153",
+     "title": "《蕭伯納在上海》",
+     "url": "works/buyi-jiwai/buyi-jiwai-153.html"
+    }
+   ]
+  },
+  {
+   "date": "1933-03-25",
+   "title": "蕭伯納在上海",
+   "context": "下午寄靜農信並《蕭伯納在上海》六本。寄小峯信並校稿",
+   "status": "pending",
+   "candidates": [
+    {
+     "type": "work",
+     "id": "buyi-jiwai-153",
+     "title": "《蕭伯納在上海》",
+     "url": "works/buyi-jiwai/buyi-jiwai-153.html"
     }
    ]
   },

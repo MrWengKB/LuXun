@@ -197,6 +197,26 @@ class Site:
             with open(p, "w", encoding="utf-8") as f:
                 f.write(text)
 
+    def redirect(self, old, new):
+        """舊網址跳轉頁：meta refresh + canonical，不進搜尋索引；繁簡各一頁（相對路徑同構，簡體頁自然指向簡體新址）。"""
+        rel = os.path.relpath(new, os.path.dirname(old)).replace(os.sep, "/")
+        if not os.path.exists(os.path.join(ROOT, new)) and not self.check_only:
+            err(f"跳轉目標不存在：{old} → {new}")
+        title = html.escape(SITE_TITLE)
+        page = ('<!doctype html>\n<html lang="zh-Hant"><head><meta charset="utf-8">'
+                f'<title>已移動｜{title}</title><meta name="robots" content="noindex">'
+                f'<link rel="canonical" href="{rel}"><meta http-equiv="refresh" content="0; url={rel}"></head>'
+                f'<body data-pagefind-ignore><p>本頁已移至 <a href="{rel}">新址</a>。</p>'
+                f'<script>location.replace("{rel}"+location.hash)</script></body></html>\n')
+        self.written += [old, "s/" + old]
+        if self.check_only:
+            return
+        for rp in (old, "s/" + old):
+            p = os.path.join(ROOT, rp)
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            with open(p, "w", encoding="utf-8") as f:
+                f.write(page)
+
     def write_fold(self):
         """js/fold.js：搜尋頁用的簡繁字表（由本次建置的全部文字產生）。"""
         if self.check_only:
@@ -503,6 +523,10 @@ def main():
     kin_rows = sorted([x for x in rows if x["cat"] == "kin"], key=lambda x: KIN_ORDER.index(x["name"]) if x["name"] in KIN_ORDER else 99)
     fr_rows = sorted([x for x in rows if x["cat"] == "fr"], key=lambda x: -x["n"])
     site.render("people_index.html", "people/index.html", kin=kin_rows, friends=fr_rows, threshold=peoplelib.THRESHOLD)
+
+    # 舊網址跳轉：data/redirects.json（改集別、移除篇目後留下舊址；繁簡各一頁）
+    for r in load("redirects.json", []):
+        site.redirect(r["from"], r["to"])
 
     # 首頁、關於
     site.render("index.html", "index.html", all_years=all_years, counts=counts,

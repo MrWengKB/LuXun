@@ -971,7 +971,7 @@
  },
  {
   "id": "yecao-005",
-  "title": "復讎",
+  "title": "復仇",
   "collection": "yecao",
   "vol1938": 1,
   "kind": "散文詩",
@@ -990,7 +990,7 @@
  },
  {
   "id": "yecao-006",
-  "title": "復讎（其二）",
+  "title": "復仇（其二）",
   "collection": "yecao",
   "vol1938": 1,
   "kind": "散文詩",
@@ -1047,7 +1047,7 @@
  },
  {
   "id": "yecao-009",
-  "title": "風箏",
+  "title": "風箏說",
   "collection": "yecao",
   "vol1938": 1,
   "kind": "散文詩",
@@ -5650,12 +5650,12 @@
   }
  },
  {
-  "id": "erxin-010",
+  "id": "yecao-024",
   "title": "《野草》英文譯本序",
-  "collection": "erxin",
-  "vol1938": 4,
+  "collection": "yecao",
+  "vol1938": 1,
   "kind": "序跋",
-  "order": 10,
+  "order": 24,
   "year": 1931,
   "yearBasis": "written",
   "source": {
@@ -5667,6 +5667,11 @@
    "date": "1931-11-05",
    "calendar": "solar",
    "source": "文末署月日，年據集內編次推定"
+  },
+  "movedFrom": {
+   "id": "erxin-010",
+   "collection": "erxin",
+   "basis": "依虛閣網集別"
   }
  },
  {
@@ -7526,12 +7531,12 @@
   }
  },
  {
-  "id": "nanqiang-018",
-  "title": "《蕭伯納在上海》序",
-  "collection": "nanqiang",
-  "vol1938": 5,
+  "id": "buyi-jiwai-153",
+  "title": "《蕭伯納在上海》",
+  "collection": "buyi-jiwai",
+  "vol1938": null,
   "kind": "序跋",
-  "order": 18,
+  "order": 152,
   "year": 1933,
   "yearBasis": "written",
   "written": {
@@ -7542,6 +7547,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/《蕭伯納在上海》序"
+  },
+  "movedFrom": {
+   "id": "nanqiang-018",
+   "collection": "nanqiang",
+   "basis": "依虛閣網集別"
   }
  },
  {
@@ -11495,7 +11505,7 @@
  },
  {
   "id": "qiejieting-028",
-  "title": "拿破侖與隋那",
+  "title": "拿破崙與隋那",
   "collection": "qiejieting",
   "vol1938": 6,
   "kind": "雜文",
@@ -11895,7 +11905,7 @@
  },
  {
   "id": "qiejieting2-011",
-  "title": "非有複譯不可",
+  "title": "非有復譯不可",
   "collection": "qiejieting2",
   "vol1938": 6,
   "kind": "雜文",
@@ -13883,7 +13893,7 @@
  },
  {
   "id": "jiwaiji-031",
-  "title": "《癡華鬘》題記",
+  "title": "《癡花鬘》題記",
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "序跋",
@@ -14564,7 +14574,7 @@
  },
  {
   "id": "jiwaijishiyi-020",
-  "title": "啟事",
+  "title": "啓事（關於鐵塔強姦案）",
   "collection": "jiwaijishiyi",
   "vol1938": 7,
   "kind": "雜文",
@@ -15300,7 +15310,7 @@
  },
  {
   "id": "jiwaijishiyi-062",
-  "title": "偶成",
+  "title": "偶成（文章如土欲何之）",
   "collection": "jiwaijishiyi",
   "vol1938": 7,
   "kind": "詩",
@@ -15545,7 +15555,7 @@
  },
  {
   "id": "jiwaijishiyi-077",
-  "title": "秋夜偶成",
+  "title": "秋夜有感",
   "collection": "jiwaijishiyi",
   "vol1938": 7,
   "kind": "詩",
@@ -16044,7 +16054,7 @@
  },
  {
   "id": "guxiaoshuo-024",
-  "title": "異林",
+  "title": "陸氏異林",
   "collection": "guxiaoshuo",
   "vol1938": 8,
   "kind": "輯校",
@@ -17943,12 +17953,12 @@
   }
  },
  {
-  "id": "buyi-yiwen-023",
-  "title": "俄羅斯的童話",
-  "collection": "buyi-yiwen",
+  "id": "buyi-jiwai-154",
+  "title": "《俄羅斯的童話》",
+  "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
-  "order": 30,
+  "order": 153,
   "year": 1935,
   "yearBasis": "written",
   "written": {
@@ -17959,6 +17969,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/俄罗斯的童话"
+  },
+  "movedFrom": {
+   "id": "buyi-yiwen-023",
+   "collection": "buyi-yiwen",
+   "basis": "依虛閣網集別"
   }
  },
  {
@@ -18412,12 +18427,12 @@
   }
  },
  {
-  "id": "buyi-shi-002",
+  "id": "buyi-jiwai-155",
   "title": "別諸弟三首——庚子二月",
-  "collection": "buyi-shi",
+  "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "詩",
-  "order": 2,
+  "order": 154,
   "year": 1900,
   "yearBasis": "written",
   "written": {
@@ -18428,15 +18443,20 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/別諸弟三首——庚子二月"
+  },
+  "movedFrom": {
+   "id": "buyi-shi-002",
+   "collection": "buyi-shi",
+   "basis": "依虛閣網集別"
   }
  },
  {
-  "id": "buyi-shi-003",
+  "id": "buyi-jiwai-156",
   "title": "蓮蓬人",
-  "collection": "buyi-shi",
+  "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "詩",
-  "order": 3,
+  "order": 155,
   "year": 1900,
   "yearBasis": "written",
   "written": {
@@ -18447,15 +18467,20 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/蓮蓬人"
+  },
+  "movedFrom": {
+   "id": "buyi-shi-003",
+   "collection": "buyi-shi",
+   "basis": "依虛閣網集別"
   }
  },
  {
-  "id": "buyi-shi-004",
+  "id": "buyi-jiwai-157",
   "title": "庚子送竈即事",
-  "collection": "buyi-shi",
+  "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "詩",
-  "order": 4,
+  "order": 156,
   "year": 1901,
   "yearBasis": "written",
   "written": {
@@ -18467,30 +18492,40 @@
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/庚子送灶即事"
   },
-  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表",
+  "movedFrom": {
+   "id": "buyi-shi-004",
+   "collection": "buyi-shi",
+   "basis": "依虛閣網集別"
+  }
  },
  {
-  "id": "buyi-shi-005",
+  "id": "buyi-jiwai-158",
   "title": "祭書神文",
-  "collection": "buyi-shi",
+  "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "詩",
-  "order": 5,
+  "order": 157,
   "year": 1901,
   "yearBasis": "estimated",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/祭書神文"
   },
-  "yearNote": "庚子除夕（農曆）換算為公曆1901年2月；待核"
+  "yearNote": "庚子除夕（農曆）換算為公曆1901年2月；待核",
+  "movedFrom": {
+   "id": "buyi-shi-005",
+   "collection": "buyi-shi",
+   "basis": "依虛閣網集別"
+  }
  },
  {
-  "id": "buyi-shi-006",
+  "id": "buyi-jiwai-159",
   "title": "惜花四律 ——步湘州藏春園主人韻",
-  "collection": "buyi-shi",
+  "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "詩",
-  "order": 6,
+  "order": 158,
   "year": 1901,
   "yearBasis": "written",
   "written": {
@@ -18501,15 +18536,20 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/惜花四律"
+  },
+  "movedFrom": {
+   "id": "buyi-shi-006",
+   "collection": "buyi-shi",
+   "basis": "依虛閣網集別"
   }
  },
  {
-  "id": "buyi-shi-007",
+  "id": "buyi-jiwai-160",
   "title": "別諸弟三首——辛丑二月並跋",
-  "collection": "buyi-shi",
+  "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "詩",
-  "order": 7,
+  "order": 159,
   "year": 1901,
   "yearBasis": "written",
   "source": {
@@ -18521,6 +18561,11 @@
    "date": "1901-03",
    "calendar": "solar",
    "source": "辛丑二月（農曆）→1901年3–4月"
+  },
+  "movedFrom": {
+   "id": "buyi-shi-007",
+   "collection": "buyi-shi",
+   "basis": "依虛閣網集別"
   }
  },
  {
@@ -18662,12 +18707,12 @@
   }
  },
  {
-  "id": "buyi-qita-002",
+  "id": "yecao-025",
   "title": "《野草》題辭",
-  "collection": "buyi-qita",
-  "vol1938": null,
+  "collection": "yecao",
+  "vol1938": 1,
   "kind": "序跋",
-  "order": 2,
+  "order": 0,
   "year": 1927,
   "yearBasis": "written",
   "written": {
@@ -18678,6 +18723,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/其他補遺"
+  },
+  "movedFrom": {
+   "id": "buyi-qita-002",
+   "collection": "buyi-qita",
+   "basis": "依虛閣網集別"
   }
  },
  {
@@ -18814,7 +18864,7 @@
  },
  {
   "id": "buyi-jiwai-019",
-  "title": "《A肱墓誌》考",
+  "title": "《□肱墓誌》考",
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "序跋",
@@ -20130,7 +20180,7 @@
  },
  {
   "id": "buyi-jiwai-089",
-  "title": "自傳",
+  "title": "魯迅自傳",
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
@@ -22314,32 +22364,11 @@
   }
  },
  {
-  "id": "jiwaijishiyi-085",
-  "title": "無禮與非禮",
-  "collection": "jiwaijishiyi",
-  "vol1938": 7,
-  "kind": "雜文",
-  "order": 6,
-  "year": 1924,
-  "yearBasis": "published",
-  "group": "一九二四年",
-  "published": {
-   "date": "1924-12-16",
-   "venue": "京報副刊"
-  },
-  "note": "譯文（荷蘭 Multatuli 作），魯迅譯；OCR 初稿，待人工校對",
-  "source": {
-   "name": "維基文庫（Commons 掃描）",
-   "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8607_(1948).pdf",
-   "note": "掃描第 622–623 頁，OCR 初稿"
-  }
- },
- {
   "id": "erxin-039",
-  "title": "現代電影與有產階級",
+  "title": "《現代電影與有產階級》譯者附記",
   "collection": "erxin",
   "vol1938": 4,
-  "kind": "學術",
+  "kind": "序跋",
   "order": 39,
   "year": 1930,
   "yearBasis": "written",
@@ -22348,11 +22377,11 @@
    "calendar": "solar",
    "source": "文末署（附記）"
   },
-  "note": "譯文（日本岩崎昶作，並魯迅附記）；OCR 初稿，待人工校對",
+  "note": "魯迅為岩崎昶〈現代電影與有產階級〉譯文所作附記（譯文本身不收）；OCR 初稿，待人工校對",
   "source": {
    "name": "維基文庫（Commons 掃描）",
    "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8604_(1948).pdf",
-   "note": "掃描第 388–422 頁，OCR 初稿"
+   "note": "掃描第 416–422 頁，OCR 初稿；僅取魯迅附記"
   }
  },
  {
