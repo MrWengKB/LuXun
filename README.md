@@ -70,6 +70,11 @@ python3 scripts/diary_links.py    # 日記篇名連結清單；只在日記或�
 - `scripts/apply_cai.py`：把上述補註寫入 `data/years.json`（`src: "蔡譜"` 標記，可重跑），並依蔡譜修正「估」篇目繫年、補作品寫作／發表資料與譯作譯成年；結果與待考清單見 `data/review/cai.json`。
 - 蔡譜月日未標曆法，一律依通行年譜體例視為公曆；與許譜（民國前原注為陰曆）換算後不合者，在年譜頁標「待考」。
 
+## 階段三補：簡表補註
+
+- `data/nianpu/jianbiao_1981.txt`：1981年版全集所附〈魯迅生平著譯簡表〉原文（簡體，逐字存檔）。
+- `scripts/jianbiao_notes.py`＋`scripts/apply_jianbiao.py`：簡表有而年譜無的事蹟補註（`src: "簡表"`，可重跑；須在 `apply_cai.py` 之後）。核對結果與待決項見 `data/review/jianbiao-check.md`。
+
 ## 站內搜尋與日記篇名連結
 
 - **搜尋**：Pagefind 1.6.0（固定版本）。`scripts/build_search.py` 分全集、年譜、日記三份索引輸出到 `pagefind/<區>/`（共約 14 MB），搜尋頁 `search.html` 與 `js/search.js` 依選取的區才載入對應索引。日記以每日的 `<h3 id="d-日期">` 作錨點，結果可直接跳到當天。索引內容由模板上的 `data-pagefind-*` 屬性決定；同一機器重建結果相同，但不同機器上檔名可能不同，所以 CI 只驗證索引可建置、不比對索引檔；改動 HTML 後請在本機重跑 `build_search.py` 並一併提交。頁首導覽有「搜尋」，首頁有搜尋框。
