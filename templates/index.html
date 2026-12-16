@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block bodyclass %}page-home{% endblock %}
+{% block header %}{% endblock %}
 {% block main %}
 <section class="hero">
   <h1 class="hero-calli"><picture class="portrait portrait-hero"><source type="image/webp" srcset="{{ root }}assets/luxun-portrait-192.webp 1x, {{ root }}assets/luxun-portrait-384.webp 2x"><img src="{{ root }}assets/luxun-portrait-192.png" srcset="{{ root }}assets/luxun-portrait-384.png 2x" alt="魯迅" width="96" height="96"></picture><img class="hero-title" src="{{ root }}assets/hanxing-angu-yuan.svg" alt="寒星闇故園" title="魯迅〈自題小像〉手書集字"></h1>
@@ -11,6 +12,7 @@
   <a class="card" href="works/index.html"><h2>全集</h2><p>{% if nworks %}{{ ncoll }} 集，{{ nworks }} 篇{% else %}整理中{% endif %}</p></a>
   <a class="card" href="nianpu/index.html"><h2>年譜</h2><p>1881–1936，五十六年，每年一頁</p></a>
   <a class="card" href="diary/index.html"><h2>日記</h2><p>{% if ndiary %}{{ ndiary }} 年{% else %}整理中{% endif %}</p></a>
+  <a class="card" href="about.html"><h2>說明</h2><p>體例、來源與校訂</p></a>
 </div>
 <section>
   <h2>年譜時間軸</h2>

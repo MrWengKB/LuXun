@@ -61,7 +61,7 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
 .portrait img { display: block; width: 2.25rem; height: 2.25rem; border-radius: 50%; }
 .portrait-hero img { width: clamp(4.5rem, 20vw, 7rem); height: clamp(4.5rem, 20vw, 7rem); }
 .hero-calli:has(.portrait-hero) { max-width: 36rem; }
-.hero-sub { letter-spacing: .5em; color: var(--ink-2); margin: .2rem 0 1rem; }
+.hero-sub { white-space: nowrap; letter-spacing: clamp(.1em, 1.5vw, .5em); font-size: clamp(.95rem, 4.2vw, 1.2rem); color: var(--ink-2); margin: .2rem 0 1rem; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; margin: 2rem 0; }
 .card {
   display: block; padding: 1.1rem 1.2rem; border: 1px solid var(--line); border-radius: 6px;
