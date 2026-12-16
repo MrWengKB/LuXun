@@ -16,8 +16,11 @@ def simp_chars():
 def is_simp(txt):
     sc=simp_chars(); n=sum(1 for c in txt if c in sc)
     return n>=2 and n/ max(1,len(txt))>0.004
+def s2t(txt):
+    """OpenCC s2t，但魯迅用字「着」「著」不同，兩字原樣保留。"""
+    return S2T.convert(txt.replace('着', '\ue008').replace('著', '\ue009')).replace('\ue008', '着').replace('\ue009', '著')
 def conv(txt):
-    return S2T.convert(txt) if is_simp(txt) else txt
+    return s2t(txt) if is_simp(txt) else txt
 KEEP={'p','br','h2','h3','h4','h5','blockquote','ul','ol','li','dl','dt','dd','b','i','em','small','sup','sub','u','table','tr','td','th','tbody','hr','div','span'}
 def bad(el):
     if not isinstance(el,Tag): return False

@@ -32,9 +32,17 @@ _SKIP_OPEN = re.compile(r"<(script|style)\b", re.I)
 _SKIP_CLOSE = re.compile(r"</(script|style)\s*>", re.I)
 
 
+# 魯迅用字中「著」「着」是兩個字，簡繁轉換、檢索展開都各自獨立，一律不轉換、不互通。
+PROTECT = "着著"
+_PROTECT_RE = re.compile("[" + PROTECT + "]")
+
+
 def t2s(s: str) -> str:
     if not s or s.isascii():
         return s
+    if _PROTECT_RE.search(s):
+        parts = re.split("([" + PROTECT + "])", s)
+        return "".join(p if p in PROTECT and len(p) == 1 else t2s(p) for p in parts)
     if _OV_RE:
         keep = []
 
@@ -117,7 +125,7 @@ def fold_table(chars: set[str]):
     """
     T2S, rev = {}, {}
     for c in sorted(chars):
-        s = _t2s.convert(c)
+        s = c if c in PROTECT else _t2s.convert(c)
         if len(s) != 1:
             continue
         if s != c:

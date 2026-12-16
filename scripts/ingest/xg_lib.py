@@ -16,6 +16,7 @@ def _fan_more(s, i):
 def conv(s):
     """簡體→繁體。于、云（言）、余（我）、范（姓）保持原字；云＋雲詞組轉為「雲」。"""
     P_YU, P_CLOUD, P_YUN, P_YU1, P_YU2, P_FAN1, P_FAN2 = ['\ue000', '\ue001', '\ue002', '\ue004', '\ue005', '\ue006', '\ue007']
+    s = s.replace('着', '\ue008').replace('著', '\ue009')  # 魯迅用字：着、著不同，不轉
     s = s.replace('于', P_YU)
     for w in sorted(set(CLOUD), key=len, reverse=True):
         s = s.replace(w, w.replace('云', P_CLOUD))
@@ -23,6 +24,7 @@ def conv(s):
     s = re.sub('余', lambda m: P_YU1 if _yu_more(s, m.start()) else P_YU2, s)
     s = re.sub('范', lambda m: P_FAN1 if _fan_more(s, m.start()) else P_FAN2, s)
     s = S2T.convert(s)
+    s = s.replace('\ue008', '着').replace('\ue009', '著')
     s = (s.replace(P_YU, '于').replace(P_CLOUD, '雲').replace(P_YUN, '云')
           .replace(P_YU1, '餘').replace(P_YU2, '余').replace(P_FAN1, '範').replace(P_FAN2, '范'))
     for a_, b_ in REPL: s = s.replace(a_, b_)

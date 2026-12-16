@@ -23,6 +23,14 @@ class ScriptConvTest(unittest.TestCase):
         self.assertIn('var x="魯";', s)  # script 內不轉
         self.assertNotIn("魯迅</a>", s)
 
+    def test_zhe_zhuo_independent(self):
+        self.assertEqual(scriptconv.t2s("看著他，著作，睡着了，着手"), "看著他，著作，睡着了，着手")
+        t2s, r = scriptconv.fold_table(set("着著"))
+        self.assertNotIn("着", r)
+        self.assertNotIn("著", r)
+        self.assertNotIn("着", t2s)
+        self.assertNotIn("著", t2s)
+
     def test_fold_table(self):
         t2s, r = scriptconv.fold_table(set("后後發髮发里裏"))
         self.assertEqual(t2s["發"], "发")
