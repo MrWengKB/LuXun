@@ -33,3 +33,11 @@ python3 scripts/build.py
 - 日期處理：原頁部分日期標記缺漏或有誤（含缺月標題），解析時依日序推定，頁面標「※」；無法安置或重複的條目列於 `data/review/diary.json`。
 - 缺口：1913 年（原頁空白）、1922 年 2 月起、1932–1936 年（維基文庫尚無）、1916 年 4 月 13–30 日等。日記頁已為這些年份建好說明頁。
 - 日記條目與作品寫作日期（精確到日者）互相連結：作品頁連到當日日記，日記條下列出當日寫成的作品。
+
+## 題字與圖示（手書集字）
+
+- 來源：魯迅 1931 年手書〈自題小像〉（`assets/src/zitiixiaoxiang-1931.jpg`）。
+- `python3 scripts/make_calligraphy.py`（需 pillow、numpy、scipy、potracer）重新產出：
+  - `assets/hanxing-angu-yuan.svg`：「寒星闇故園」左起橫排題字，向量描摹，`fill=currentColor`；以 `<img>` 引用顯示黑字，內嵌 `<svg>` 時可隨文字色變化。另有透明底 `assets/hanxing-angu-yuan.png` 與白底 `assets/hanxing-angu-yuan-white.png`。首頁 hero 即用此圖。
+  - `favicon.svg`、`favicon.ico`、`favicon-32/192/512.png`、`apple-touch-icon.png`（180×180）：取自落款「魯」字，黑底白字。
+- 全站配色：白底黑字（`style.css` 頂部變數），不再隨系統切換深色。

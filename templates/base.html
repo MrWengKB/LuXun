@@ -6,6 +6,10 @@
 <title>{% block title %}{{ SITE_TITLE }}{% endblock %}</title>
 <meta name="description" content="{% block desc %}魯迅全集（一九三八年版二十卷結構）、魯迅年譜（一八八一至一九三六年逐年）與魯迅日記，繁體中文全文閱讀。{% endblock %}">
 <link rel="icon" href="{{ root }}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{ root }}favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="{{ root }}favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="{{ root }}apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="{{ root }}style.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ GA_ID }}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ GA_ID }}');</script>
@@ -13,7 +17,7 @@
 </head>
 <body class="{% block bodyclass %}{% endblock %}">
 <header class="site-header">
-  <a class="brand" href="{{ root }}index.html"><span class="seal">迅</span>{{ SITE_TITLE }}</a>
+  <a class="brand" href="{{ root }}index.html"><img class="seal" src="{{ root }}favicon-32.png" alt="" width="28" height="28">{{ SITE_TITLE }}</a>
   <nav>
     <a href="{{ root }}works/index.html"{% if path.startswith('works/') %} aria-current="page"{% endif %}>全集</a>
     <a href="{{ root }}nianpu/index.html"{% if path.startswith('nianpu/') %} aria-current="page"{% endif %}>年譜</a>
