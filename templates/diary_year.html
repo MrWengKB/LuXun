@@ -30,7 +30,7 @@
 {% endfor %}
 {% elif ext_months %}
 <p class="month-nav">{% for m in ext_months %}<a href="#m-{{ m }}">{{ m }}月</a> {% endfor %}</p>
-<p class="source">以下逐日連結均指向外部網站魯迅圖書館（新分頁開啟），本站尚未錄入正文。{% if y == 1932 %}1 月 31 日無日記條目。{% elif y == 1936 %}6 月 6 日至 30 日無日記。{% endif %}個別日期在魯迅圖書館可能標為「失記」或內容簡略，以該站為準。</p>
+<p class="source">以下逐日連結均指向外部網站魯迅圖書館（新分頁開啟），本站尚未錄入正文。{% if y == 1932 %}1 月 31 日無日記條目。{% elif y == 1936 %}6 月 6 日至 30 日無日記。{% endif %}</p>
 {% for m, ds in ext_months.items() %}
 <section class="diary-month" id="m-{{ m }}">
 <h2>{{ m }}月</h2>

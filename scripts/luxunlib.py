@@ -10,7 +10,7 @@ NO_ENTRY = {dt.date(1932, 1, 31)} | {dt.date(1936, 6, d) for d in range(6, 31)}
 
 
 def entries():
-    """依序回傳 [(date, number, note)]；note 目前一律為空（個別日期是否「失記」無從得知，以該站為準）。"""
+    """依序回傳 [(date, number, note)]；note 目前一律為空。"""
     out, n, d = [], START_NO, START
     while d <= END:
         if d not in NO_ENTRY:
