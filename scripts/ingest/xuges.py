@@ -51,12 +51,13 @@ def page(path):
     notes = ''
     k = b.find('【注释】')
     if k >= 0: b, notes = b[:k], b[k:]
-    b = re.sub(r'<br\s*/?>', '\n', b)
-    b = re.sub(r'<[^>]+>', '', b)
+    b = re.sub(r'<[^>]+>', lambda m: m.group(0) if re.match(r'<br', m.group(0)) else '', b)
+    b = re.sub(r'(?<=[\u3000-\u9fff，。、；：！？」』）])\s*\n\s*(?=[\u3000-\u9fff，。、；：！？「『（])', '', b)   # 原始碼硬換行：中文間直接接上
+    b = re.sub(r'\s*\n\s*', ' ', b)                                                                        # 其餘（拉丁字母旁）換成空格
     b = html.unescape(b)
     paras = []
-    for ln in b.split('\n'):
-        ln = ln.replace('　', ' ').strip() if False else ln
-        s = ln.strip().strip('　').strip()
-        if s: paras.append(s)
+    for blk in re.split(r'(?:<br\s*/?>\s*){2,}', b):
+        lines = [x.strip().strip('\u3000').strip() for x in re.split(r'<br\s*/?>', blk)]
+        lines = [x for x in lines if x]
+        if lines: paras.append('\n'.join(lines))
     return title, paras, bool(notes), notes

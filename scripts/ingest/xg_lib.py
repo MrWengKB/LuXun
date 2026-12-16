@@ -35,7 +35,7 @@ def norm(t):
     t = T2S.convert(t)
     return re.sub(r'[\s\W_（）()\[\]「」『』“”‘’《》〈〉·．.,，。:：;；!！?？—\-－　﹙﹚]', '', t)
 def para_html(paras):
-    return '\n'.join('<p>' + html.escape(p, quote=False) + '</p>' for p in paras)
+    return '\n'.join('<p>' + html.escape(p, quote=False).replace('\n', '<br>') + '</p>' for p in paras)
 def fetch_item(sec, files):
     """合併多頁。回傳 (簡體標題, 簡體段落, 注釋文字)"""
     allp, alln, title = [], '', None
