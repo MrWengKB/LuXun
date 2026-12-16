@@ -117,7 +117,7 @@ def main():
             continue
         sec["blocks"] += blocks_of(c, warn)
     # 導言：第一節無標題的段落（目次之前）；去掉「skip」節，與空節（只剩標題的父節保留）
-    out = [s for s in sections if not s.get("skip")]
+    out = [s for s in sections if not s.get("skip") and s["h"] != "其他文集"]  # 其他文集只是書目清單，不收
     for s in out:
         s.pop("skip", None)
     # 曾用筆名：以頓號列出的長段，維持原樣
