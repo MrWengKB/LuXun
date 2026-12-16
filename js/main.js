@@ -15,12 +15,6 @@
   window.addEventListener("hashchange", highlight);
   document.addEventListener("DOMContentLoaded", highlight);
 
-  // 時間軸：把目前年份捲到可見處
-  document.addEventListener("DOMContentLoaded", function () {
-    var cur = document.querySelector(".timeline [aria-current]");
-    if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: "nearest", inline: "center" });
-  });
-
   // 鍵盤左右鍵切換上一年／下一年
   document.addEventListener("keydown", function (e) {
     if (e.altKey || e.ctrlKey || e.metaKey || /input|textarea/i.test(e.target.tagName)) return;

@@ -1,6 +1,6 @@
 <nav class="timeline" aria-label="年份時間軸">
 {% for d in [1880, 1890, 1900, 1910, 1920, 1930] %}
-  <div class="decade"><span class="decade-label">{{ d }}</span><span class="yrs">
+  <div class="decade"><span class="yrs">
   {% for t in all_years if t.year // 10 * 10 == d %}
     <a href="{{ root }}nianpu/{{ t.year }}.html"{% if dmonths is defined and t.year in diary_years %} data-tlm="{{ t.year }}" aria-expanded="false" aria-controls="tlm-{{ t.year }}"{% endif %} title="{{ t.year }}｜{{ t.reignLabel }}｜{{ t.ganzhi }}"{% if cur is defined and cur == t.year %} aria-current="page"{% endif %}>{{ t.year }}</a>
   {% endfor %}
