@@ -431,14 +431,14 @@ def main():
             lks += [{"sentence": x["sentence"], "url": f"works/shuxin/{p['work']}.html", "sender_is_lu": True}
                     for p in shuxin_pairs for x in p.get("dsent", []) if x["date"] == d["date"]]
             marked, _done = diary_letters.inline(txt, lks)
+            marked, gone = diary_letters.strip_serials(marked)   # 未連到本站書信者，編號亦去掉
+            if gone:
+                serial_left.append({"date": d["date"], "removed": gone, "text": txt[:120] if len(txt) <= 120 else txt})
             h = diary_links.linkify(marked, d["date"], link_map, prefix="../../")
             h = peoplelib.link_names(str(h), d["date"], pmatcher, plinkable, prefix="../../people/")
             h = diary_letters.render_marks(h, "../../")
             d["html"] = Markup(h)
-            left = [x for x in diary_letters.leftover_serials(MARKRE.sub(lambda m: m.group(2), marked))]
-            if left:
-                serial_left.append({"date": d["date"], "sentences": left})
-            flat = re.sub(r"\s+", "", txt)
+            flat = re.sub(r"\s+", "", MARKRE.sub(lambda m: m.group(2), marked))
             d["snippet"] = flat[:26] + "…" if len(flat) > 26 else flat
             d["works"] = list(works_by_date.get(d["date"], []))
             d["letters"] = [{"label": "書信" + w["title"], "url": w["url"]} for w in letters_by_date.get(d["date"], [])]
@@ -466,8 +466,8 @@ def main():
                     prev=y - 1 if y - 1 in diary_years else None, next=y + 1 if y + 1 in diary_years else None)
     if not args.check:
         with open(os.path.join(DATA, "review", "diary-serials.json"), "w", encoding="utf-8") as f:
-            json.dump({"_說明": "日記句中信件相關、仍帶括號序號而未能連到書信的句子（未配對或配對句無法定位）；渲染時原樣保留。",
-                       "count": len(serial_left), "days": serial_left}, f, ensure_ascii=False, indent=1)
+            json.dump({"_說明": "日記中未能連到本站書信、而於渲染時去掉的信件括號編號（原文 data/diary 不變）；removed 為被去掉的括號，text 為該日原文。",
+                       "count": sum(len(x["removed"]) for x in serial_left), "days": serial_left}, f, ensure_ascii=False, indent=1)
     site.render("diary_index.html", "diary/index.html", diary_years=diary_years,
                 dcounts={y: sum(1 for d in diary[y]["days"] if not d.get("nodiary")) for y in diary_years}, dmeta={y: diary[y].get("meta", {}) for y in diary_years},
                 scanning=SCANNING, lib_url=LUXUNLIB_DIARY)

@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import re
 
-SERIAL = r"[（(](?:[〇一二三四五六七八九十廿卅百]+|\d+)[）)]"
+SERIAL = r"[（(]\s*(?:[〇一二三四五六七八九十廿卅百]+|\d+)\s*[A-Za-z甲乙丙]?\s*[）)]"
 SENT = re.compile(r"[^。；]+[。；]?")
 _SEND = re.compile(r"[寄復致託][^，。；（(]{0,14}?信")
 _RECV = re.compile(r"得[^，。；（(]{0,14}?信")
@@ -71,6 +71,22 @@ def render_marks(html, prefix):
     return MARK.sub(sub, html)
 
 
-def leftover_serials(text):
-    """仍帶括號序號的句子（信件相關）。"""
-    return [s.strip() for s in SENT.findall(text) if "信" in s and re.search(SERIAL, s)]
+_LETTERISH = re.compile(r"[信函箋片發]")
+
+
+def strip_serials(text):
+    """未能連到本站書信的信件括號編號（日記裡的信號，如（14）（一）（24A）（十七甲））一併去掉，只在渲染時處理。
+    只動「以括號圍住的純編號」且所在句含信／函／箋／片／發者；緊接《》書名之後的（四）（十）等卷期不動，
+    （四月分）（第一集）（京都六）等非純編號括號也不動。回傳 (新文字, [被去掉的編號括號])。"""
+    removed = []
+    out = []
+    for sent in SENT.findall(text):
+        if _LETTERISH.search(sent):
+            def sub(m):
+                if m.start() and sent[m.start() - 1] in "》」』":
+                    return m.group(0)
+                removed.append(m.group(0))
+                return ""
+            sent = re.sub(SERIAL, sub, sent)
+        out.append(sent)
+    return "".join(out), removed
