@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}譯作書目｜{{ SITE_TITLE }}{% endblock %}
+{% block main %}
+<nav class="crumbs"><a href="index.html">全集</a> › 譯作書目</nav>
+<h1>譯作書目</h1>
+<p class="lead">一九三八年版第十一至二十卷所收譯作，只列書目，不收正文。每書繫於譯成年，無資料則繫於初版年，並出現在該年年譜的「譯作」組。年份與出版項待與《魯迅譯著書目續編》核對。</p>
+{% set ns = namespace(v=None) %}
+<ul class="trans-list">
+{% for t in translations %}
+  {% if t.vol1938 != ns.v %}{% set ns.v = t.vol1938 %}<li class="toc-group">第{{ t.vol1938 }}卷</li>{% endif %}
+  <li id="t-{{ t.id }}"><span class="t">《{{ t.title }}》</span> <span class="c">{{ t.author }}</span>
+    <a class="yr" href="../nianpu/{{ t.year }}.html#t-{{ t.id }}">{{ t.year }}</a>
+    {% if t.publisherNote %}<small>{{ t.publisherNote }}</small>{% endif %}
+    {% if t.note %}<small>（{{ t.note }}）</small>{% endif %}
+    {% if t.prefaces is defined %}<br>序跋：{% for p in t.prefaces %}<a href="{{ p.url }}">{{ p.title }}</a>{% if not loop.last %}、{% endif %}{% endfor %}{% endif %}
+  </li>
+{% endfor %}
+</ul>
+{% endblock %}

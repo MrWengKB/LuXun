@@ -20,6 +20,8 @@ for c in colls:
 colls=[c for c in colls if any(w['collection']==c['id'] for w in works) or c['id']=='tangsong']
 for w in works:
     t=w['title']
+    import extract
+    if any(c in extract.simp_chars() for c in t): t=extract.S2T.convert(t)
     t=re.sub(r'\s*[（(]瞿[^）)]*[）)]','',t)
     if t!=w['title']: w['note']='據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表'
     t=re.sub(r'　+',' ',t).strip()

@@ -1,0 +1,430 @@
+[
+ {
+  "id": "tr-01",
+  "title": "月界旅行",
+  "author": "（英）培倫（今譯凡爾納）",
+  "year": 1903,
+  "yearBasis": "estimated",
+  "vol1938": 11,
+  "note": "據蔡譜／書目事實；《月界旅行》辨言見補遺‧譯文序跋",
+  "publisherNote": "1903年東京進化社初版（據日譯本重譯）"
+ },
+ {
+  "id": "tr-02",
+  "title": "地底旅行",
+  "author": "（英）威男（今譯凡爾納）",
+  "year": 1903,
+  "yearBasis": "estimated",
+  "vol1938": 11,
+  "note": "譯成年待核",
+  "publisherNote": "1906年南京啟新書局初版（據日譯本重譯）"
+ },
+ {
+  "id": "tr-03",
+  "title": "域外小說集",
+  "author": "（多國短篇小說）",
+  "year": 1909,
+  "yearBasis": "published",
+  "vol1938": 11,
+  "note": "",
+  "published": {
+   "year": 1909,
+   "publisher": "1909年東京初版（第一冊三月、第二冊七月），與周作人合譯"
+  },
+  "publisherNote": "1909年東京初版（第一冊三月、第二冊七月），與周作人合譯"
+ },
+ {
+  "id": "tr-04",
+  "title": "現代小說譯叢",
+  "author": "（多國短篇小說）",
+  "year": 1922,
+  "yearBasis": "published",
+  "vol1938": 11,
+  "note": "據1938年版總目；初版年待核",
+  "published": {
+   "year": 1922,
+   "publisher": "1922年商務印書館，與周作人、周建人合譯"
+  },
+  "publisherNote": "1922年商務印書館，與周作人、周建人合譯"
+ },
+ {
+  "id": "tr-05",
+  "title": "現代日本小說集",
+  "author": "（日）夏目漱石等",
+  "year": 1923,
+  "yearBasis": "published",
+  "vol1938": 11,
+  "note": "",
+  "published": {
+   "year": 1923,
+   "publisher": "1923年商務印書館，與周作人合譯"
+  },
+  "publisherNote": "1923年商務印書館，與周作人合譯"
+ },
+ {
+  "id": "tr-06",
+  "title": "工人綏惠略夫",
+  "author": "（俄）阿爾志跋綏夫",
+  "year": 1921,
+  "yearBasis": "published",
+  "vol1938": 11,
+  "note": "據《魯迅譯著書目》列於1921年",
+  "published": {
+   "year": 1921,
+   "publisher": "商務印書館《文學研究會叢書》，後歸北新書局《未名叢刊》"
+  },
+  "publisherNote": "商務印書館《文學研究會叢書》，後歸北新書局《未名叢刊》"
+ },
+ {
+  "id": "tr-07",
+  "title": "一個青年的夢",
+  "author": "（日）武者小路實篤",
+  "year": 1922,
+  "yearBasis": "published",
+  "vol1938": 12,
+  "note": "據《魯迅譯著書目》列於1922年；1919—1920年已在期刊連載（待核）",
+  "published": {
+   "year": 1922,
+   "publisher": "商務印書館《文學研究會叢書》，後歸北新書局《未名叢刊》"
+  },
+  "publisherNote": "商務印書館《文學研究會叢書》，後歸北新書局《未名叢刊》"
+ },
+ {
+  "id": "tr-08",
+  "title": "愛羅先珂童話集",
+  "author": "（俄）愛羅先珂",
+  "year": 1922,
+  "yearBasis": "published",
+  "vol1938": 12,
+  "note": "",
+  "published": {
+   "year": 1922,
+   "publisher": "商務印書館《文學研究會叢書》"
+  },
+  "publisherNote": "商務印書館《文學研究會叢書》"
+ },
+ {
+  "id": "tr-09",
+  "title": "桃色的雲",
+  "author": "（俄）愛羅先珂",
+  "year": 1923,
+  "yearBasis": "published",
+  "vol1938": 12,
+  "note": "",
+  "published": {
+   "year": 1923,
+   "publisher": "北新書局《未名叢刊》（初版北京新潮社）"
+  },
+  "publisherNote": "北新書局《未名叢刊》（初版北京新潮社）"
+ },
+ {
+  "id": "tr-10",
+  "title": "苦悶的象徵",
+  "author": "（日）廚川白村",
+  "year": 1924,
+  "yearBasis": "published",
+  "vol1938": 13,
+  "note": "譯成於1924年",
+  "published": {
+   "year": 1924,
+   "publisher": "北新書局《未名叢刊》"
+  },
+  "publisherNote": "北新書局《未名叢刊》"
+ },
+ {
+  "id": "tr-11",
+  "title": "出了象牙之塔",
+  "author": "（日）廚川白村",
+  "year": 1926,
+  "yearBasis": "published",
+  "vol1938": 13,
+  "note": "據《魯迅譯著書目》列於1926年",
+  "published": {
+   "year": 1926,
+   "publisher": "未名社《未名叢刊》，後歸北新書局"
+  },
+  "publisherNote": "未名社《未名叢刊》，後歸北新書局"
+ },
+ {
+  "id": "tr-12",
+  "title": "思想·山水·人物",
+  "author": "（日）鶴見祐輔",
+  "year": 1928,
+  "yearBasis": "published",
+  "vol1938": 13,
+  "note": "選譯",
+  "published": {
+   "year": 1928,
+   "publisher": "北新書局"
+  },
+  "publisherNote": "北新書局"
+ },
+ {
+  "id": "tr-13",
+  "title": "小約翰",
+  "author": "（荷蘭）望‧藹覃",
+  "year": 1928,
+  "yearBasis": "published",
+  "vol1938": 14,
+  "note": "1926—1927年譯，1928年初版",
+  "published": {
+   "year": 1928,
+   "publisher": "未名社《未名叢刊》"
+  },
+  "publisherNote": "未名社《未名叢刊》"
+ },
+ {
+  "id": "tr-14",
+  "title": "小彼得",
+  "author": "（匈牙利）至爾‧妙倫",
+  "year": 1929,
+  "yearBasis": "published",
+  "vol1938": 14,
+  "note": "許霞（周建人）譯，魯迅校訂；1938年版收入",
+  "published": {
+   "year": 1929,
+   "publisher": "朝花社"
+  },
+  "publisherNote": "朝花社"
+ },
+ {
+  "id": "tr-15",
+  "title": "表",
+  "author": "（蘇聯）班台萊耶夫",
+  "year": 1935,
+  "yearBasis": "published",
+  "vol1938": 14,
+  "note": "1935年1月譯畢",
+  "published": {
+   "year": 1935,
+   "publisher": "生活書店"
+  },
+  "publisherNote": "生活書店"
+ },
+ {
+  "id": "tr-16",
+  "title": "俄羅斯的童話",
+  "author": "（蘇聯）高爾基",
+  "year": 1935,
+  "yearBasis": "published",
+  "vol1938": 14,
+  "note": "1935年譯畢",
+  "published": {
+   "year": 1935,
+   "publisher": "文化生活出版社"
+  },
+  "publisherNote": "文化生活出版社"
+ },
+ {
+  "id": "tr-17",
+  "title": "藥用植物",
+  "author": "（日）刈米達夫",
+  "year": 1931,
+  "yearBasis": "published",
+  "vol1938": 14,
+  "note": "1938年版作為附錄",
+  "published": {
+   "year": 1931,
+   "publisher": "商務印書館收稿，分載《自然界》"
+  },
+  "publisherNote": "商務印書館收稿，分載《自然界》"
+ },
+ {
+  "id": "tr-18",
+  "title": "近代美術史潮論",
+  "author": "（日）板垣鷹穗",
+  "year": 1929,
+  "yearBasis": "published",
+  "vol1938": 15,
+  "note": "1938年版題作《近代美術思潮論》",
+  "published": {
+   "year": 1929,
+   "publisher": "北新書局"
+  },
+  "publisherNote": "北新書局"
+ },
+ {
+  "id": "tr-19",
+  "title": "藝術論（盧那卡爾斯基）",
+  "author": "（蘇聯）盧那卡爾斯基",
+  "year": 1929,
+  "yearBasis": "published",
+  "vol1938": 15,
+  "note": "",
+  "published": {
+   "year": 1929,
+   "publisher": "大江書鋪《文藝理論小叢書》"
+  },
+  "publisherNote": "大江書鋪《文藝理論小叢書》"
+ },
+ {
+  "id": "tr-20",
+  "title": "壁下譯叢",
+  "author": "（俄、日論文集）",
+  "year": 1929,
+  "yearBasis": "published",
+  "vol1938": 16,
+  "note": "1938年版另有《譯叢補》，各篇譯年不一，不單列",
+  "published": {
+   "year": 1929,
+   "publisher": "北新書局"
+  },
+  "publisherNote": "北新書局"
+ },
+ {
+  "id": "tr-21",
+  "title": "藝術論（蒲力汗諾夫）",
+  "author": "（俄）普列漢諾夫",
+  "year": 1930,
+  "yearBasis": "published",
+  "vol1938": 17,
+  "note": "",
+  "published": {
+   "year": 1930,
+   "publisher": "光華書局《科學的藝術論叢書》"
+  },
+  "publisherNote": "光華書局《科學的藝術論叢書》"
+ },
+ {
+  "id": "tr-22",
+  "title": "現代新興文學的諸問題",
+  "author": "（日）片上伸",
+  "year": 1929,
+  "yearBasis": "published",
+  "vol1938": 17,
+  "note": "",
+  "published": {
+   "year": 1929,
+   "publisher": "大江書鋪《文藝理論小叢書》（書目作《無產階級文學的理論與實際》）"
+  },
+  "publisherNote": "大江書鋪《文藝理論小叢書》（書目作《無產階級文學的理論與實際》）"
+ },
+ {
+  "id": "tr-23",
+  "title": "文藝與批評",
+  "author": "（蘇聯）盧那卡爾斯基",
+  "year": 1930,
+  "yearBasis": "published",
+  "vol1938": 17,
+  "note": "",
+  "published": {
+   "year": 1930,
+   "publisher": "水沫書店"
+  },
+  "publisherNote": "水沫書店"
+ },
+ {
+  "id": "tr-24",
+  "title": "文藝政策",
+  "author": "（蘇聯）文藝會議錄及決議",
+  "year": 1930,
+  "yearBasis": "published",
+  "vol1938": 17,
+  "note": "",
+  "published": {
+   "year": 1930,
+   "publisher": "水沫書店（《科學的藝術論叢書》）"
+  },
+  "publisherNote": "水沫書店（《科學的藝術論叢書》）"
+ },
+ {
+  "id": "tr-25",
+  "title": "十月",
+  "author": "（蘇聯）雅各武萊夫",
+  "year": 1930,
+  "yearBasis": "estimated",
+  "vol1938": 18,
+  "note": "1930年譯畢，年份據書目",
+  "publisherNote": "神州國光社收稿；後由大江書鋪出版"
+ },
+ {
+  "id": "tr-26",
+  "title": "毀滅",
+  "author": "（蘇聯）法捷耶夫",
+  "year": 1931,
+  "yearBasis": "published",
+  "vol1938": 18,
+  "note": "",
+  "published": {
+   "year": 1931,
+   "publisher": "三閒書屋"
+  },
+  "publisherNote": "三閒書屋"
+ },
+ {
+  "id": "tr-27",
+  "title": "山民牧唱",
+  "author": "（西班牙）巴羅哈",
+  "year": 1928,
+  "yearBasis": "estimated",
+  "vol1938": 18,
+  "note": "分篇譯載期刊，年份待核",
+  "publisherNote": ""
+ },
+ {
+  "id": "tr-28",
+  "title": "壞孩子和別的奇聞",
+  "author": "（俄）契訶夫",
+  "year": 1936,
+  "yearBasis": "published",
+  "vol1938": 18,
+  "note": "據1938年版總目；初版年待核",
+  "published": {
+   "year": 1936,
+   "publisher": "文化生活出版社"
+  },
+  "publisherNote": "文化生活出版社"
+ },
+ {
+  "id": "tr-29",
+  "title": "豎琴",
+  "author": "（蘇聯等短篇小說）",
+  "year": 1933,
+  "yearBasis": "published",
+  "vol1938": 19,
+  "note": "初版年待核",
+  "published": {
+   "year": 1933,
+   "publisher": "良友圖書印刷公司"
+  },
+  "publisherNote": "良友圖書印刷公司"
+ },
+ {
+  "id": "tr-30",
+  "title": "一天的工作",
+  "author": "（蘇聯短篇小說）",
+  "year": 1933,
+  "yearBasis": "estimated",
+  "vol1938": 19,
+  "note": "初版年待核，暫繫1933",
+  "publisherNote": ""
+ },
+ {
+  "id": "tr-31",
+  "title": "死魂靈 第一部",
+  "author": "（俄）果戈理",
+  "year": 1935,
+  "yearBasis": "published",
+  "vol1938": 20,
+  "note": "1935年2月起譯，1935年底成稿",
+  "published": {
+   "year": 1935,
+   "publisher": "文化生活出版社"
+  },
+  "publisherNote": "文化生活出版社"
+ },
+ {
+  "id": "tr-32",
+  "title": "死魂靈 第二部",
+  "author": "（俄）果戈理",
+  "year": 1936,
+  "yearBasis": "published",
+  "vol1938": 20,
+  "note": "1936年續譯，未完",
+  "published": {
+   "year": 1936,
+   "publisher": "文化生活出版社"
+  },
+  "publisherNote": "文化生活出版社"
+ }
+]

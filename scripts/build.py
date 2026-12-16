@@ -234,6 +234,18 @@ def main():
     site.render("works_index.html", "works/index.html", vols=dict(sorted(vols.items())),
                 counts={k: len(v) for k, v in works_by_coll.items()})
 
+    import opencc
+    _t2s = opencc.OpenCC("t2s")
+    def _k(s):
+        return re.sub(r"[\s《》〈〉（）()]", "", _t2s.convert(s))
+    yw = [w for w in works if w["collection"] == "buyi-yiwen"]
+    for t in translations:
+        key = _k(re.sub(r"[（(].*?[）)]|\s*第[一二]部", "", t["title"]))
+        ps = [{"title": w["title"], "url": w["id"].rsplit("-", 1)[0] + "/" + w["id"] + ".html"} for w in yw
+              if key and key in _k(w["title"]) and w["hasText"]]
+        if ps:
+            t["prefaces"] = [{"title": p["title"], "url": "../works/" + p["url"]} for p in ps]
+    site.render("translations.html", "works/translations.html", translations=sorted(translations, key=lambda t: (t.get("vol1938") or 0, t["id"])))
     site.render("diary_index.html", "diary/index.html", diary_years=diary_years)
 
     # 首頁、關於

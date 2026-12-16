@@ -487,7 +487,7 @@
  },
  {
   "id": "fen-011",
-  "title": "論雷峰塔的倒掉",
+  "title": "論雷峯塔的倒掉",
   "collection": "fen",
   "vol1938": 1,
   "kind": "雜文",
@@ -503,7 +503,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/論雷峰塔的倒掉"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "fen-012",
@@ -547,7 +548,7 @@
  },
  {
   "id": "fen-014",
-  "title": "再論雷峰塔的倒掉",
+  "title": "再論雷峯塔的倒掉",
   "collection": "fen",
   "vol1938": 1,
   "kind": "雜文",
@@ -563,7 +564,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/再論雷峰塔的倒掉"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "fen-015",
@@ -802,7 +804,7 @@
  },
  {
   "id": "yecao-002",
-  "title": "影的告别",
+  "title": "影的告別",
   "collection": "yecao",
   "vol1938": 1,
   "kind": "散文詩",
@@ -817,7 +819,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/影的告别"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "yecao-003",
@@ -935,7 +938,7 @@
  },
  {
   "id": "yecao-009",
-  "title": "風筝",
+  "title": "風箏",
   "collection": "yecao",
   "vol1938": 1,
   "kind": "散文詩",
@@ -950,7 +953,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/風筝"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "yecao-010",
@@ -1011,7 +1015,7 @@
  },
  {
   "id": "yecao-013",
-  "title": "狗的駁诘",
+  "title": "狗的駁詰",
   "collection": "yecao",
   "vol1938": 1,
   "kind": "散文詩",
@@ -1026,7 +1030,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/狗的駁诘"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "yecao-014",
@@ -2321,7 +2326,7 @@
  },
  {
   "id": "zhaohua-011",
-  "title": "范愛農",
+  "title": "範愛農",
   "collection": "zhaohua",
   "vol1938": 2,
   "kind": "散文",
@@ -2338,7 +2343,8 @@
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/范愛農"
   },
-  "yearNote": "年份依集內編次與篇首日期推定"
+  "yearNote": "年份依集內編次與篇首日期推定",
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "zhaohua-012",
@@ -3354,7 +3360,7 @@
  },
  {
   "id": "huagaixu-009",
-  "title": "送灶日漫筆",
+  "title": "送竈日漫筆",
   "collection": "huagaixu",
   "vol1938": 3,
   "kind": "雜文",
@@ -3371,7 +3377,8 @@
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/送灶日漫筆"
   },
-  "yearNote": "年份依集內編次與篇首日期推定"
+  "yearNote": "年份依集內編次與篇首日期推定",
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "huagaixu-010",
@@ -4546,7 +4553,7 @@
  },
  {
   "id": "eryi-031",
-  "title": "魏晋風度及文章與藥及酒之關係",
+  "title": "魏晉風度及文章與藥及酒之關係",
   "collection": "eryi",
   "vol1938": 3,
   "kind": "雜文",
@@ -4560,7 +4567,8 @@
   "published": {
    "date": "1927-08",
    "source": "據注釋所記首次發表日期"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "sanxian-001",
@@ -5964,7 +5972,7 @@
  },
  {
   "id": "erxin-038",
-  "title": "做古文和做好人的秘訣",
+  "title": "做古文和做好人的祕訣",
   "collection": "erxin",
   "vol1938": 4,
   "kind": "雜文",
@@ -5979,7 +5987,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/做古文和做好人的秘訣"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "weiziyou-001",
@@ -6446,7 +6455,7 @@
  },
  {
   "id": "weiziyou-022",
-  "title": "出賣靈魂的秘訣",
+  "title": "出賣靈魂的祕訣",
   "collection": "weiziyou",
   "vol1938": 4,
   "kind": "雜文",
@@ -7881,7 +7890,7 @@
  },
  {
   "id": "nanqiang-048",
-  "title": "作文秘訣",
+  "title": "作文祕訣",
   "collection": "nanqiang",
   "vol1938": 5,
   "kind": "雜文",
@@ -7896,7 +7905,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/作文秘訣"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "nanqiang-049",
@@ -8045,7 +8055,7 @@
  },
  {
   "id": "zhunfengyue-004",
-  "title": "二丑藝術",
+  "title": "二醜藝術",
   "collection": "zhunfengyue",
   "vol1938": 5,
   "kind": "雜文",
@@ -8064,7 +8074,8 @@
   "published": {
    "date": "1933-06-18",
    "source": "據注釋所記首次發表日期"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "zhunfengyue-005",
@@ -8137,7 +8148,7 @@
  },
  {
   "id": "zhunfengyue-008",
-  "title": "「吃白相飯」",
+  "title": "「喫白相飯」",
   "collection": "zhunfengyue",
   "vol1938": 5,
   "kind": "雜文",
@@ -8156,7 +8167,8 @@
   "published": {
    "date": "1933-06-29",
    "source": "據注釋所記首次發表日期"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "zhunfengyue-009",
@@ -8796,7 +8808,7 @@
  },
  {
   "id": "zhunfengyue-037",
-  "title": "文床秋夢",
+  "title": "文牀秋夢",
   "collection": "zhunfengyue",
   "vol1938": 5,
   "kind": "雜文",
@@ -8815,7 +8827,8 @@
   "published": {
    "date": "1933-09-11",
    "source": "據注釋所記首次發表日期"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "zhunfengyue-038",
@@ -8954,7 +8967,7 @@
  },
  {
   "id": "zhunfengyue-044",
-  "title": "吃教",
+  "title": "喫教",
   "collection": "zhunfengyue",
   "vol1938": 5,
   "kind": "雜文",
@@ -8973,7 +8986,8 @@
   "published": {
    "date": "1933-09-29",
    "source": "據注釋所記首次發表日期"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "zhunfengyue-045",
@@ -12047,7 +12061,7 @@
  },
  {
   "id": "qiejieting2-033",
-  "title": "「靠天吃飯」",
+  "title": "「靠天喫飯」",
   "collection": "qiejieting2",
   "vol1938": 6,
   "kind": "雜文",
@@ -12063,7 +12077,8 @@
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/「靠天吃飯」"
   },
-  "yearNote": "年份依集內編次與篇首日期推定"
+  "yearNote": "年份依集內編次與篇首日期推定",
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "qiejieting2-034",
@@ -12371,7 +12386,7 @@
  },
  {
   "id": "qiejieting2-050",
-  "title": "後记",
+  "title": "後記",
   "collection": "qiejieting2",
   "vol1938": 6,
   "kind": "雜文",
@@ -12386,7 +12401,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/且介亭雜文二集/後记"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "qiejietingmo-001",
@@ -12663,7 +12679,7 @@
  },
  {
   "id": "qiejietingmo-015",
-  "title": "文人比较學",
+  "title": "文人比較學",
   "collection": "qiejietingmo",
   "vol1938": 6,
   "kind": "雜文",
@@ -12678,7 +12694,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/文人比较学"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "qiejietingmo-016",
@@ -12777,7 +12794,7 @@
  },
  {
   "id": "qiejietingmo-021",
-  "title": "我的第一个師父",
+  "title": "我的第一個師父",
   "collection": "qiejietingmo",
   "vol1938": 6,
   "kind": "雜文",
@@ -12793,7 +12810,8 @@
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/我的第一个师父"
   },
-  "yearNote": "年份依集內編次與篇首日期推定"
+  "yearNote": "年份依集內編次與篇首日期推定",
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "qiejietingmo-022",
@@ -13509,7 +13527,7 @@
  },
  {
   "id": "jiwaiji-027",
-  "title": "俄文譯本《阿Ｑ正傳》序及著者自叙傳略",
+  "title": "俄文譯本《阿Ｑ正傳》序及著者自敘傳略",
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "雜文",
@@ -13520,7 +13538,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/俄文譯本《阿Ｑ正傳》序及著者自叙傳略"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "jiwaiji-028",
@@ -13789,7 +13808,7 @@
  },
  {
   "id": "jiwaiji-045",
-  "title": "自嘲 (鲁迅)",
+  "title": "自嘲 (魯迅)",
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "詩",
@@ -13805,7 +13824,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/自嘲_(鲁迅)"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "jiwaiji-046",
@@ -13904,7 +13924,7 @@
  },
  {
   "id": "jiwaiji-052",
-  "title": "阻郁達夫移家杭州",
+  "title": "阻鬱達夫移家杭州",
   "collection": "jiwaiji",
   "vol1938": 7,
   "kind": "詩",
@@ -13915,7 +13935,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/阻郁達夫移家杭州"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "jiwaijishiyi-001",
@@ -14164,7 +14185,7 @@
  },
  {
   "id": "jiwaijishiyi-016",
-  "title": "通訊（复呂蘊儒）",
+  "title": "通訊（復呂蘊儒）",
   "collection": "jiwaijishiyi",
   "vol1938": 7,
   "kind": "書信",
@@ -14175,7 +14196,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/通訊（复呂蘊儒）"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "jiwaijishiyi-017",
@@ -14884,7 +14906,7 @@
  },
  {
   "id": "jiwaijishiyi-057",
-  "title": "哀范君三章",
+  "title": "哀範君三章",
   "collection": "jiwaijishiyi",
   "vol1938": 7,
   "kind": "詩",
@@ -14895,7 +14917,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/哀范君三章"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "jiwaijishiyi-058",
@@ -15647,7 +15670,7 @@
  },
  {
   "id": "guxiaoshuo-020",
-  "title": "汉武故事",
+  "title": "漢武故事",
   "collection": "guxiaoshuo",
   "vol1938": 8,
   "kind": "輯校",
@@ -15658,7 +15681,8 @@
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/汉武故事"
   },
-  "yearNote": "輯成於1909—1911年，統繫於1911"
+  "yearNote": "輯成於1909—1911年，統繫於1911",
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "guxiaoshuo-021",
@@ -16719,7 +16743,7 @@
  },
  {
   "id": "buyi-jiwai-001",
-  "title": "“某”字的第四义",
+  "title": "“某”字的第四義",
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
@@ -16735,11 +16759,12 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/“某”字的第四义"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "buyi-jiwai-002",
-  "title": "“骗月亮”",
+  "title": "“騙月亮”",
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
@@ -16755,7 +16780,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/“骗月亮”"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "buyi-jiwai-003",
@@ -16871,7 +16897,7 @@
  },
  {
   "id": "buyi-jiwai-009",
-  "title": "闻小林同志之死",
+  "title": "聞小林同志之死",
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
@@ -16887,11 +16913,12 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/闻小林同志之死"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "buyi-jiwai-010",
-  "title": "我的种痘",
+  "title": "我的種痘",
   "collection": "buyi-jiwai",
   "vol1938": null,
   "kind": "雜文",
@@ -16911,7 +16938,8 @@
   "published": {
    "date": "1933-08-01",
    "source": "據注釋所記首次發表日期"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "buyi-jiwai-011",
@@ -17194,7 +17222,7 @@
  },
  {
   "id": "buyi-yiwen-002",
-  "title": "工人绥惠略夫",
+  "title": "工人綏惠略夫",
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
@@ -17209,7 +17237,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/工人綏惠略夫/译了《工人绥惠略夫》之后"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "buyi-yiwen-003",
@@ -17262,7 +17291,7 @@
  },
  {
   "id": "buyi-yiwen-006",
-  "title": "苦闷的象征",
+  "title": "苦悶的象徵",
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
@@ -17273,7 +17302,8 @@
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/苦闷的象征"
   },
-  "yearNote": "據譯本年份"
+  "yearNote": "據譯本年份",
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "buyi-yiwen-007",
@@ -17349,7 +17379,7 @@
  },
  {
   "id": "buyi-yiwen-011",
-  "title": "文艺政策",
+  "title": "文藝政策",
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
@@ -17364,7 +17394,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/文艺政策"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "buyi-yiwen-012",
@@ -17421,7 +17452,7 @@
  },
  {
   "id": "buyi-yiwen-015",
-  "title": "《潰滅》第二部一至三章譯者附记",
+  "title": "《潰滅》第二部一至三章譯者附記",
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
@@ -17436,7 +17467,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/《潰滅》第二部一至三章譯者附记"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "buyi-yiwen-016",
@@ -17603,7 +17635,7 @@
  },
  {
   "id": "buyi-yiwen-025",
-  "title": "死魂灵",
+  "title": "死魂靈",
   "collection": "buyi-yiwen",
   "vol1938": null,
   "kind": "序跋",
@@ -17614,7 +17646,8 @@
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/死魂灵"
   },
-  "yearNote": "據譯本年份"
+  "yearNote": "據譯本年份",
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "buyi-yiwen-026",
@@ -18066,7 +18099,7 @@
  },
  {
   "id": "buyi-shi-004",
-  "title": "庚子送灶即事",
+  "title": "庚子送竈即事",
   "collection": "buyi-shi",
   "vol1938": null,
   "kind": "詩",
@@ -18081,7 +18114,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/庚子送灶即事"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "buyi-shi-005",
@@ -18218,7 +18252,7 @@
  },
  {
   "id": "buyi-shi-013",
-  "title": "題《呐喊》",
+  "title": "題《吶喊》",
   "collection": "buyi-shi",
   "vol1938": null,
   "kind": "詩",
@@ -18233,7 +18267,8 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/題《呐喊》"
-  }
+  },
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
  },
  {
   "id": "buyi-shi-014",
