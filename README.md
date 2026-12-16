@@ -19,6 +19,8 @@ pip install -r requirements.txt
 python3 -m unittest discover -s tests
 python3 scripts/gen_years.py   # 只在年份欄位規則改動時需要
 python3 scripts/build.py
+python3 scripts/build_search.py   # 需要 Node.js；重建 pagefind/ 搜尋索引（須與 HTML 一併提交）
+python3 scripts/diary_links.py    # 日記篇名連結清單；只在日記或作品篇目改動時需要
 ```
 
 建置時會驗證：每篇作品都有 1881–1936 的繫年、id 唯一、年譜頁的作品錨點與作品頁互通，否則失敗。
@@ -49,3 +51,8 @@ python3 scripts/build.py
 - `scripts/cai_notes.py`：蔡輝振簡譜的事實，由本站自行改寫（不含原文，蔡譜存檔不入 repo），每條標月日與互校／待考說明；蔡譜已知錯字已更正。
 - `scripts/apply_cai.py`：把上述補註寫入 `data/years.json`（`src: "蔡譜"` 標記，可重跑），並依蔡譜修正「估」篇目繫年、補作品寫作／發表資料與譯作譯成年；結果與待考清單見 `data/review/cai.json`。
 - 蔡譜月日未標曆法，一律依通行年譜體例視為公曆；與許譜（民國前原注為陰曆）換算後不合者，在年譜頁標「待考」。
+
+## 站內搜尋與日記篇名連結
+
+- **搜尋**：Pagefind 1.6.0（固定版本）。`scripts/build_search.py` 分全集、年譜、日記三份索引輸出到 `pagefind/<區>/`（共約 14 MB），搜尋頁 `search.html` 與 `js/search.js` 依選取的區才載入對應索引。日記以每日的 `<h3 id="d-日期">` 作錨點，結果可直接跳到當天。索引內容由模板上的 `data-pagefind-*` 屬性決定；產出是確定性的，CI 會重建並比對。頁首導覽有「搜尋」，首頁有搜尋框。
+- **日記篇名連結**：日記裡的《…》若與集名、譯作書目或單篇篇名完全相同，由 `scripts/diary_links.py` 產生 `data/review/diary-links.json`。高信心者（`auto`：集名；譯本書名；四字以上且年份相近的單篇）建置時直接加連結；同名多篇、書名過泛（如《故鄉》《小引》《後記》）或年份對不上者為 `pending`，不加連結。人工把 `pending` 改成 `confirmed`（加連結）或 `rejected`，多個候選時把要用的放第一位，再執行 `build.py`；重跑 `diary_links.py` 會保留人工決定。沒有篇名的「作文一篇」不在清單內。

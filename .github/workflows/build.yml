@@ -12,10 +12,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests -v
       - name: 建置並確認產出與提交一致
         run: |
           python scripts/build.py
+          python scripts/build_search.py
+          git add -N .
           git status --porcelain
-          test -z "$(git status --porcelain)" || { echo "產出的 HTML 與提交不一致，請在本機執行 scripts/build.py 後提交"; git diff --stat; exit 1; }
+          test -z "$(git status --porcelain)" || { echo "產出的 HTML 與提交不一致，請在本機執行 scripts/build.py 與 scripts/build_search.py 後提交"; git diff --stat; exit 1; }

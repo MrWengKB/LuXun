@@ -19,6 +19,7 @@ from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
 sys.path.insert(0, os.path.dirname(__file__))
 import lxcal  # noqa: E402
+import diary_links  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -307,9 +308,11 @@ def main():
         wd = (w.get("written") or {}).get("date")
         if wd and len(wd) == 10 and wd in diary_dates:
             works_by_date[wd].append(w)
+    link_map = diary_links.load_link_map()
     for y in diary_years:
         months = defaultdict(list)
         for d in diary[y]["days"]:
+            d["html"] = diary_links.linkify(d["text"], d["date"], link_map)
             d["works"] = [w for w in works_by_date.get(d["date"], [])]
             d["day"] = int(d["date"][8:])
             months[int(d["date"][5:7])].append(d)
@@ -324,6 +327,7 @@ def main():
     site.render("index.html", "index.html", all_years=all_years, counts=counts,
                 nworks=len(works), ncoll=len(collections), ndiary=len(diary_years))
     site.render("about.html", "about.html")
+    site.render("search.html", "search.html")
 
     # 交叉驗證：年譜錨點 ↔ 作品頁
     for w in works:
@@ -358,6 +362,17 @@ def main():
             with open(os.path.join(ROOT, f"diary/{wd[:4]}.html"), encoding="utf-8") as f:
                 if f'id="d-{wd}"' not in f.read():
                     err(f"日記 {wd[:4]} 年頁缺少錨點 d-{wd}")
+
+    # 日記篇名連結：目標頁面與錨點必須存在
+    if not args.check:
+        for (ld, lt), lurl in link_map.items():
+            fp, _, frag = lurl.partition("#")
+            if not os.path.exists(os.path.join(ROOT, fp)):
+                err(f"日記 {ld}《{lt}》連結目標不存在：{lurl}")
+            elif frag:
+                with open(os.path.join(ROOT, fp), encoding="utf-8") as f:
+                    if f'id="{frag}"' not in f.read():
+                        err(f"日記 {ld}《{lt}》連結錨點不存在：{lurl}")
 
     for wmsg in warnings[:20]:
         print("注意：", wmsg)

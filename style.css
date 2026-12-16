@@ -166,12 +166,13 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
 .draft-note { background:#f5f5f5; border-left:4px solid #000; padding:.6em 1em; text-indent:0 !important; }
 .pgno { color:#666; font-size:.8em; margin-right:.3em; }
 .diary-day { margin: .5em 0; padding-left: 4.5em; text-indent: -4.5em; }
+.diary-day h3.dd { display:inline-block; margin:0; font-size:inherit; line-height:inherit; color:inherit; }
 .diary-day .dd { display:inline-block; width:3.8em; text-indent:0; font-weight:bold; }
 .diary-day .wx { color:#444; }
 .diary-day .flag { color:#000; cursor:help; }
 .diary-day .work-ref { margin-left:.6em; font-size:.9em; }
 .month-nav a { margin-right:.6em; }
-.diary-day:target { background:#e8e8e8; }
+.diary-day:has(.dd:target) { background:#e8e8e8; }
 
 /* 年譜總表：整行可點（含空白處） */
 .year-table tbody tr { position: relative; cursor: pointer; }
@@ -181,3 +182,21 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
 
 /* 詩歌／韻文：逐行換行、不縮排、不兩端對齊 */
 .text .verse { text-indent: 0; text-align: left; margin: 1.1em 0; padding-left: 1em; line-height: 2.1; word-break: normal; overflow-wrap: anywhere; }
+
+/* 站內搜尋 */
+.home-search { display: flex; gap: .5rem; max-width: 30rem; margin: 1.2rem auto; font-family: var(--sans); }
+.home-search input { flex: 1; min-width: 0; font: inherit; font-size: .9rem; padding: .35rem .6rem; border: 1px solid var(--ink); border-radius: 3px; background: var(--paper); color: var(--ink); }
+.home-search button, .search-more, .search-tabs .tab { font: inherit; font-size: .9rem; padding: .35rem .9rem; border: 1px solid var(--ink); border-radius: 3px; background: var(--paper); color: var(--ink); cursor: pointer; }
+.home-search button:hover, .search-more:hover, .search-tabs .tab:hover { background: var(--hl); }
+.page-search .home-search { margin-left: 0; }
+.search-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; font-family: var(--sans); }
+.search-tabs .tab[aria-selected="true"] { background: var(--ink); color: var(--paper); }
+.search-results { list-style: none; padding: 0; }
+.search-results .hit { margin: 0 0 1.2rem; padding-bottom: .8rem; border-bottom: 1px solid var(--line); }
+.search-results .hit-title { font-weight: 700; }
+.search-results .hit-coll { color: var(--ink-2); font-size: .8em; font-family: var(--sans); }
+.search-results .excerpt { margin: .3rem 0 0; font-size: .9em; color: var(--ink-2); }
+.search-results mark { background: var(--hl); color: var(--ink); font-weight: 700; padding: 0 .1em; }
+.diary-day .title-ref { text-decoration-color: #999; }
+.search-results .sub-hit { margin: .5rem 0 0 1rem; font-size: .9em; }
+.search-results .sub-hit a { font-family: var(--sans); font-size: .85em; }

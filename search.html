@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>搜尋｜寒星闇故園</title>
+<meta name="description" content="站內全文搜尋：魯迅全集、年譜與日記。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LVJJ4GY9FC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LVJJ4GY9FC');</script>
+<script defer src="js/main.js"></script>
+</head>
+<body class="page-search">
+<header class="site-header">
+  <a class="brand" href="index.html"><picture class="portrait"><source type="image/webp" srcset="assets/luxun-portrait-96.webp 1x, assets/luxun-portrait-192.webp 2x"><img src="assets/luxun-portrait-96.png" srcset="assets/luxun-portrait-192.png 2x" alt="魯迅" width="36" height="36"></picture><img class="brand-calli" src="assets/hanxing-angu-yuan.svg" alt="寒星闇故園"><span class="brand-sub">魯迅全集及年譜</span></a>
+  <nav>
+    <a href="works/index.html">全集</a>
+    <a href="nianpu/index.html">年譜</a>
+    <a href="diary/index.html">日記</a>
+    <a href="about.html">說明</a>
+    <a href="search.html" aria-current="page">搜尋</a>
+  </nav>
+</header>
+<main>
+<h1>站內搜尋</h1>
+<form id="search-form" class="home-search" role="search" action="search.html" method="get">
+  <input id="q" type="search" name="q" placeholder="輸入人名、書名、詞句" aria-label="搜尋全站" autocomplete="off" autofocus><button type="submit">搜尋</button>
+</form>
+<div id="search-tabs" class="search-tabs" role="tablist" hidden></div>
+<p id="search-status" class="lead" aria-live="polite">可搜全集正文、許壽裳年譜與補註、魯迅日記；以空格隔開多個詞，須同時出現。</p>
+<ol id="search-results" class="search-results"></ol>
+<p><button id="search-more" class="search-more" type="button" hidden>顯示更多</button></p>
+<noscript><p class="empty">搜尋需要啟用 JavaScript。</p></noscript>
+<script defer src="js/search.js"></script>
+</main>
+<footer class="site-footer">
+  <p>魯迅（1881–1936）著作已屬公有領域。正文錄自<a href="https://zh.wikisource.org/wiki/Author:%E9%AD%AF%E8%BF%85">維基文庫</a>（CC BY-SA 4.0），經繁體校訂；年譜正文為許壽裳編《魯迅先生年譜》（1937）。詳見<a href="about.html">說明</a>。</p>
+</footer>
+</body>
+</html>

@@ -4,9 +4,9 @@
 {% block bodyclass %}page-work{% endblock %}
 {% block main %}
 <nav class="crumbs"><a href="../index.html">全集</a> › <a href="index.html">《{{ c.title }}》</a></nav>
-<article class="work">
-  <h1>{{ w.title }}</h1>
-  <dl class="work-meta">
+<article class="work" data-pagefind-body data-pagefind-filter="集:{{ c.title }}" data-pagefind-meta="year:{{ w.year }},coll:《{{ c.title }}》">
+  <h1 data-pagefind-meta="title">{{ w.title }}</h1>
+  <dl class="work-meta" data-pagefind-ignore>
     <dt>繫年</dt><dd><a href="../../nianpu/{{ w.year }}.html#w-{{ w.id }}">{{ w.year }}（{{ BASIS_NAME[w.yearBasis] }}）→ 見 {{ w.year }} 年年譜</a></dd>
     {% if w.yearNote is defined and w.yearNote %}<dt>繫年說明</dt><dd>{{ w.yearNote }}</dd>{% endif %}
     {% if w.note is defined and w.note %}<dt>附註</dt><dd>{{ w.note }}</dd>{% endif %}

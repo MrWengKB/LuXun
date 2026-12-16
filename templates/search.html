@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}搜尋｜{{ SITE_TITLE }}{% endblock %}
+{% block desc %}站內全文搜尋：魯迅全集、年譜與日記。{% endblock %}
+{% block bodyclass %}page-search{% endblock %}
+{% block main %}
+<h1>站內搜尋</h1>
+<form id="search-form" class="home-search" role="search" action="search.html" method="get">
+  <input id="q" type="search" name="q" placeholder="輸入人名、書名、詞句" aria-label="搜尋全站" autocomplete="off" autofocus><button type="submit">搜尋</button>
+</form>
+<div id="search-tabs" class="search-tabs" role="tablist" hidden></div>
+<p id="search-status" class="lead" aria-live="polite">可搜全集正文、許壽裳年譜與補註、魯迅日記；以空格隔開多個詞，須同時出現。</p>
+<ol id="search-results" class="search-results"></ol>
+<p><button id="search-more" class="search-more" type="button" hidden>顯示更多</button></p>
+<noscript><p class="empty">搜尋需要啟用 JavaScript。</p></noscript>
+<script defer src="{{ root }}js/search.js"></script>
+{% endblock %}

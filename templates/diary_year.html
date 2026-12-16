@@ -7,18 +7,18 @@
   <a href="index.html">日記總目</a>
   {% if next %}<a rel="next" href="{{ next }}.html">{{ next }} →</a>{% else %}<span></span>{% endif %}
 </nav>
-<h1>魯迅日記 {{ y }} 年 <small>{{ ym.reignLabel }}｜{{ ym.ganzhi }}</small></h1>
+<h1 data-pagefind-meta="title">魯迅日記 {{ y }} 年 <small>{{ ym.reignLabel }}｜{{ ym.ganzhi }}</small></h1>
 <p><a href="../nianpu/{{ y }}.html">→ 見 {{ y }} 年年譜</a></p>
 {% if meta.note is defined %}<p class="draft-note">{{ meta.note }}</p>{% endif %}
 {% if months %}
 <p class="month-nav">{% for m in months %}<a href="#m-{{ m }}">{{ m }}月</a> {% endfor %}</p>
 {% for m, ds in months.items() %}
-<section class="diary-month" id="m-{{ m }}">
+<section class="diary-month" id="m-{{ m }}" data-pagefind-body>
 <h2>{{ m }}月</h2>
 {% for d in ds %}
-<div class="diary-day" id="d-{{ d.date }}">
-  <span class="dd"><a href="#d-{{ d.date }}">{{ d.day }}日</a></span>{% if d.weather %} <span class="wx">{{ d.weather }}</span>{% endif %}
-  <span class="dt">{{ d.text }}</span>
+<div class="diary-day">
+  <h3 class="dd" id="d-{{ d.date }}"><a href="#d-{{ d.date }}">{{ d.day }}日</a></h3>{% if d.weather %} <span class="wx">{{ d.weather }}</span>{% endif %}
+  <span class="dt">{{ d.html }}</span>
   {% if d.flag is defined %}<span class="flag" title="{{ d.flag }}">※</span>{% endif %}
   {% for w in d.works %}<a class="work-ref" href="../{{ w.url }}">〈{{ w.title }}〉</a>{% endfor %}
 </div>
@@ -28,5 +28,5 @@
 {% else %}
 <p class="empty">本年日記正文尚未錄入。</p>
 {% endif %}
-<p class="source">底本：維基文庫《魯迅日記》（簡體頁以 OpenCC s2t 轉為繁體）。標「※」者，維基文庫原文日期標記缺漏或有誤，依前後日序推定，待對照影印本核實。</p>
+<p class="source">底本：維基文庫《魯迅日記》（簡體頁以 OpenCC s2t 轉為繁體）。篇名與書名凡已確認者加連結（清單見 data/review/diary-links.json）。標「※」者，維基文庫原文日期標記缺漏或有誤，依前後日序推定，待對照影印本核實。</p>
 {% endblock %}
