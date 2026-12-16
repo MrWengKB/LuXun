@@ -234,3 +234,12 @@ a.pn { text-decoration-style: dotted; text-decoration-color: #777; }
 .fanli ol.fl > li { margin: .45rem 0; }
 .fanli code { font-size: .85em; overflow-wrap: anywhere; }
 .fanli { overflow-wrap: anywhere; }
+
+/* 年頁月份區塊：逐日全文 */
+.month-days .ydd { padding: .6rem 0; margin: 0; text-indent: 0; border-bottom: 1px dotted var(--line); scroll-margin-top: 5rem; overflow-wrap: anywhere; }
+.month-days .ydd .dd { display: inline; width: auto; font-size: 1em; margin: 0; }
+.month-days .ydd .dl-date { font-weight: bold; margin-right: .3em; }
+.month-days .ydd .dt { display: block; margin-top: .15rem; }
+.month-days .ydd .dl-snip { color: #444; }
+.month-days .dl-n { font-family: var(--sans); font-size: .75rem; color: var(--red); border: 1px solid var(--red-soft); border-radius: 2px; padding: 0 .25rem; white-space: nowrap; }
+.diary-month { scroll-margin-top: 5rem; }

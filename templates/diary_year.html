@@ -23,11 +23,14 @@
 {% for m, ds in months.items() %}
 <section class="diary-month" id="m-{{ m }}" data-pagefind-ignore>
 <h2>{{ m }}月</h2>
-<ul class="day-list">
+<div class="month-days">
 {% for d in ds %}
-<li class="dl-row" id="d-{{ d.date }}"><a class="dl-date" href="{{ y }}/{{ d.md }}.html">{{ d.day }}日</a>{% if d.weather %} <span class="wx">{{ d.weather }}</span>{% endif %} <span class="dl-snip">{% if d.nodiary is defined %}（無日記條目）{% else %}{{ d.snippet }}{% endif %}</span>{% if d.flag is defined %}<span class="flag" title="{{ d.flag }}">※</span>{% endif %}{% if d.works or d.letters %} <span class="dl-n" title="本日作品／書信">{{ d.works|length + d.letters|length }} 篇</span>{% endif %}</li>
+<div class="diary-day ydd" id="d-{{ d.date }}">
+  <h3 class="dd"><a class="dl-date" href="{{ y }}/{{ d.md }}.html">{{ d.day }}日</a></h3>{% if d.weather %} <span class="wx">{{ d.weather }}</span>{% endif %}{% if d.flag is defined %}<span class="flag" title="{{ d.flag }}">※</span>{% endif %}{% if d.works or d.letters %} <a class="dl-n" href="{{ y }}/{{ d.md }}.html" title="本日作品／書信">{{ d.works|length + d.letters|length }} 篇作品／書信</a>{% endif %}
+  {% if d.nodiary is defined %}<span class="dt dl-snip">（無日記條目）</span>{% else %}<span class="dt">{{ d.html_year }}</span>{% endif %}
+</div>
 {% endfor %}
-</ul>
+</div>
 </section>
 {% endfor %}
 {% elif ext_months %}

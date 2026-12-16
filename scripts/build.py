@@ -455,10 +455,12 @@ def main():
             marked, gone = diary_letters.strip_serials(marked)   # 未連到本站書信者，編號亦去掉
             if gone:
                 serial_left.append({"date": d["date"], "removed": gone, "text": txt[:120] if len(txt) <= 120 else txt})
-            h = diary_links.linkify(marked, d["date"], link_map, prefix="../../")
-            h = peoplelib.link_names(str(h), d["date"], pmatcher, plinkable, prefix="../../people/")
-            h = diary_letters.render_marks(h, "../../")
-            d["html"] = Markup(h)
+            def _render(pre):
+                h = diary_links.linkify(marked, d["date"], link_map, prefix=pre)
+                h = peoplelib.link_names(str(h), d["date"], pmatcher, plinkable, prefix=pre + "people/")
+                return Markup(diary_letters.render_marks(h, pre))
+            d["html"] = _render("../../")      # 每日頁（diary/YYYY/MM-DD.html）
+            d["html_year"] = _render("../")    # 年頁月份區塊（diary/YYYY.html）
             flat = re.sub(r"\s+", "", MARKRE.sub(lambda m: m.group(2), marked))
             d["snippet"] = flat[:26] + "…" if len(flat) > 26 else flat
             d["works"] = list(works_by_date.get(d["date"], []))
