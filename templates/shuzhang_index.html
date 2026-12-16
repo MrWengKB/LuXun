@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}魯迅書帳｜{{ SITE_TITLE }}{% endblock %}
+{% block desc %}魯迅書帳：逐年購書、受贈與換得書籍碑帖的賬目，附於日記之後，日期連到當日日記。{% endblock %}
+{% block bodyclass %}page-shuzhang{% endblock %}
+{% block main %}
+<h1>魯迅書帳</h1>
+<p class="lead">魯迅逐年所記購書賬目，附於日記之後：書名冊數、價錢、日期，每月有月計，年末有總計與跋語。每年一頁，日期連到當日日記，日記當日頁亦連回書帳。</p>
+<p class="source">目前收 {{ years[0].year }}–{{ years[-1].year }} 年，其後年份陸續補入。體例見<a href="{{ root }}fanli.html#shuzhang">凡例</a>。</p>
+<ul class="diary-years">
+{% for e in years %}<li><a href="{{ e.year }}.html">{{ e.year }}</a>{% if e.n %} <small>{{ e.n }} 條</small>{% else %} <small>僅總計</small>{% endif %}</li>{% endfor %}
+</ul>
+<table class="year-table shu-index">
+<thead><tr><th>年</th><th>條數</th><th>年末總計與跋語</th></tr></thead>
+<tbody>
+{% for e in years %}<tr><td><a href="{{ e.year }}.html">{{ e.year }}（{{ e.ganzhi }}）</a></td><td>{{ e.n }}</td><td class="sm">{{ e.total }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endblock %}

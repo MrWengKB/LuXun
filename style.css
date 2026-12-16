@@ -302,3 +302,21 @@ a.pn { text-decoration-style: dotted; text-decoration-color: #777; }
 .search-results .sub-hit { font-size: .9rem; }
 .search-results mark { background: var(--hl); color: inherit; }
 em.pick { font-style: normal; text-emphasis: filled dot; text-emphasis-position: under right; }
+
+/* 書帳 */
+.shu-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.shu-table th { padding: .3rem .5rem; border-bottom: 1px solid var(--line); text-align: left; font-family: var(--sans); font-size: .8rem; color: var(--ink-2); white-space: nowrap; }
+.shu-table td { padding: .2rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.6; }
+.shu-table .sd { white-space: nowrap; font-size: .9rem; }
+.shu-table .sd.inh, .shu-table .sd.inh a { color: #999; }
+.shu-table .sp { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.shu-table .sm, .shu-index .sm { color: var(--ink-2); font-size: .9rem; }
+.shu-table tr:target td { background: var(--hl); }
+.shu-table tr { scroll-margin-top: 5rem; }
+.shu-table .shu-sub td { background: var(--paper-2); font-family: var(--sans); font-size: .85rem; text-align: right; }
+.shu-table .shu-sub .lab { color: var(--ink-2); margin-right: .4em; }
+.shu-table .shu-child td { color: var(--ink-2); font-size: .88rem; padding-left: 1.6rem; }
+.shu-foot { margin: .8rem 0; }
+.shu-para { text-indent: 2em; margin: .6rem 0; }
+.shu-index td { padding: .3rem .5rem; }
+@media (max-width: 36rem) { .shu-table th:last-child, .shu-table td.sm { min-width: 6rem; } }

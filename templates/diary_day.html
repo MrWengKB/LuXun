@@ -19,6 +19,12 @@
   {% if d.flag is defined %}<span class="flag" title="{{ d.flag }}">※</span>{% endif %}
 </div>
 {% endif %}
+{% if d.bills %}
+<section class="day-works day-bills" data-pagefind-ignore>
+<h2>本日書帳</h2>
+<ul class="work-list"><li><a class="t" href="{{ root }}shuzhang/{{ y }}.html#d-{{ d.date }}">魯迅書帳 {{ y }}年{{ month }}月{{ d.day }}日</a> <span class="c">{{ d.bills }} 條</span></li></ul>
+</section>
+{% endif %}
 {% if d.works or d.letters %}
 <section class="day-works" data-pagefind-ignore>
 {% if d.works %}<h2>本日作品</h2>
@@ -28,5 +34,5 @@
 </section>
 {% endif %}
 </article>
-<p class="source" data-pagefind-ignore><a href="{{ root }}nianpu/{{ y }}.html">→ {{ y }} 年年譜</a>｜<a href="../{{ y }}.html">{{ y }} 年日記</a>。{% if d.flag is defined %}標「※」者，維基文庫原文日期標記缺漏或有誤，依前後日序推定，待對照影印本核實。{% endif %}底本：維基文庫《魯迅日記》（已刪注釋）；底本字形：{{ SCRIPT_LABEL['s2t'] }}{% if simp %}；本頁簡體字形由繁體文本經 OpenCC t2s 轉換{% endif %}。</p>
+<p class="source" data-pagefind-ignore><a href="{{ root }}nianpu/{{ y }}.html">→ {{ y }} 年年譜</a>｜<a href="../{{ y }}.html">{{ y }} 年日記</a>{% if y in BILL_YEARS %}｜<a href="{{ root }}shuzhang/{{ y }}.html">{{ y }} 年書帳</a>{% endif %}。{% if d.flag is defined %}標「※」者，維基文庫原文日期標記缺漏或有誤，依前後日序推定，待對照影印本核實。{% endif %}底本：維基文庫《魯迅日記》（已刪注釋）；底本字形：{{ SCRIPT_LABEL['s2t'] }}{% if simp %}；本頁簡體字形由繁體文本經 OpenCC t2s 轉換{% endif %}。</p>
 {% endblock %}

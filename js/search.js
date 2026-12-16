@@ -5,6 +5,7 @@
     { id: "works", label: "全集" },
     { id: "nianpu", label: "年譜" },
     { id: "diary", label: "日記" },
+    { id: "shuzhang", label: "書帳" },
     { id: "people", label: "人物" }
   ];
   var PAGE = 10;

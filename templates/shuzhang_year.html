@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}魯迅書帳 {{ y }}年｜{{ SITE_TITLE }}{% endblock %}
+{% block desc %}魯迅{{ y }}年書帳：逐條錄原文書目、冊數、價錢、日期與月計，日期連到當日日記。{% endblock %}
+{% block bodyclass %}page-shuzhang{% endblock %}
+{% block main %}
+<div data-pagefind-ignore>
+<nav class="year-nav top">
+  {% if prev %}<a rel="prev" href="{{ prev }}.html">← {{ prev }}</a>{% else %}<span></span>{% endif %}
+  <a href="index.html">書帳總目</a>
+  {% if next %}<a rel="next" href="{{ next }}.html">{{ next }} →</a>{% else %}<span></span>{% endif %}
+</nav>
+</div>
+<article class="shuzhang-page" data-pagefind-body data-pagefind-meta="coll:魯迅書帳">
+<h1 data-pagefind-meta="title">魯迅書帳 {{ y }}年 <small>{{ ym.reignLabel }}｜{{ ym.ganzhi }}</small></h1>
+<p class="source" data-pagefind-ignore><a href="{{ root }}nianpu/{{ y }}.html">→ {{ y }} 年年譜</a>{% if has_diary %}｜<a href="{{ root }}diary/{{ y }}.html">→ {{ y }} 年日記</a>{% endif %}｜共 {{ n_items }} 條。日期灰色者為原文省略、沿用上一條；有日記的日期可點入當日日記。</p>
+{% for s in secs %}
+{% if s.head %}<h2>{{ s.head }}</h2>{% endif %}
+{% if s.kind == 'para' %}
+{% for r in s.rows %}<p class="shu-para">{{ r.text }}</p>{% endfor %}
+{% elif s.rows %}
+<div class="table-scroll">
+<table class="shu-table">
+<thead data-pagefind-ignore><tr><th>日期</th><th>書目</th><th>價錢</th><th>備註</th></tr></thead>
+<tbody>
+{% for r in s.rows %}
+{% if r.t == 'item' %}
+<tr{% if r.first %} id="d-{{ r.iso }}"{% endif %}>
+<td class="sd{% if r.inherit %} inh{% endif %}">{% if r.md %}{% if r.iso in daypages %}<a href="{{ root }}diary/{{ y }}/{{ r.md }}.html"{% if r.fixed %} title="原文如此，連結依方括號校注讀法（{{ r.md_text }}）"{% elif r.inherit %} title="原文省略，沿用上一條日期"{% endif %}>{% if r.inherit %}{{ r.md_text }}{% else %}{{ r.date }}{% endif %}</a>{% else %}{% if r.inherit %}<span title="原文省略，沿用上一條日期">{{ r.md_text }}</span>{% else %}{{ r.date }}{% endif %}{% endif %}{% endif %}</td>
+<td class="sn">{{ r.name }}</td>
+<td class="sp">{{ r.price }}</td>
+<td class="sm">{{ r.note }}</td>
+</tr>
+{% elif r.t == 'sub' %}
+<tr class="shu-sub"><td></td><td colspan="3"><span class="lab">月計</span> {{ r.text }}</td></tr>
+{% elif r.t == 'child' %}
+<tr class="shu-child"><td></td><td colspan="3">{{ r.text }}</td></tr>
+{% endif %}
+{% endfor %}
+</tbody>
+</table>
+</div>
+{% endif %}
+{% for f in s.foot %}<p class="shu-foot">{{ f }}</p>{% endfor %}
+{% endfor %}
+</article>
+<p class="source" data-pagefind-ignore>底本：魯迅各年書帳全文（編者提供，簡體；本站以 OpenCC s2t 逐欄轉繁體，日文書名不作詞級轉換）。原文字、標點與方括號校注照錄，疑點不改，見<a href="{{ root }}fanli.html#shuzhang">凡例</a>。{% if simp %}本頁簡體字形由繁體文本經 OpenCC t2s 轉換，非原書字形。{% endif %}</p>
+{% endblock %}

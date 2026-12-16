@@ -57,6 +57,13 @@ python3 scripts/diary_links.py    # 日記篇名連結清單；只在日記或�
   - `favicon.svg`、`favicon.ico`、`favicon-32/192/512.png`、`apple-touch-icon.png`（180×180）：取自落款「魯」字，黑底白字。
 - 全站配色：白底黑字（`style.css` 頂部變數），不再隨系統切換深色。
 
+## 書帳
+
+- 來源：用戶提供的各年書帳全文（簡體），原樣存 `data/shuzhang/raw/YYYY.txt`；`python3 scripts/shuzhang.py [年]` 切欄、簡→繁後寫 `data/shuzhang/YYYY.json`，疑點與無日記頁的日期寫入 `data/review/shuzhang.json`。解析規則與結構見 `scripts/shuzhang.py` 檔頭。
+- **新增年份**：貼入該年全文存為 `data/shuzhang/raw/YYYY.txt`（含「YYYY年书帐及附录」「鲁迅」標題行），依序執行 `python3 scripts/shuzhang.py`、`python3 scripts/build.py`、`python3 scripts/build_search.py`，再 `python3 -m unittest discover -s tests`。總目、導覽（書帳）、日記互連、搜尋（書帳區）、年譜與日記年頁的入口都隨資料自動生成，不需改模板。
+- 輸出 `shuzhang/index.html`、`shuzhang/YYYY.html`（及 `s/` 簡體頁）；日期連到 `diary/YYYY/MM-DD.html`（該日有日記頁才連），日記當日頁反向連回 `shuzhang/YYYY.html#d-YYYY-MM-DD`；建置驗證兩個方向。
+- 只切欄、不改字：書名、價錢、日期、備註各欄相加與原行逐字相同（`tests/test_shuzhang.py`）；方括號校注與排印疑點一律保留。
+
 ## 階段三補：蔡譜補註
 
 - `scripts/cai_notes.py`：蔡輝振簡譜的事實，由本站自行改寫（不含原文，蔡譜存檔不入 repo），每條標月日與互校／待考說明；蔡譜已知錯字已更正。

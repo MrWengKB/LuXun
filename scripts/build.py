@@ -27,6 +27,7 @@ import shuxin_links  # noqa: E402
 import diary_letters  # noqa: E402
 import scriptconv  # noqa: E402
 import peoplelib  # noqa: E402
+import shuzhang  # noqa: E402
 from markupsafe import Markup  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -319,6 +320,8 @@ def main():
     ap.add_argument("--check", action="store_true")
     args = ap.parse_args()
     site = Site(check_only=args.check)
+    bills = shuzhang.load_all()          # data/shuzhang/YYYY.json
+    site.env.globals["BILL_YEARS"] = set(bills)
     letter_pairs = [dict(e, diary=[d['date'] for d in e['diary']], dsent=e['diary']) for e in letter_links.load_links()]
     # 《書信》集：信 ⇄ 日記配對
     shuxin_pairs = [dict(e, diary=sorted({d['date'] for d in e['diary']}), dsent=e['diary']) for e in shuxin_links.load_links()]
@@ -435,6 +438,17 @@ def main():
         for dt in dts:
             (letters_by_date if w["collection"] == "shuxin" else works_by_date)[dt].append(w)
     link_map = diary_links.load_link_map()
+    # 書帳：有日記頁的日期才連結，日記當日頁反向連回
+    day_pages = set()
+    for y in diary_years:
+        if diary[y]["days"]:
+            day_pages |= {d["date"] for d in diary[y]["days"]}
+            day_pages |= {dt for dt in set(works_by_date) | set(letters_by_date) if dt[:4] == str(y)}
+    bills_n = defaultdict(int)
+    for y, bd in bills.items():
+        for b in bd["blocks"]:
+            if b["t"] == "item" and b.get("md"):
+                bills_n[f"{y}-{b['md']}"] += 1
     serial_left = []
     MARKRE = diary_letters.MARK
     WEEK = "一二三四五六日"
@@ -477,6 +491,7 @@ def main():
                 if d["date"] in p["diary"] and u not in seen:
                     d["letters"].append({"label": "書信" + p["title"], "url": u})
                     seen.add(u)
+            d["bills"] = bills_n.get(d["date"], 0)
             d["day"] = int(d["date"][8:])
             d["md"] = d["date"][5:]
             d["wd"] = WEEK[_dtm.date.fromisoformat(d["date"]).weekday()]
@@ -506,6 +521,26 @@ def main():
                 dmonths={y: {m: sum(1 for d in diary[y]["days"] if int(d["date"][5:7]) == m and not d.get("nodiary")) for m in range(1, 13)} for y in diary_years},
                 dcounts={y: sum(1 for d in diary[y]["days"] if not d.get("nodiary")) for y in diary_years}, dmeta={y: diary[y].get("meta", {}) for y in diary_years},
                 scanning=SCANNING, lib_url=LUXUNLIB_DIARY)
+
+    # 書帳：總目與逐年頁
+    by_y = sorted(bills)
+    idx = []
+    for i, y in enumerate(by_y):
+        bd = bills[y]
+        secs = shuzhang.layout(bd)
+        n_items = sum(1 for b in bd["blocks"] if b["t"] == "item")
+        yi = year_meta(y)
+        site.render("shuzhang_year.html", f"shuzhang/{y}.html", y=y, ym=yi, secs=secs, n_items=n_items,
+                    daypages={d for d in day_pages if d[:4] == str(y)}, has_diary=y in diary_years,
+                    prev=by_y[i - 1] if i else None, next=by_y[i + 1] if i + 1 < len(by_y) else None)
+        for b in bd["blocks"]:
+            if b["t"] == "item" and b.get("md") and f"{y}-{b['md']}" not in day_pages:
+                warnings.append(f"書帳 {y} {b['md']} 無日記頁，日期維持純文字")
+                break
+        idx.append({"year": y, "ganzhi": yi["ganzhi"], "n": n_items,
+                    "total": " ".join(b["text"] for b in bd["blocks"] if b["t"] == "foot")})
+    if idx:
+        site.render("shuzhang_index.html", "shuzhang/index.html", years=idx)
 
     # 人物頁與索引
     def _pk(p):
@@ -615,10 +650,34 @@ def main():
                     if f'id="{frag}"' not in f.read():
                         err(f"日記 {ld}《{lt}》連結錨點不存在：{lurl}")
 
+    # 書帳 ⇄ 日記雙向連結驗證；列出無日記頁（維持純文字）的書帳日期
+    if not args.check:
+        nolink = defaultdict(list)
+        for iso, n in sorted(bills_n.items()):
+            y = int(iso[:4])
+            if iso not in day_pages:
+                nolink[y].append(iso[5:])
+                continue
+            with open(os.path.join(ROOT, f"diary/{iso[:4]}/{iso[5:]}.html"), encoding="utf-8") as f:
+                if f'href="../../shuzhang/{y}.html#d-{iso}"' not in f.read():
+                    err(f"日記 {iso} 未連回書帳")
+            with open(os.path.join(ROOT, f"shuzhang/{y}.html"), encoding="utf-8") as f:
+                sh = f.read()
+            if f'id="d-{iso}"' not in sh or f'href="../diary/{iso[:4]}/{iso[5:]}.html"' not in sh:
+                err(f"書帳 {y} 缺 {iso} 的錨點或日記連結")
+        rp = os.path.join(DATA, "review", "shuzhang.json")
+        if os.path.exists(rp):
+            with open(rp, encoding="utf-8") as f:
+                rv = json.load(f)
+            rv["無日記頁之日期"] = {str(y): v for y, v in sorted(nolink.items())}
+            with open(rp, "w", encoding="utf-8") as f:
+                json.dump(rv, f, ensure_ascii=False, indent=1)
+                f.write("\n")
+
     # 孤兒頁：目錄中有、但本次建置沒產生的 HTML（資料改動後遺留的舊頁）
     if not args.check:
         made = set(site.written)
-        for sub in ("works", "nianpu", "diary", "s"):
+        for sub in ("works", "nianpu", "diary", "shuzhang", "s"):
             for dp, _, fs in os.walk(os.path.join(ROOT, sub)):
                 for fn in fs:
                     rel = os.path.relpath(os.path.join(dp, fn), ROOT).replace(os.sep, "/")

@@ -8,7 +8,7 @@
   {% if next %}<a rel="next" href="{{ next }}.html">{{ next }} →</a>{% else %}<span></span>{% endif %}
 </nav>
 <h1>魯迅日記 {{ y }} 年 <small>{{ ym.reignLabel }}｜{{ ym.ganzhi }}</small></h1>
-<p><a href="../nianpu/{{ y }}.html">→ 見 {{ y }} 年年譜</a></p>
+<p><a href="../nianpu/{{ y }}.html">→ 見 {{ y }} 年年譜</a>{% if y in BILL_YEARS %}｜<a href="../shuzhang/{{ y }}.html">→ 見 {{ y }} 年書帳</a>{% endif %}</p>
 {% if scanning %}<p class="draft-note scan-note">{{ scanning }}，<strong>正在解析掃描中，將陸續補入</strong>。在補入之前，讀者可暫時查閱外部網站<a href="{{ lib_url }}" target="_blank" rel="noopener">魯迅圖書館・魯迅日記 ↗</a>（外部網站，新分頁開啟，內容與本站無關）。{% if lib_start %}<a href="{{ lib_start }}" target="_blank" rel="noopener">從 {{ y }} 年 1 月 1 日起讀 ↗</a>（外部網站）{% endif %}</p>
 {% elif y == 1922 %}<p class="draft-note scan-note">1922 年日記原稿已佚，本站所錄僅為許壽裳摘錄之斷片。外部網站<a href="{{ lib_url }}" target="_blank" rel="noopener">魯迅圖書館・魯迅日記 ↗</a>可供參照（新分頁開啟）。</p>
 {% endif %}

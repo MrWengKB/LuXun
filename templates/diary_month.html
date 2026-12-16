@@ -10,7 +10,7 @@
   {% if next_m %}<a rel="next" href="{{ next_m }}">{{ next_m[:2]|int }}月 →</a>{% else %}<span></span>{% endif %}
 </nav>
 <h1>魯迅日記 {{ y }}年{{ m }}月 <small>{{ ym.reignLabel }}｜{{ ym.ganzhi }}</small></h1>
-<p><a href="{{ root }}nianpu/{{ y }}.html">→ 見 {{ y }} 年年譜</a></p>
+<p><a href="{{ root }}nianpu/{{ y }}.html">→ 見 {{ y }} 年年譜</a>{% if y in BILL_YEARS %}｜<a href="{{ root }}shuzhang/{{ y }}.html">→ 見 {{ y }} 年書帳</a>{% endif %}</p>
 {% if scanning %}<p class="draft-note scan-note">{{ scanning }}，<strong>正在解析掃描中，將陸續補入</strong>。外部參照：<a href="{{ lib_url }}" target="_blank" rel="noopener">魯迅圖書館・魯迅日記 ↗</a>（外部網站，新分頁開啟）。</p>{% endif %}
 {% if y == 1922 %}<p class="draft-note scan-note">1922 年日記原稿已佚，本站所錄僅為許壽裳摘錄之斷片。</p>{% endif %}
 {% if ext %}<p class="source">本月尚未錄入正文者，逐日外部連結（魯迅圖書館，新分頁開啟）：{% for d in ext %}<a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.day }}日 ↗</a>{% if not loop.last %}、{% endif %}{% endfor %}</p>{% endif %}
