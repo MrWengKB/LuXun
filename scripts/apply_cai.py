@@ -61,13 +61,22 @@ def make_note(y, when, text, cmp):
     return n
 
 
+# 補註的維基百科依據連結（月日鍵同 cai_notes.py）
+_KL = {"lang": "zh", "title": "江南礦務鐵路學堂", "url": "https://zh.wikipedia.org/wiki/江南矿务铁路学堂"}
+_LX = {"lang": "zh", "title": "魯迅", "url": "https://zh.wikipedia.org/wiki/鲁迅"}
+WIKI = {(1898, "10"): _KL, (1899, "2"): _KL, (1906, "1"): _LX, (1906, "7/26"): _LX}
+
+
 def apply_notes(years):
     by = {e["year"]: e for e in years}
     for e in years:
         e["notes"] = [n for n in e.get("notes", []) if n.get("src") != "蔡譜"]
     cnt = 0
     for (y, when, text, cmp) in NOTES:
-        by[y]["notes"].append(make_note(y, when, text, cmp))
+        n = make_note(y, when, text, cmp)
+        if (y, when) in WIKI:
+            n["wiki"] = WIKI[(y, when)]
+        by[y]["notes"].append(n)
         cnt += 1
     for e in years:
         e["notes"].sort(key=lambda n: n.get("sort", "9999"))
