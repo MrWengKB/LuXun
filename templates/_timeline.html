@@ -2,8 +2,13 @@
 {% for d in [1880, 1890, 1900, 1910, 1920, 1930] %}
   <div class="decade"><span class="decade-label">{{ d }}</span><span class="yrs">
   {% for t in all_years if t.year // 10 * 10 == d %}
-    <a href="{{ root }}nianpu/{{ t.year }}.html" title="{{ t.year }}｜{{ t.reignLabel }}｜{{ t.ganzhi }}"{% if cur is defined and cur == t.year %} aria-current="page"{% endif %}>{{ t.year }}</a>
+    <a href="{{ root }}nianpu/{{ t.year }}.html"{% if dmonths is defined and t.year in diary_years %} data-tlm="{{ t.year }}" aria-expanded="false" aria-controls="tlm-{{ t.year }}"{% endif %} title="{{ t.year }}｜{{ t.reignLabel }}｜{{ t.ganzhi }}"{% if cur is defined and cur == t.year %} aria-current="page"{% endif %}>{{ t.year }}</a>
   {% endfor %}
   </span></div>
 {% endfor %}
 </nav>
+{% if dmonths is defined %}{% for y in diary_years %}
+<div class="tl-months" id="tlm-{{ y }}" hidden><span class="mr-label">{{ y }} 日記</span>
+  {% for m in range(1, 13) %}{% if dmonths[y][m] %}<a href="{{ root }}diary/{{ y }}/{{ '%02d' % m }}.html">{{ m }}月</a>{% else %}<span class="off">{{ m }}月</span>{% endif %}{% endfor %}
+  <a class="mr-nianpu" href="{{ root }}nianpu/{{ y }}.html">→ {{ y }} 年年譜</a></div>
+{% endfor %}{% endif %}

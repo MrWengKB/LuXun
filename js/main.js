@@ -70,3 +70,15 @@ document.addEventListener("click", function (e) {
   if (m) location.replace(p[1] + '/' + ('0' + m[1]).slice(-2) + '.html');
   else if (d) location.replace(p[1] + '/' + d[1] + '.html');
 })();
+
+// 年譜首頁年份選擇：點有日記的年份，在其下方展開該年十二個月（不換頁）；年譜頁由展開列內連結進入
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('.timeline a[data-tlm]');
+  if (!a) return;
+  e.preventDefault();
+  var id = 'tlm-' + a.getAttribute('data-tlm'), cur = document.getElementById(id);
+  var open = cur.hasAttribute('hidden');
+  document.querySelectorAll('.tl-months').forEach(function (p) { p.setAttribute('hidden', ''); });
+  document.querySelectorAll('.timeline a[data-tlm]').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); x.classList.remove('open'); });
+  if (open) { cur.removeAttribute('hidden'); a.setAttribute('aria-expanded', 'true'); a.classList.add('open'); }
+});
