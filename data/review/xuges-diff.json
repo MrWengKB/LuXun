@@ -1,0 +1,850 @@
+{
+ "generated": "2026-12-16",
+ "source": "https://www.xuges.com/xdmj/luxun/",
+ "scope": "小說、散文、雜文各集、學術、詩、輯校、古籍／譯文序跋；不含書信（書信、兩地書、日記另案）；不含站上「魯迅簡介／年譜／照片」與周作人三書、陳燕生組畫",
+ "site_totals": {
+  "吶喊": 15,
+  "彷徨": 11,
+  "故事新編": 9,
+  "野草": 25,
+  "朝花夕拾": 12,
+  "而已集": 23,
+  "二心集": 38,
+  "墳": 24,
+  "花邊文學": 63,
+  "華蓋集": 41,
+  "華蓋集續編": 28,
+  "華蓋集續編的續編": 7,
+  "集外集": 45,
+  "集外集拾遺": 81,
+  "集外集拾遺補編": 164,
+  "南腔北調集": 53,
+  "且介亭雜文": 38,
+  "且介亭雜文二集": 55,
+  "且介亭雜文末編": 14,
+  "且介亭雜文附集": 22,
+  "熱風": 42,
+  "三閒集": 36,
+  "僞自由書": 45,
+  "準風月談": 66,
+  "中國小說史略": 31,
+  "中國小說的歷史的變遷": 7,
+  "漢文學史綱要": 10,
+  "古籍序跋集": 34,
+  "譯文序跋集": 61,
+  "魯迅詩集": 46,
+  "兩地書": 0,
+  "古小說鉤沉": 37,
+  "小說舊聞鈔": 44,
+  "唐宋傳奇集": 50
+ },
+ "summary": {
+  "site_items": 1277,
+  "matched_in_ours": 1158,
+  "missing_in_ours": 68,
+  "missing_known_in_stage2": 23
+ },
+ "missing_in_ours": {
+  "花邊文學": {
+   "site_section": "hbwx",
+   "items": [
+    {
+     "title_trad": "論“花邊文學”",
+     "title_site": "论“花边文学”",
+     "url": "https://www.xuges.com/xdmj/luxun/hbwx/28.htm",
+     "site_pages": 1
+    }
+   ],
+   "count": 1
+  },
+  "集外集": {
+   "site_section": "jwj",
+   "items": [
+    {
+     "title_trad": "通信（復黴江）",
+     "title_site": "通信（复霉江）",
+     "url": "https://www.xuges.com/xdmj/luxun/jwj/32.htm",
+     "site_pages": 1,
+     "note": "ours jiwaiji-033「通信」僅為維基文庫消歧義頁（62字），三篇「通信／通訊」復函實際皆無正文"
+    },
+    {
+     "title_trad": "通信﹙復未名先生﹚",
+     "title_site": "通信﹙复未名先生﹚",
+     "url": "https://www.xuges.com/xdmj/luxun/jwj/35.htm",
+     "site_pages": 1,
+     "note": "同上；ours 僅有來信「備考：來信（未名）」"
+    },
+    {
+     "title_trad": "通訊(復逢漢先生)",
+     "title_site": "通讯(复逢汉先生)",
+     "url": "https://www.xuges.com/xdmj/luxun/jwj/38.htm",
+     "site_pages": 1,
+     "note": "ours 僅有來信「備考：關於孫用先生的幾首譯詩（張逢漢）」，覆函無"
+    },
+    {
+     "title_trad": "《奔流》編校後記",
+     "title_site": "《奔流》编校后记",
+     "url": "https://www.xuges.com/xdmj/luxun/jwj/54.htm",
+     "site_pages": 12,
+     "note": "站上12頁；ours 僅有《奔流》凡例五則"
+    }
+   ],
+   "count": 4
+  },
+  "集外集拾遺補編": {
+   "site_section": "jwjsybb",
+   "items": [
+    {
+     "title_trad": "軍界痛言",
+     "title_site": "军界痛言",
+     "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/010.htm",
+     "site_pages": 1,
+     "note": "1912年文，ours 無"
+    },
+    {
+     "title_trad": "《美術》雜誌第一期",
+     "title_site": "《美术》杂志第一期",
+     "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/022.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "關於《鷺華》",
+     "title_site": "关于《鹭华》",
+     "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/107.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "《中國新文學大系》小說二集編選感想",
+     "title_site": "《中国新文学大系》小说二集编选感想",
+     "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/119.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "《中國礦產志》徵求資料廣告",
+     "title_site": "《中国矿产志》征求资料广告",
+     "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/134.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "《域外小說集》第一冊",
+     "title_site": "《域外小说集》第一册",
+     "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/135.htm",
+     "site_pages": 1,
+     "note": "與 stage2 已知缺篇「域外小说集」（buyi-yiwen）相關，站上屬集外集拾遺補編"
+    },
+    {
+     "title_trad": "和仲弟送別元韻並跋",
+     "title_site": "和仲弟送别元韵并跋",
+     "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/180.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "挽丁耀卿",
+     "title_site": "挽丁耀卿",
+     "url": "https://www.xuges.com/xdmj/luxun/jwjsybb/182.htm",
+     "site_pages": 1
+    }
+   ],
+   "count": 8
+  },
+  "譯文序跋集": {
+   "site_section": "ywx",
+   "items": [
+    {
+     "title_trad": "《豎琴》",
+     "title_site": "《竖琴》",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/065.htm",
+     "site_pages": 5
+    },
+    {
+     "title_trad": "《域外小說集》",
+     "title_site": "《域外小说集》",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/002.htm",
+     "site_pages": 4,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《一個青年的夢》",
+     "title_site": "《一个青年的梦》",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/015.htm",
+     "site_pages": 3,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《愛羅先珂童話集》",
+     "title_site": "《爱罗先珂童话集》",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/018.htm",
+     "site_pages": 7,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《小約翰》",
+     "title_site": "《小约翰》",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/043.htm",
+     "site_pages": 2,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《思想·山水·人物》",
+     "title_site": "《思想·山水·人物》",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/045.htm",
+     "site_pages": 3,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《壁下譯叢》",
+     "title_site": "《壁下译丛》",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/048.htm",
+     "site_pages": 6,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《人性的天才——迦爾洵》譯者附記",
+     "title_site": "《人性的天才——迦尔洵》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/097.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《果戈理私觀》譯者附記",
+     "title_site": "《果戈理私观》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/100.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《藝術都會的巴黎》譯者附記",
+     "title_site": "《艺术都会的巴黎》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/101.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《憶愛羅先珂華希理君》譯者附記",
+     "title_site": "《忆爱罗先珂华希理君》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/105.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《巴什庚之死》譯者附記",
+     "title_site": "《巴什庚之死》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/106.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《信州雜記》譯者附記",
+     "title_site": "《信州杂记》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/107.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《〈雄雞和雜饌〉抄》譯者附記",
+     "title_site": "《〈雄鸡和杂馔〉抄》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/108.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《Vl．G．理定自傳》譯者附記",
+     "title_site": "《Vl．G．理定自传》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/110.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《農夫》譯者附記",
+     "title_site": "《农夫》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/116.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《鼻子》譯者附記",
+     "title_site": "《鼻子》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/118.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《戀歌》譯者附記",
+     "title_site": "《恋歌》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/120.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《村婦》譯者附記",
+     "title_site": "《村妇》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/121.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《跳蚤》譯者附記",
+     "title_site": "《跳蚤》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/122.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "《坦波林之歌》譯者附記",
+     "title_site": "《坦波林之歌》译者附记",
+     "url": "https://www.xuges.com/xdmj/luxun/ywx/123.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    }
+   ],
+   "count": 21
+  },
+  "小說舊聞鈔": {
+   "site_section": "xsjw",
+   "items": [
+    {
+     "title_trad": "剪燈新話 剪燈餘話",
+     "title_site": "剪灯新话 剪灯余话",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/08.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "英烈傳",
+     "title_site": "英烈传",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/09.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "華光天王傳",
+     "title_site": "华光天王传",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/11.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    },
+    {
+     "title_trad": "西遊補",
+     "title_site": "西游补",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/13.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "金瓶梅 玉嬌李",
+     "title_site": "金瓶梅 玉娇李",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/14.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "續金瓶梅",
+     "title_site": "续金瓶梅",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/15.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "三保太監西洋記",
+     "title_site": "三保太监西洋记",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/16.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "封神傳衍義",
+     "title_site": "封神传衍义",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/17.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "今古奇觀",
+     "title_site": "今古奇观",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/19.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "今古奇聞",
+     "title_site": "今古奇闻",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/20.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "聊齋志異",
+     "title_site": "聊斋志异",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/21.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "女仙外史",
+     "title_site": "女仙外史",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/22.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "儒林外史",
+     "title_site": "儒林外史",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/23.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "野叟曝言",
+     "title_site": "野叟曝言",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/24.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "紅樓夢",
+     "title_site": "红楼梦",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/25.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "夜譚隨錄",
+     "title_site": "夜谭随录",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/26.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "耳食錄",
+     "title_site": "耳食录",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/27.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "閱微草堂筆記",
+     "title_site": "阅微草堂笔记",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/28.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "六合內外瑣言 蟫史",
+     "title_site": "六合内外琐言 蟫史",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/29.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "燕山外史",
+     "title_site": "燕山外史",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/30.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "品花寶鑑",
+     "title_site": "品花宝鉴",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/31.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "花月痕",
+     "title_site": "花月痕",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/32.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "包公案",
+     "title_site": "包公案",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/33.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "施公案",
+     "title_site": "施公案",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/34.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "三俠五義",
+     "title_site": "三侠五义",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/35.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "青樓夢",
+     "title_site": "青楼梦",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/36.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "官場現形記",
+     "title_site": "官场现形记",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/37.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "二十年目睹之怪現狀",
+     "title_site": "二十年目睹之怪现状",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/38.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "源流",
+     "title_site": "源流",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/39.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "評刻",
+     "title_site": "评刻",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/40.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "禁黜",
+     "title_site": "禁黜",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/41.htm",
+     "site_pages": 1
+    },
+    {
+     "title_trad": "雜說",
+     "title_site": "杂说",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/42.htm",
+     "site_pages": 4
+    },
+    {
+     "title_trad": "引用書目",
+     "title_site": "引用书目",
+     "url": "https://www.xuges.com/xdmj/luxun/xsjw/46.htm",
+     "site_pages": 1
+    }
+   ],
+   "count": 33
+  },
+  "古籍序跋集": {
+   "site_section": "gjxb",
+   "items": [
+    {
+     "title_trad": "《範子計然》序",
+     "title_site": "《范子计然》序",
+     "url": "https://www.xuges.com/xdmj/luxun/gjxb/12.htm",
+     "site_pages": 1,
+     "known_in_stage2": true
+    }
+   ],
+   "count": 1
+  }
+ },
+ "differing": [
+  {
+   "type": "命名/異體",
+   "site_section": "yc",
+   "site": "復仇／復仇(其二)",
+   "ours": "ours 復讎／復讎（其二）"
+  },
+  {
+   "type": "命名",
+   "site_section": "yc",
+   "site": "風箏說",
+   "ours": "ours 風箏"
+  },
+  {
+   "type": "命名/異體",
+   "site_section": "jwj",
+   "site": "《癡花鬘》題記",
+   "ours": "ours 《癡華鬘》題記"
+  },
+  {
+   "type": "命名",
+   "site_section": "jwjsy",
+   "site": "秋夜有感",
+   "ours": "ours 秋夜偶成（同詩，詩題不同）"
+  },
+  {
+   "type": "副題",
+   "site_section": "jwjsy",
+   "site": "啓事(關於鐵塔強姦案)",
+   "ours": "ours 啟事"
+  },
+  {
+   "type": "副題",
+   "site_section": "jwjsy",
+   "site": "偶成(文章如土欲何之)",
+   "ours": "ours 偶成"
+  },
+  {
+   "type": "命名",
+   "site_section": "jwjsybb",
+   "site": "魯迅自傳",
+   "ours": "ours 自傳（buyi-jiwai-089；fulu-001 亦有自傳，兩處重複）"
+  },
+  {
+   "type": "異體",
+   "site_section": "jwjsybb",
+   "site": "《□肱墓誌》考",
+   "ours": "ours 《A肱墓誌》考"
+  },
+  {
+   "type": "命名",
+   "site_section": "qjt2",
+   "site": "非有復譯不可",
+   "ours": "ours 非有複譯不可"
+  },
+  {
+   "type": "異體",
+   "site_section": "qjt",
+   "site": "拿破崙與隋那",
+   "ours": "ours 拿破侖與隋那"
+  },
+  {
+   "type": "系列拆分",
+   "site_section": "qjt2",
+   "site": "“題未定”草（二）（三）（七）（八）（九）",
+   "ours": "ours 合併為（一至三）（五）（六至九），站上逐篇分列"
+  },
+  {
+   "type": "系列拆分",
+   "site_section": "xsbq",
+   "site": "中國小說的歷史的變遷（前言＋六講，共7頁段）",
+   "ours": "ours 為單篇 xiaoshuoshilue-032，站上分7篇獨立目錄"
+  },
+  {
+   "type": "系列拆分",
+   "site_section": "jwj",
+   "site": "通信等復函、來信",
+   "ours": "站上「通信（復黴江）」等為覆函，ours 把來信列為「備考」"
+  },
+  {
+   "type": "系列拆分",
+   "site_section": "gxs",
+   "site": "郭子(1)、俗說(1)、小說(1)、漢武帝故事(1)",
+   "ours": "站上按卷分頁，ours 每書一篇，無實質差異"
+  },
+  {
+   "type": "站上筆誤",
+   "site_section": "gxs",
+   "site": "詳異記",
+   "ours": "ours 祥異記（站上疑誤）"
+  },
+  {
+   "type": "命名",
+   "site_section": "gxs",
+   "site": "陸氏異林",
+   "ours": "ours 異林"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "yc",
+   "site": "《野草》英文譯本序",
+   "ours": "ours 置於 erxin（二心集）"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "yc",
+   "site": "《野草》題辭",
+   "ours": "ours 置於 buyi-qita"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "jwjsybb",
+   "site": "《蕭伯納在上海》",
+   "ours": "ours 為 nanqiang「《蕭伯納在上海》序」"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "jwjsybb",
+   "site": "《俄羅斯的童話》",
+   "ours": "ours 屬 buyi-yiwen「俄羅斯的童話」"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "jwjsybb",
+   "site": "詩詞：別諸弟三首、蓮蓬人、庚子送竈即事、祭書神文、惜花四律",
+   "ours": "ours 置於 buyi-shi（補遺・詩）"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "sj",
+   "site": "魯迅詩集46首（站上獨立「魯迅詩集」）",
+   "ours": "ours 散於 jiwaiji／jiwaijishiyi／nanqiang／buyi-shi，題名多為首句，無實質缺漏"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "gjxb",
+   "site": "謝承等7種《會稽》序、《古小說鉤沉》序、《嵇康集》序跋考5篇、《小說舊聞鈔》序言、《唐宋傳奇集》序例／稗邊小綴",
+   "ours": "ours 分置於 kuaiji、guxiaoshuo、jikang、xiaoshuojiuwen、buyi-guji，皆已有"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "tcq",
+   "site": "序例、稗邊小綴",
+   "ours": "ours 置 buyi-guji-016/015"
+  },
+  {
+   "type": "編次",
+   "site_section": "jwjsy/jwj",
+   "site": "雙重：站上集外集拾遺含 1981 版調整後的篇序",
+   "ours": "ours 依1938年版，序有別，不影響篇目"
+  }
+ ],
+ "ours_only": [
+  {
+   "id": "eryi-011",
+   "collection": "eryi",
+   "title": "反“漫談”"
+  },
+  {
+   "id": "eryi-013",
+   "collection": "eryi",
+   "title": "革“首領”"
+  },
+  {
+   "id": "eryi-017",
+   "collection": "eryi",
+   "title": "可惡罪"
+  },
+  {
+   "id": "eryi-019",
+   "collection": "eryi",
+   "title": "新時代的放債法"
+  },
+  {
+   "id": "eryi-021",
+   "collection": "eryi",
+   "title": "再談香港"
+  },
+  {
+   "id": "eryi-025",
+   "collection": "eryi",
+   "title": "盧梭和胃口"
+  },
+  {
+   "id": "eryi-027",
+   "collection": "eryi",
+   "title": "文藝和革命"
+  },
+  {
+   "id": "erxin-007",
+   "collection": "erxin",
+   "title": "「智識勞動者」萬歲"
+  },
+  {
+   "id": "qiejieting-035",
+   "collection": "qiejieting",
+   "title": "《集外集》序"
+  },
+  {
+   "id": "liangdishu-001",
+   "collection": "liangdishu",
+   "title": "第一集（北京，一九二五年三月至七月）"
+  },
+  {
+   "id": "liangdishu-002",
+   "collection": "liangdishu",
+   "title": "第二集（廈門—廣州，一九二六年九月至一九二七年七月）"
+  },
+  {
+   "id": "jiwaiji-015",
+   "collection": "jiwaiji",
+   "title": "我的父親的和我的手藝"
+  },
+  {
+   "id": "jiwaiji-016",
+   "collection": "jiwaiji",
+   "title": "願我是樹倘使你……"
+  },
+  {
+   "id": "jiwaiji-017",
+   "collection": "jiwaiji",
+   "title": "太陽酷熱地照臨……"
+  },
+  {
+   "id": "jiwaiji-018",
+   "collection": "jiwaiji",
+   "title": "墳墓裡休息著……"
+  },
+  {
+   "id": "jiwaiji-019",
+   "collection": "jiwaiji",
+   "title": "我的愛——並不是……"
+  },
+  {
+   "id": "jiwaiji-021",
+   "collection": "jiwaiji",
+   "title": "備考：“無聊的通信”（仲潛，伏園）"
+  },
+  {
+   "id": "jiwaiji-022",
+   "collection": "jiwaiji",
+   "title": "關於《咬文嚼字》（仲潛，伏園）"
+  },
+  {
+   "id": "jiwaiji-023",
+   "collection": "jiwaiji",
+   "title": "《咬文嚼字》是“濫調”（潛源，伏園）"
+  },
+  {
+   "id": "jiwaijishiyi-003",
+   "collection": "jiwaijishiyi",
+   "title": "《察拉圖斯忒拉》的序言"
+  },
+  {
+   "id": "jiwaijishiyi-005",
+   "collection": "jiwaijishiyi",
+   "title": "高尚生活"
+  },
+  {
+   "id": "jiwaijishiyi-075",
+   "collection": "jiwaijishiyi",
+   "title": "聞謠戲作"
+  },
+  {
+   "id": "buyi-yiwen-015",
+   "collection": "buyi-yiwen",
+   "title": "《潰滅》第二部一至三章譯者附記"
+  },
+  {
+   "id": "buyi-yiwen-018",
+   "collection": "buyi-yiwen",
+   "title": "《放浪者伊利沙闢臺》和《跋司珂族的人們》譯者附記"
+  },
+  {
+   "id": "buyi-yiwen-026",
+   "collection": "buyi-yiwen",
+   "title": "《死魂靈》第二部第一章譯者附記"
+  },
+  {
+   "id": "buyi-yiwen-027",
+   "collection": "buyi-yiwen",
+   "title": "《死魂靈》第二部第二章譯者附記"
+  },
+  {
+   "id": "buyi-shi-010",
+   "collection": "buyi-shi",
+   "title": "慣於長夜過春時"
+  },
+  {
+   "id": "buyi-qita-001",
+   "collection": "buyi-qita",
+   "title": "致國務院國徽擬圖說明書"
+  },
+  {
+   "id": "fulu-001",
+   "collection": "fulu",
+   "title": "自傳"
+  },
+  {
+   "id": "fulu-002",
+   "collection": "fulu",
+   "title": "魯迅譯著書目續編"
+  },
+  {
+   "id": "fulu-003",
+   "collection": "fulu",
+   "title": "魯迅先生的名·號·筆名錄"
+  },
+  {
+   "id": "fulu-004",
+   "collection": "fulu",
+   "title": "魯迅全集編校後記（許廣平）"
+  },
+  {
+   "id": "liangdishu-003",
+   "collection": "liangdishu",
+   "title": "第三集（北平—上海，一九二九年五月至六月）"
+  },
+  {
+   "id": "jiwaijishiyi-085",
+   "collection": "jiwaijishiyi",
+   "title": "無禮與非禮"
+  }
+ ],
+ "diary": {
+  "note": "站上 rj 為逐月頁（1912年5月–1936年10月）；ours 有 diary/ 1912–1936，未逐月比對"
+ },
+ "text_policy": "站上為簡體1981年版（帶注釋）。採用時只取正文，簡轉繁（OpenCC s2t，另需人工核異體字與專名），注釋與編者按語不取；題目依ours既有繁體體例，標點改為「」或“”依庫內慣例。"
+}
