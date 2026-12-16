@@ -25,4 +25,4 @@ python3 scripts/build.py
 
 - 正文來源：維基文庫（`index.php?action=render`，API 會被限流）；維基文庫缺的《集外集拾遺補編》改用中文馬克思主義文庫，**只取正文，不取注釋**。簡體頁以 OpenCC `s2t` 逐段轉換（偵測為簡體者才轉），並刪除 1981 年版注釋標記〔n〕。
 - 繫年依 §10.4：文末署名 → 集內年份標題 → 篇首／注釋所記發表日期 → 依編次估定（`estimated`，頁面標「估」）。疑點與缺篇、重複篇目清單見 `data/review/stage2.json`。
-- 抓取與整理腳本在 `scripts/ingest/`（暫存路徑為 `/tmp`，依 `fetchall.py → mk2.py → mk3.py → mk4.py → mk5.py → write.py` 順序執行）。
+- 抓取與整理腳本在 `scripts/ingest/`（暫存路徑為 `/tmp`，依 `fetchall.py → mk2.py → mk3.py → mk4.py → mk5.py → write.py → fulu.py` 順序執行）。
