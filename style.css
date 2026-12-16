@@ -199,3 +199,17 @@ blockquote.letter p, .sign { text-indent:0 !important; }
 /* 簡繁切換 */
 .site-header nav a.script-toggle { border: 1px solid var(--line); border-radius: 3px; padding: 0 .45em; line-height: 1.6; color: var(--ink); }
 .site-header nav a.script-toggle:hover { border-color: var(--ink); }
+
+/* 人物 */
+.people-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.people-table th, .people-table td { text-align: left; padding: .25rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.people-table td:nth-child(n+2) { font-family: var(--sans); }
+.byyear { font-family: var(--sans); font-size: .8rem; }
+.by-row { display: flex; align-items: center; gap: .5rem; line-height: 1.5; }
+.by-y { width: 3rem; flex: none; }
+.by-bar { display: block; height: .7rem; background: #000; min-width: 0; max-width: 70%; }
+.by-n { color: var(--ink-2); }
+.daylist { font-size: .9rem; line-height: 1.8; }
+details summary { cursor: pointer; font-family: var(--sans); font-size: .9rem; }
+.nianpu-hits { padding-left: 1.2rem; }
+a.pn { text-decoration-style: dotted; text-decoration-color: #777; }

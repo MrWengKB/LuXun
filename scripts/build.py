@@ -24,6 +24,8 @@ import luxunlib  # noqa: E402
 import letter_links  # noqa: E402
 import shuxin_links  # noqa: E402
 import scriptconv  # noqa: E402
+import peoplelib  # noqa: E402
+from markupsafe import Markup  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -205,6 +207,27 @@ class Site:
                     f"window.LX_FOLD={{T2S:{dump(t2s)},R:{dump(r)}}};\n")
 
 
+def _strip(h):
+    return re.sub(r"<[^>]+>", "", h or "")
+
+
+def people_nianpu(years, names):
+    """年譜提及處：許譜正文（附句）與蔡譜補註（只連不引）。錨點 n-N 依補註排序後的序號。"""
+    hits = []
+    for e in years:
+        y = e["year"]
+        xu = _strip(e.get("xu", ""))
+        for sent in re.split(r"(?<=[。；])", xu):
+            if any(n in sent for n in names):
+                hits.append({"year": y, "src": "許譜", "anchor": "", "snippet": sent.strip()[:80]})
+                break
+        notes = sorted(e.get("notes", []), key=lambda n: n.get("sort", "9999"))
+        for i, n in enumerate(notes, 1):
+            if any(x in n.get("text", "") for x in names):
+                hits.append({"year": y, "src": n.get("src", "補註"), "anchor": f"#n-{i}", "snippet": ""})
+    return hits
+
+
 def year_meta(y):
     r = lxcal.reign(y)
     return {"year": y, "ganzhi": lxcal.ganzhi(y), "age": lxcal.age(y), "ageLabel": lxcal.age_label(y),
@@ -289,6 +312,14 @@ def main():
 
     validate_years(years)
     validate_works(works, collections)
+
+    # 人物：別名表、日記人名統計、立頁名單
+    people_all = peoplelib.load_people()
+    pdays = [(d["date"], d["text"]) for y in diary_years for d in diary[y]["days"]]
+    pres = peoplelib.scan(people_all, pdays)
+    ppages = peoplelib.selected(people_all, pres)
+    pmatcher = peoplelib.Matcher(people_all)
+    plinkable = {p["id"] for p in ppages if not (p.get("note") or "").startswith("待查")}
 
     coll_by_id = {c["id"]: c for c in collections}
     works_by_year = defaultdict(list)
@@ -382,7 +413,7 @@ def main():
     for y in diary_years:
         months = defaultdict(list)
         for d in diary[y]["days"]:
-            d["html"] = diary_links.linkify(d["text"], d["date"], link_map)
+            d["html"] = Markup(peoplelib.link_names(str(diary_links.linkify(d["text"], d["date"], link_map)), d["date"], pmatcher, plinkable))
             d["works"] = [w for w in works_by_date.get(d["date"], [])]
             d["letters"] = [{"label": "兩地書" + p["label"], "url": f"works/liangdishu/{p['work']}.html#{p['anchor']}"}
                             for p in letter_pairs if d["date"] in p["diary"]]
@@ -398,6 +429,37 @@ def main():
     site.render("diary_index.html", "diary/index.html", diary_years=diary_years,
                 dcounts={y: len(diary[y]["days"]) for y in diary_years}, dmeta={y: diary[y].get("meta", {}) for y in diary_years},
                 scanning=SCANNING, lib_url=LUXUNLIB_DIARY)
+
+    # 人物頁與索引
+    def _pk(p):
+        return (0, 0) if p["cat"] == "kin" else (1, -pres[p["id"]]["n"])
+    letters_by = defaultdict(list)
+    for w in works:
+        if w["collection"] == "shuxin" and w.get("recipient"):
+            for nm in re.split(r"[、，,]", w["recipient"]):
+                letters_by[nm.strip()].append(w)
+    KIN_ORDER = ["朱安", "周作人", "周建人", "許廣平", "周海嬰"]
+    rows = []
+    for p in ppages:
+        r = pres[p["id"]]
+        names = [p["name"]] + [a for a in p.get("ynames", []) if a != p["name"]]
+        lts = sorted({w["id"]: w for n in names for w in letters_by.get(n, [])}.values(), key=lambda w: (w.get("written") or {}).get("date") or str(w["year"]))
+        lts = [{"title": w["title"], "date": (w.get("written") or {}).get("date"), "year": w["year"], "url": w["url"]} for w in lts]
+        daysby = defaultdict(list)
+        for d in r["days"]:
+            daysby[d[:4]].append(d)
+        maxn = max(r["byyear"].values(), default=1)
+        site.render("person.html", f"people/{p['id']}.html", p=p, st=r, letters=lts,
+                    liangdishu=p["name"] == "許廣平",
+                    aliases=[a for a, _ in r["alias"].most_common() if a != p["name"]],
+                    byyear=[(y, r["byyear"].get(y, 0)) for y in diary_years], maxn=maxn,
+                    daysby=sorted(daysby.items()), nianpu=people_nianpu(years, names))
+        rows.append({"id": p["id"], "name": p["name"], "cat": p["cat"], "rel": p.get("rel"), "life": p.get("life"),
+                     "n": r["n"], "nd": len(r["days"]), "first": r["days"][0] if r["days"] else None,
+                     "last": r["days"][-1] if r["days"] else None})
+    kin_rows = sorted([x for x in rows if x["cat"] == "kin"], key=lambda x: KIN_ORDER.index(x["name"]) if x["name"] in KIN_ORDER else 99)
+    fr_rows = sorted([x for x in rows if x["cat"] == "fr"], key=lambda x: -x["n"])
+    site.render("people_index.html", "people/index.html", kin=kin_rows, friends=fr_rows, threshold=peoplelib.THRESHOLD)
 
     # 首頁、關於
     site.render("index.html", "index.html", all_years=all_years, counts=counts,
@@ -492,6 +554,22 @@ def main():
                     rel = os.path.relpath(os.path.join(dp, fn), ROOT).replace(os.sep, "/")
                     if fn.endswith(".html") and rel not in made:
                         warnings.append(f"孤兒頁（資料已不再產生）：{rel}")
+
+    # 人物頁：日記錨點與日記內人名連結目標必須存在
+    if not args.check:
+        dcache = {}
+        for p in ppages:
+            for dd in pres[p["id"]]["days"]:
+                if dd[:4] not in dcache:
+                    with open(os.path.join(ROOT, f"diary/{dd[:4]}.html"), encoding="utf-8") as f:
+                        dcache[dd[:4]] = f.read()
+                if f'id="d-{dd}"' not in dcache[dd[:4]]:
+                    err(f"人物 {p['name']} 的日記錨點 d-{dd} 不存在")
+        pids = {p["id"] for p in ppages}
+        for h in dcache.values():
+            for pid in set(re.findall(r'class="pn" href="\.\./people/([^"]+)\.html"', h)):
+                if pid not in pids:
+                    err(f"日記連到不存在的人物頁 {pid}")
 
     for wmsg in warnings[:20]:
         print("注意：", wmsg)

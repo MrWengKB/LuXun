@@ -4,7 +4,8 @@
   var AREAS = [
     { id: "works", label: "全集" },
     { id: "nianpu", label: "年譜" },
-    { id: "diary", label: "日記" }
+    { id: "diary", label: "日記" },
+    { id: "people", label: "人物" }
   ];
   var PAGE = 10;
   var base = new URL(".", document.currentScript ? document.currentScript.src : location.href);

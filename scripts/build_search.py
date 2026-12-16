@@ -15,7 +15,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VERSION = "1.6.0"
-AREAS = {"works": "works", "nianpu": "nianpu", "diary": "diary"}
+AREAS = {"works": "works", "nianpu": "nianpu", "diary": "diary", "people": "people"}
 DROP = ("pagefind-ui.js", "pagefind-ui.css", "pagefind-modular-ui.js", "pagefind-modular-ui.css",
         "pagefind-component-ui.js", "pagefind-component-ui.css", "pagefind-highlight.js")
 

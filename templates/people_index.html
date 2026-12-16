@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}人物｜{{ SITE_TITLE }}{% endblock %}
+{% block desc %}魯迅的親人與朋友：朋友以魯迅日記中人名出現次數收錄。{% endblock %}
+{% block bodyclass %}page-people{% endblock %}
+{% block main %}
+<section data-pagefind-body data-pagefind-meta="title:人物索引">
+<h1>人物</h1>
+<p class="lead">分「親人」與「朋友」兩類。朋友依 1912–1936 日記中人名出現次數收錄，門檻為 {{ threshold }} 次（共 {{ friends|length }} 人）；親人不受次數限制。每人一頁，列日記出現次數與逐年分布、首末次日期、書信與年譜提及處。</p>
+<h2>親人</h2>
+<table class="people-table"><thead><tr><th>人物</th><th>與魯迅</th><th>日記次數</th><th>首次</th><th>末次</th></tr></thead><tbody>
+{% for r in kin %}<tr><td><a href="{{ r.id }}.html">{{ r.name }}</a></td><td>{{ r.rel or '' }}</td><td>{{ r.n }}</td><td>{{ r.first or '' }}</td><td>{{ r.last or '' }}</td></tr>
+{% endfor %}</tbody></table>
+<h2>朋友（按日記出現次數排序）</h2>
+<table class="people-table"><thead><tr><th>人物</th><th>日記次數</th><th>日數</th><th>首次</th><th>末次</th></tr></thead><tbody>
+{% for r in friends %}<tr><td><a href="{{ r.id }}.html">{{ r.name }}</a>{% if r.life %} <small>{{ r.life }}</small>{% endif %}</td><td>{{ r.n }}</td><td>{{ r.nd }}</td><td>{{ r.first }}</td><td>{{ r.last }}</td></tr>
+{% endfor %}</tbody></table>
+<p class="source">次數據別名表（data/people/people.json）自動比對日記正文，同日多次重複計入，可能有同名誤計；親屬與日記未收之人物另列待確認清單（data/review/people.json）。</p>
+</section>
+{% endblock %}

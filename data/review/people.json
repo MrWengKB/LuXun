@@ -1,0 +1,403 @@
+{
+ "_說明": "人物頁待確認清單。pending＝使用者暫不收入「親人」亦未歸入朋友者；unidentified＝日記中可立頁但身分待查；nolink＝有歧義、日記正文不加連結的別名；review＝歸屬待核；below＝朋友未達門檻者。由 python3 scripts/peoplelib.py --review 產生。",
+ "threshold": 30,
+ "pending": [
+  {
+   "id": "lu-rui",
+   "name": "魯瑞",
+   "n": 348,
+   "days": 337,
+   "aliases": {
+    "母親": 348
+   },
+   "note": "日記稱「母親」"
+  },
+  {
+   "id": "yu-tai-xin-zi",
+   "name": "羽太信子",
+   "n": 84,
+   "days": 82,
+   "aliases": {
+    "二弟婦": 77,
+    "信子": 7
+   },
+   "note": ""
+  },
+  {
+   "id": "yu-tai-fang-zi",
+   "name": "羽太芳子",
+   "n": 61,
+   "days": 59,
+   "aliases": {
+    "芳子": 36,
+    "三弟婦": 25
+   },
+   "note": "日記「三弟婦」1914–1919 年間；周建人妻，信子之妹（據日記語境，待核）"
+  },
+  {
+   "id": "wang-yun-ru",
+   "name": "王蘊如",
+   "n": 387,
+   "days": 378,
+   "aliases": {
+    "蘊如": 387
+   },
+   "note": "周建人之妻（據日記「三弟婦」「蘊如攜阿菩來」）"
+  },
+  {
+   "id": "a-pu",
+   "name": "阿菩",
+   "n": 60,
+   "days": 59,
+   "aliases": {
+    "阿菩": 60
+   },
+   "note": "日記語境：蘊如攜來，與阿玉同為三弟之子女"
+  },
+  {
+   "id": "a-yu",
+   "name": "阿玉",
+   "n": 35,
+   "days": 35,
+   "aliases": {
+    "阿玉": 35
+   },
+   "note": "日記語境：蘊如攜來，與阿菩同為三弟之子女"
+  },
+  {
+   "id": "yu-tai-zhong-jiu",
+   "name": "羽太重久",
+   "n": 38,
+   "days": 37,
+   "aliases": {
+    "重久": 38
+   },
+   "note": ""
+  },
+  {
+   "id": "yu-tai-fu-zi",
+   "name": "羽太福子",
+   "n": 30,
+   "days": 30,
+   "aliases": {
+    "福子": 30
+   },
+   "note": ""
+  },
+  {
+   "id": "yu-tai-jia",
+   "name": "羽太家",
+   "n": 74,
+   "days": 74,
+   "aliases": {
+    "羽太家": 74
+   },
+   "note": "二弟婦（羽太信子）娘家，日記作「羽太家」"
+  },
+  {
+   "id": "xiao-jiu-fu",
+   "name": "小舅父",
+   "n": 28,
+   "days": 27,
+   "aliases": {
+    "小舅父": 28
+   },
+   "note": "日記作「小舅父」，名不詳"
+  },
+  {
+   "id": "zhou-bo-yi",
+   "name": "周伯宜",
+   "n": 0,
+   "days": 0,
+   "aliases": {},
+   "note": ""
+  }
+ ],
+ "unidentified": [
+  {
+   "id": "shu-qing",
+   "name": "淑卿",
+   "n": 228,
+   "days": 220,
+   "aliases": {
+    "淑卿": 228
+   }
+  },
+  {
+   "id": "song-zhi-fang",
+   "name": "宋知方",
+   "n": 40,
+   "days": 39,
+   "aliases": {
+    "宋知方": 40
+   }
+  },
+  {
+   "id": "ming-fu",
+   "name": "明甫",
+   "n": 78,
+   "days": 75,
+   "aliases": {
+    "明甫": 78
+   }
+  },
+  {
+   "id": "a-zhi",
+   "name": "阿芷",
+   "n": 59,
+   "days": 55,
+   "aliases": {
+    "阿芷": 59
+   }
+  },
+  {
+   "id": "yang-lv-shi",
+   "name": "楊律師",
+   "n": 38,
+   "days": 37,
+   "aliases": {
+    "楊律師": 38
+   }
+  },
+  {
+   "id": "ji-ye",
+   "name": "季野",
+   "n": 35,
+   "days": 33,
+   "aliases": {
+    "季野": 35
+   }
+  },
+  {
+   "id": "wang-li-e",
+   "name": "王立峨",
+   "n": 65,
+   "days": 64,
+   "aliases": {
+    "立峨": 65
+   }
+  },
+  {
+   "id": "xiu-fu",
+   "name": "修甫",
+   "n": 43,
+   "days": 41,
+   "aliases": {
+    "修甫": 43
+   }
+  },
+  {
+   "id": "he-sen",
+   "name": "和森",
+   "n": 31,
+   "days": 31,
+   "aliases": {
+    "和森": 31
+   }
+  }
+ ],
+ "nolink": [
+  {
+   "alias": "壽山",
+   "person": "齊壽山",
+   "n": 262
+  },
+  {
+   "alias": "協和",
+   "person": "張協和",
+   "n": 124
+  },
+  {
+   "alias": "二弟婦",
+   "person": "羽太信子",
+   "n": 77
+  },
+  {
+   "alias": "子元",
+   "person": "裘子元",
+   "n": 58
+  },
+  {
+   "alias": "玉生",
+   "person": "謝玉生",
+   "n": 55
+  },
+  {
+   "alias": "子英",
+   "person": "陳子英",
+   "n": 51
+  },
+  {
+   "alias": "季上",
+   "person": "許壽裳",
+   "n": 44
+  },
+  {
+   "alias": "谷青",
+   "person": "蔡谷青",
+   "n": 44
+  },
+  {
+   "alias": "蔡先生",
+   "person": "蔡元培",
+   "n": 38
+  },
+  {
+   "alias": "楊律師",
+   "person": "楊律師",
+   "n": 38
+  },
+  {
+   "alias": "雪村",
+   "person": "章錫琛",
+   "n": 36
+  },
+  {
+   "alias": "和森",
+   "person": "和森",
+   "n": 31
+  },
+  {
+   "alias": "三弟婦",
+   "person": "羽太芳子",
+   "n": 25
+  }
+ ],
+ "review": [
+  {
+   "item": "日記「三弟婦」",
+   "note": "1927 年前暫歸羽太芳子，1927 年起歸王蘊如；依日記語境判斷，待核"
+  },
+  {
+   "item": "日記「蔡先生」",
+   "note": "暫歸蔡元培，未逐條核對，日記內不加連結"
+  },
+  {
+   "item": "李遐卿／李霞卿",
+   "note": "是否同一人待確認，目前分立兩頁"
+  },
+  {
+   "item": "陳子英／子英",
+   "note": "「子英」單稱暫歸陳子英，日記內只連「陳子英」全名"
+  }
+ ],
+ "below": [
+  {
+   "id": "jin-zhong-yun",
+   "name": "金仲芸",
+   "n": 29,
+   "days": 28,
+   "aliases": {
+    "仲芸": 29
+   }
+  },
+  {
+   "id": "sun-yong",
+   "name": "孫用",
+   "n": 28,
+   "days": 28,
+   "aliases": {
+    "孫用": 28
+   }
+  },
+  {
+   "id": "li-ji-ye2",
+   "name": "李寄野",
+   "n": 28,
+   "days": 28,
+   "aliases": {
+    "寄野": 28
+   }
+  },
+  {
+   "id": "jin-ming-ruo",
+   "name": "金溟若",
+   "n": 27,
+   "days": 27,
+   "aliases": {
+    "溟若": 27
+   }
+  },
+  {
+   "id": "er-ye",
+   "name": "耳耶",
+   "n": 27,
+   "days": 27,
+   "aliases": {
+    "耳耶": 27
+   }
+  },
+  {
+   "id": "gong-zhu-xin",
+   "name": "宮竹心",
+   "n": 26,
+   "days": 26,
+   "aliases": {
+    "竹心": 26
+   }
+  },
+  {
+   "id": "cao-bai",
+   "name": "曹白",
+   "n": 26,
+   "days": 26,
+   "aliases": {
+    "曹白": 26
+   }
+  },
+  {
+   "id": "liu-xian",
+   "name": "劉峴",
+   "n": 26,
+   "days": 26,
+   "aliases": {
+    "劉峴": 26
+   }
+  },
+  {
+   "id": "wu-bo",
+   "name": "吳渤",
+   "n": 25,
+   "days": 25,
+   "aliases": {
+    "吳渤": 25
+   }
+  },
+  {
+   "id": "di-yong-kun",
+   "name": "翟永坤",
+   "n": 24,
+   "days": 24,
+   "aliases": {
+    "永坤": 24
+   }
+  },
+  {
+   "id": "xu-xian-su",
+   "name": "許羨蘇",
+   "n": 23,
+   "days": 23,
+   "aliases": {
+    "羨蘇": 23
+   }
+  },
+  {
+   "id": "wu-fang-hou",
+   "name": "吳方侯",
+   "n": 22,
+   "days": 21,
+   "aliases": {
+    "方侯": 22
+   }
+  },
+  {
+   "id": "tang-tao",
+   "name": "唐弢",
+   "n": 21,
+   "days": 21,
+   "aliases": {
+    "唐弢": 21
+   }
+  }
+ ]
+}

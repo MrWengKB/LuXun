@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}{{ p.name }}｜人物｜{{ SITE_TITLE }}{% endblock %}
+{% block desc %}{{ p.name }}：{{ p.rel if p.rel is defined else '魯迅日記中的人物' }}。日記出現 {{ st.n }} 次。{% endblock %}
+{% block bodyclass %}page-person{% endblock %}
+{% block main %}
+<nav class="year-nav top"><a href="index.html">← 人物索引</a><span></span></nav>
+<article class="person" data-pagefind-body data-pagefind-filter="類:{{ '親人' if p.cat == 'kin' else '朋友' }}" data-pagefind-meta="coll:{{ '親人' if p.cat == 'kin' else '朋友' }}">
+<h1 data-pagefind-meta="title">{{ p.name }}{% if p.life is defined %} <small>{{ p.life }}</small>{% endif %}</h1>
+<p class="lead">{{ '親人' if p.cat == 'kin' else '朋友' }}{% if p.rel is defined %}｜與魯迅：{{ p.rel }}{% endif %}</p>
+{% if aliases %}<p>日記中另作：{{ aliases | join('、') }}</p>{% endif %}
+{% if p.note is defined %}<p class="draft-note">{{ p.note }}</p>{% endif %}
+{% if p.rel is not defined %}<p class="source">此人與魯迅的關係，本站暫無可據的記載，待查證後補入。</p>{% endif %}
+
+<h2 id="diary">日記中的出現</h2>
+{% if st.n %}
+<p>1912–1936 日記中共出現 <b>{{ st.n }}</b> 次，見於 <b>{{ st.days|length }}</b> 日。首次：<a href="../diary/{{ st.days[0][:4] }}.html#d-{{ st.days[0] }}">{{ st.days[0] }}</a>；末次：<a href="../diary/{{ st.days[-1][:4] }}.html#d-{{ st.days[-1] }}">{{ st.days[-1] }}</a>。</p>
+<div class="byyear" data-pagefind-ignore>
+{% for y, n in byyear %}<div class="by-row"><span class="by-y">{% if n %}<a href="../diary/{{ y }}.html">{{ y }}</a>{% else %}{{ y }}{% endif %}</span><span class="by-bar" style="width:{{ (n * 100 / maxn)|round(1) }}%"></span><span class="by-n">{{ n or '' }}</span></div>
+{% endfor %}
+</div>
+<p class="source">次數為別名在日記正文出現的次數（同一日可多次）。日記各年存缺見<a href="../diary/index.html">日記總目</a>；1922 年僅存斷片，故當年次數偏低，1936 年止於 10 月。</p>
+{% else %}
+<p>日記（1912–1936）中未見其名。</p>
+{% endif %}
+
+{% if letters %}
+<h2 id="letters">書信</h2>
+<div data-pagefind-ignore>
+<p>本站《書信》集收有魯迅致其信 <b>{{ letters|length }}</b> 封{% if liangdishu %}；另有《<a href="../works/liangdishu/index.html">兩地書</a>》{% endif %}：</p>
+<details><summary>逐封列出</summary><ul class="work-list">
+{% for l in letters %}<li><span class="d">{{ l.date or l.year }}</span> <a href="../{{ l.url }}">{{ l.title }}</a></li>
+{% endfor %}</ul></details>
+</div>
+{% elif liangdishu %}
+<h2 id="letters">書信</h2>
+<p>見《<a href="../works/liangdishu/index.html">兩地書</a>》。</p>
+{% endif %}
+
+{% if nianpu %}
+<h2 id="nianpu">年譜提及</h2>
+<ul class="nianpu-hits" data-pagefind-ignore>
+{% for h in nianpu %}<li><a href="../nianpu/{{ h.year }}.html{{ h.anchor }}">{{ h.year }} 年</a> <span class="c">{{ h.src }}</span>{% if h.snippet %}　{{ h.snippet }}{% endif %}</li>
+{% endfor %}
+</ul>
+{% endif %}
+
+{% if st.days %}
+<h2 id="days">相關日記</h2>
+<div data-pagefind-ignore>
+{% for y, ds in daysby %}<details><summary>{{ y }} 年（{{ ds|length }} 日）</summary><p class="daylist">{% for d in ds %}<a href="../diary/{{ y }}.html#d-{{ d }}">{{ d[5:7]|int }}月{{ d[8:]|int }}日</a>{% if not loop.last %}、{% endif %}{% endfor %}</p></details>
+{% endfor %}
+</div>
+{% endif %}
+<p class="source">人名據別名表（data/people/people.json）自動比對日記正文，可能有同名誤計或漏計；日記底本、缺漏與字形見<a href="../diary/index.html">日記總目</a>。{% if p.life is defined %}生卒年依通行說法。{% endif %}</p>
+</article>
+{% endblock %}

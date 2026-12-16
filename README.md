@@ -20,6 +20,7 @@ python3 -m unittest discover -s tests
 python3 scripts/gen_years.py   # 只在年份欄位規則改動時需要
 python3 scripts/build.py          # 同時產生簡體頁 s/ 與 js/fold.js
 python3 scripts/build_search.py   # 需要 Node.js；重建 pagefind/ 搜尋索引（須與 HTML 一併提交）
+python3 scripts/peoplelib.py --review   # 人物待確認清單 data/review/people.json；只在別名表或日記改動時需要
 python3 scripts/diary_links.py    # 日記篇名連結清單；只在日記或作品篇目改動時需要
 ```
 
@@ -82,3 +83,11 @@ python3 scripts/diary_links.py    # 日記篇名連結清單；只在日記或�
 - **信 ⇄ 日記**：`scripts/shuxin_links.py` 依日記「寄／復某某信」配對，結果在 `data/review/shuxin-diary-links.json`（auto／confirmed 建置時雙向連結；pending 待人工；none 無對應記載）。日記括號序號一律保留，只有「成功連結且序號在其系列中遞增合理」者才去掉，原文存入該日的 `raw` 欄位可還原（`shuxin_links.py --serials`）。
 - 《兩地書》第三集（第一一四至一三五信，共 22 信）原為整篇 OCR 初稿；已改用虛閣網原書正文（`scripts/ingest/liangdishu3.py`），逐信分節並繫日，配對寫入 `data/review/letter-diary-links.json`（人工核對五封）。《兩地書》第一至一一三信（集一 1–35、集二 36–113）也已據同一來源補齊，全書第一至一三五信逐信分節，日期與信號對照原書（`data/review/liangdishu-letters.json`，`scripts/ingest/liangdishu_all.py` 產生）。
 - 日記已全部錄入（1912–1936）後，`shuxin_links.py` 重跑涵蓋 1934–1936 年的書信；仍無配對者（`none`）多因日記未記該信（或記法不同），可在 `data/review/shuxin-diary-links.json` 人工補 `confirmed`。
+
+## 人物
+
+- 來源：`data/people/people.json`（手編）。`cat`：`kin` 親人（目前只收朱安、許廣平、周海嬰、周作人、周建人，使用者指定）、`fr` 朋友、`pending` 待確認（有統計、不立頁）。朋友收錄標準為 1912–1936 日記中人名出現次數 ≥ 30（`scripts/peoplelib.py` 的 `THRESHOLD`）。
+- 別名表：日記多用字、號、別稱（季巿＝許壽裳、二弟＝周作人、三弟＝周建人、景宋＝許廣平等）。別名可帶 `from`／`to` 日期範圍與 `neg` 後接排除（如「景宋本」不算許廣平；「三弟婦」1927 年前歸羽太芳子、之後歸王蘊如，待核）。較長別名優先匹配，已遮蔽內山書店、丸善、《母親》。
+- 人物頁 `people/<id>.html`：生卒（有把握者才寫）、與魯迅關係、日記出現次數與逐年分布、首末次日期、相關日記（連當日錨點）、書信（《書信》集收信人對應；許廣平另連《兩地書》）、年譜提及（許譜附句，蔡譜只連不引）。`people/index.html` 分親人與朋友。不寫無來源的傳記；寫不出的留空。
+- 日記正文中，只為明確無歧義的別名加連結（`peoplelib.NOLINK` 與「待查」人物不連）。待確認清單見 `data/review/people.json`。
+- 搜尋新增「人物」區（Pagefind `people/`）。
