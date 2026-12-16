@@ -16811,8 +16811,9 @@
   "year": 1926,
   "yearBasis": "edited",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/小說舊聞鈔/三國志演義"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/05.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄入片段，據虛閣網全文替換"
   },
   "yearNote": "1926年出版"
  },
@@ -16841,8 +16842,9 @@
   "year": 1926,
   "yearBasis": "edited",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/小說舊聞鈔/三遂平妖傳"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/07.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄入片段，據虛閣網全文替換"
   },
   "yearNote": "1926年出版"
  },
@@ -16867,7 +16869,7 @@
   "collection": "xiaoshuojiuwen",
   "vol1938": 10,
   "kind": "學術",
-  "order": 10,
+  "order": 11,
   "year": 1926,
   "yearBasis": "edited",
   "source": {
@@ -16882,12 +16884,13 @@
   "collection": "xiaoshuojiuwen",
   "vol1938": 10,
   "kind": "學術",
-  "order": 11,
+  "order": 13,
   "year": 1926,
   "yearBasis": "edited",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/小說舊聞鈔/西遊記"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/12.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄入片段，據虛閣網全文替換"
   },
   "yearNote": "1926年出版"
  },
@@ -22314,5 +22317,533 @@
    "url": "https://commons.wikimedia.org/wiki/File:%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8604_(1948).pdf",
    "note": "掃描第 388–422 頁，OCR 初稿"
   }
+ },
+ {
+  "title": "英烈傳",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 10,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/09.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-012"
+ },
+ {
+  "title": "華光天王傳",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 12,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/11.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-013"
+ },
+ {
+  "title": "西遊補",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 14,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/13.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-014"
+ },
+ {
+  "title": "金瓶梅 玉嬌李",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 15,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/14.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-015"
+ },
+ {
+  "title": "續金瓶梅",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 16,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/15.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-016"
+ },
+ {
+  "title": "三保太監西洋記",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 17,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/16.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-017"
+ },
+ {
+  "title": "封神傳衍義",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 18,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/17.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-018"
+ },
+ {
+  "title": "水滸後傳",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 19,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/18.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-019"
+ },
+ {
+  "title": "今古奇觀",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 20,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/19.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-020"
+ },
+ {
+  "title": "今古奇聞",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 21,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/20.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-021"
+ },
+ {
+  "title": "聊齋志異",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 22,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/21.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-022"
+ },
+ {
+  "title": "女仙外史",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 23,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/22.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-023"
+ },
+ {
+  "title": "儒林外史",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 24,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/23.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-024"
+ },
+ {
+  "title": "野叟曝言",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 25,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/24.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-025"
+ },
+ {
+  "title": "紅樓夢",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 26,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/25.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-026"
+ },
+ {
+  "title": "夜譚隨錄",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 27,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/26.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-027"
+ },
+ {
+  "title": "耳食錄",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 28,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/27.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-028"
+ },
+ {
+  "title": "閱微草堂筆記",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 29,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/28.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-029"
+ },
+ {
+  "title": "六合內外瑣言 蟫史",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 30,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/29.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-030"
+ },
+ {
+  "title": "燕山外史",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 31,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/30.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-031"
+ },
+ {
+  "title": "品花寶鑑",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 32,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/31.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-032"
+ },
+ {
+  "title": "花月痕",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 33,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/32.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-033"
+ },
+ {
+  "title": "包公案",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 34,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/33.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-034"
+ },
+ {
+  "title": "施公案",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 35,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/34.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-035"
+ },
+ {
+  "title": "三俠五義",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 36,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/35.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-036"
+ },
+ {
+  "title": "青樓夢",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 37,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/36.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-037"
+ },
+ {
+  "title": "官場現形記",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 38,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/37.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-038"
+ },
+ {
+  "title": "二十年目睹之怪現狀",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 39,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/38.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-039"
+ },
+ {
+  "title": "源流",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 40,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/39.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-040"
+ },
+ {
+  "title": "評刻",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 41,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/40.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-041"
+ },
+ {
+  "title": "禁黜",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 42,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/41.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-042"
+ },
+ {
+  "title": "雜說",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 43,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/42.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-043"
+ },
+ {
+  "title": "引用書目",
+  "collection": "xiaoshuojiuwen",
+  "vol1938": 10,
+  "kind": "學術",
+  "order": 44,
+  "year": 1926,
+  "yearBasis": "edited",
+  "source": {
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/xsjw/46.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核"
+  },
+  "yearNote": "1926年出版",
+  "id": "xiaoshuojiuwen-044"
  }
 ]
