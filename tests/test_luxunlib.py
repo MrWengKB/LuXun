@@ -1,0 +1,33 @@
+import datetime as dt
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
+import luxunlib  # noqa: E402
+
+
+class LuxunlibTest(unittest.TestCase):
+    def setUp(self):
+        self.no = {d: n for d, n, _ in luxunlib.entries()}
+
+    def test_checked_points(self):
+        for (y, m, d), n in {(1932, 1, 1): 10757, (1932, 1, 30): 10786, (1932, 2, 1): 10787,
+                             (1933, 1, 1): 11122, (1934, 1, 1): 11487, (1935, 1, 1): 11852,
+                             (1936, 1, 1): 12217, (1936, 6, 5): 12373, (1936, 7, 1): 12374}.items():
+            self.assertEqual(self.no[dt.date(y, m, d)], n, (y, m, d))
+
+    def test_skipped(self):
+        self.assertNotIn(dt.date(1932, 1, 31), self.no)
+        for d in range(6, 31):
+            self.assertNotIn(dt.date(1936, 6, d), self.no)
+        self.assertIn(dt.date(1936, 10, 18), self.no)
+        self.assertNotIn(dt.date(1936, 10, 19), self.no)
+
+    def test_lost(self):
+        notes = {d: n for d, _, n in luxunlib.entries()}
+        self.assertEqual([d.day for d, n in notes.items() if n], [1, 2, 3, 4, 5])
+
+
+if __name__ == "__main__":
+    unittest.main()

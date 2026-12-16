@@ -20,6 +20,7 @@ from jinja2 import Environment, FileSystemLoader, StrictUndefined
 sys.path.insert(0, os.path.dirname(__file__))
 import lxcal  # noqa: E402
 import diary_links  # noqa: E402
+import luxunlib  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -329,7 +330,7 @@ def main():
         yi = year_meta(y)
         site.render("diary_year.html", f"diary/{y}.html", y=y, ym=yi, months=dict(sorted(months.items())),
                     meta=diary[y].get("meta", {}), nd=len(diary[y]["days"]), scanning=SCANNING.get(y), lib_url=LUXUNLIB_DIARY,
-                    lib_start=(f"https://luxunlib.com/documents/{LUXUNLIB_START[y]}/" if y in LUXUNLIB_START else None),
+                    ext_months=luxunlib.by_year().get(y), lib_start=(f"https://luxunlib.com/documents/{LUXUNLIB_START[y]}/" if y in LUXUNLIB_START else None),
                     prev=y - 1 if y - 1 in diary_years else None, next=y + 1 if y + 1 in diary_years else None)
     site.render("diary_index.html", "diary/index.html", diary_years=diary_years,
                 dcounts={y: len(diary[y]["days"]) for y in diary_years}, dmeta={y: diary[y].get("meta", {}) for y in diary_years},
