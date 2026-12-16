@@ -77,14 +77,28 @@ document.addEventListener('click', function (e) {
   if (open) { cur.removeAttribute('hidden'); a.setAttribute('aria-expanded', 'true'); a.classList.add('open'); }
 });
 
-// 日記首頁：點年份在年份列表下方展開該年十二個月（不換頁）；年頁由展開列內連結進入
-document.addEventListener('click', function (e) {
-  var a = e.target.closest && e.target.closest('.diary-years a[data-ym]');
-  if (!a) return;
-  e.preventDefault();
-  var cur = document.getElementById('ym-' + a.getAttribute('data-ym'));
-  var open = cur.hasAttribute('hidden');
-  document.querySelectorAll('.ym-panel').forEach(function (x) { x.setAttribute('hidden', ''); });
-  document.querySelectorAll('.diary-years a[data-ym]').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); x.classList.remove('open'); });
-  if (open) { cur.removeAttribute('hidden'); a.setAttribute('aria-expanded', 'true'); a.classList.add('open'); }
-});
+// 日記首頁：點年份彈出月份選單（四行三欄）；點外面、再點年份或按 Esc 關閉；年頁由彈窗內連結進入
+(function () {
+  function closeAll(focusBack) {
+    document.querySelectorAll('.ym-pop').forEach(function (x) { x.setAttribute('hidden', ''); x.style.left = ''; });
+    document.querySelectorAll('.diary-years a[data-ym]').forEach(function (x) {
+      if (focusBack && x.classList.contains('open')) x.focus();
+      x.setAttribute('aria-expanded', 'false'); x.classList.remove('open');
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('.diary-years a[data-ym]');
+    if (!a) { if (!(e.target.closest && e.target.closest('.ym-pop'))) closeAll(false); return; }
+    e.preventDefault();
+    var pop = document.getElementById('ym-' + a.getAttribute('data-ym'));
+    var open = pop.hasAttribute('hidden');
+    closeAll(false);
+    if (!open) return;
+    pop.removeAttribute('hidden'); a.setAttribute('aria-expanded', 'true'); a.classList.add('open');
+    var li = a.parentNode.getBoundingClientRect(), w = pop.offsetWidth, vw = document.documentElement.clientWidth;
+    var left = Math.max(8 - li.left, Math.min(0, vw - 8 - w - li.left));
+    pop.style.left = left + 'px';
+    var first = pop.querySelector('.ym-grid a'); if (first) first.focus({ preventScroll: true });
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(true); });
+})();
