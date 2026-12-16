@@ -36,6 +36,8 @@ class ScriptConvTest(unittest.TestCase):
         self.assertEqual(t2s["發"], "发")
         self.assertEqual(r["发"][0], "发")
         self.assertTrue(set("發髮") <= set(r["发"]))
+        self.assertEqual(set(r["為"]), set("為爲"))  # 異體互通
+        self.assertEqual(set(r.get("發", "發")), set("發"))  # 繁體字不反向擴展到簡體以外的字
         self.assertTrue(set("後") <= set(r["后"]))
 
 

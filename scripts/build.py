@@ -483,6 +483,16 @@ def main():
                     if f'id="{frag}"' not in f.read():
                         err(f"日記 {ld}《{lt}》連結錨點不存在：{lurl}")
 
+    # 孤兒頁：目錄中有、但本次建置沒產生的 HTML（資料改動後遺留的舊頁）
+    if not args.check:
+        made = set(site.written)
+        for sub in ("works", "nianpu", "diary", "s"):
+            for dp, _, fs in os.walk(os.path.join(ROOT, sub)):
+                for fn in fs:
+                    rel = os.path.relpath(os.path.join(dp, fn), ROOT).replace(os.sep, "/")
+                    if fn.endswith(".html") and rel not in made:
+                        warnings.append(f"孤兒頁（資料已不再產生）：{rel}")
+
     for wmsg in warnings[:20]:
         print("注意：", wmsg)
     if len(warnings) > 20:

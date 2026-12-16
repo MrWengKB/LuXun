@@ -118,18 +118,53 @@ def text_chars(html: str) -> set[str]:
     return s
 
 
+# 檢索字表（與 threekingdoms 的 make_fold_map.py 同一做法）
+# 純異體（互通，雙向）
+VARIANT = {
+    "劒": "劍", "甞": "嘗", "爲": "為", "羣": "群", "衆": "眾", "峯": "峰", "啓": "啟", "汙": "污", "歎": "嘆",
+    "竝": "並", "綫": "線", "鬭": "鬥", "鬦": "鬥", "覩": "睹", "説": "說", "鋭": "銳", "旣": "既", "氷": "冰",
+    "呉": "吳", "鑒": "鑑", "兑": "兌", "戸": "戶", "鷄": "雞", "賎": "賤", "徧": "遍", "彊": "強", "叄": "參",
+    "裡": "裏", "麤": "粗", "秖": "祇", "廼": "迺", "麯": "麴",
+}
+# 簡化合併（正體→簡體，單向）：輸入簡體字才擴展到各正體；輸入正體字只命中其自身及異體
+MERGE = {"於": "于", "裏": "里", "迺": "乃", "臺": "台", "麴": "曲", "祇": "只", "粗": "粗", "覩": "睹",
+         "戶": "户", "並": "并", "併": "并", "麤": "粗", "鑑": "鉴", "兌": "兑"}
+_jp2t = opencc.OpenCC("jp2t")
+
+
 def fold_table(chars: set[str]):
-    """檢索／摘要轉換用字表。
-    T2S：繁→簡 單字映射（只收單字對單字者，供前端把摘要轉成簡體顯示）。
-    R：簡→繁 擴展表。鍵為簡體字，值為本站實際出現過、並可化為該簡體字的字（含其自身）。
+    """搜尋頁用字表。
+    T2S：繁→簡單字映射，供前端把摘要轉簡體顯示。
+    R：查詢字展開表（鍵為任一出現的字，值為自身開頭的字集）：繁體字只配自身與異體，
+       簡體字另配各對應繁體；「着」「著」不參與，各自獨立。
     """
-    T2S, rev = {}, {}
+    chars = {c for c in chars if c not in PROTECT}
+    chars |= set(VARIANT) | set(VARIANT.values()) | set(MERGE)
+    S = {}
     for c in sorted(chars):
-        s = c if c in PROTECT else _t2s.convert(c)
-        if len(s) != 1:
-            continue
-        if s != c:
-            T2S[c] = s
-        rev.setdefault(s, set()).add(c)
-    R = {s: s + "".join(sorted(cs - {s}, key=ord)) for s, cs in rev.items() if cs - {s}}
-    return T2S, R
+        for cand in (_t2s.convert(c), _t2s.convert(_jp2t.convert(c))):
+            if cand != c and len(cand) == 1:
+                S[c] = cand
+                break
+    S.update({k: v for k, v in MERGE.items() if k != v})
+    var = dict(VARIANT)
+    for c in chars:
+        j = _jp2t.convert(c)
+        if j != c and len(j) == 1 and c not in var and c not in S:
+            var[c] = j
+    canon = lambda c: var.get(c, c)  # noqa: E731
+    groups = {}
+    for c in chars | set(S.values()):
+        groups.setdefault(canon(c), set()).add(c)
+    rev = {}
+    for t, sm in S.items():
+        rev.setdefault(sm, set()).add(canon(t))
+    R = {}
+    for c in chars | set(S.values()):
+        alts = set(groups.get(canon(c), {c}))
+        if not (canon(c) in S or c in S):  # 簡體（或無簡繁之分）字：擴展到所有化為它的正體及其異體
+            for t in rev.get(c, ()):
+                alts |= groups.get(t, {t})
+        if len(alts) > 1:
+            R[c] = c + "".join(sorted(alts - {c}, key=ord))
+    return dict(S), R
