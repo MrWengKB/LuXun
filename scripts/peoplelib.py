@@ -112,6 +112,14 @@ def link_names(html, date, matcher, linkable, prefix="../people/"):
     return "".join(out)
 
 
+def load_bios():
+    p = os.path.join(ROOT, "data/people/bios.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+
+
+BIOS = load_bios()
+
+
 def write_review(people, res):
     """data/review/people.json：待使用者確認的清單。"""
     cnt = lambda p: {"id": p["id"], "name": p["name"], "n": res[p["id"]]["n"], "days": len(res[p["id"]]["days"]),
@@ -141,6 +149,9 @@ def write_review(people, res):
             {"item": "「王立峨」", "note": "原誤標；日記只有「廖立峨」「立峨」，已改"},
             {"item": "陳子英／子英", "note": "「子英」單稱暫歸陳子英，日記內只連「陳子英」全名"},
         ],
+        "no_source": [dict(cnt(p), note="維基百科（中、日、英）與可讀取來源皆無條目，依規則暫不立頁；百度百科因安全驗證未能讀取，待確認")
+                      for p in sorted(people, key=lambda p: -res[p["id"]]["n"])
+                      if p["cat"] == "fr" and res[p["id"]]["n"] >= THRESHOLD and p["id"] not in BIOS],
         "below": [dict(cnt(p)) for p in sorted(people, key=lambda p: -res[p["id"]]["n"])
                   if p["cat"] == "fr" and res[p["id"]]["n"] < THRESHOLD],
     }
