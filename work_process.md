@@ -120,3 +120,8 @@ python3 scripts/diary_links.py    # 日記篇名連結清單；只在日記或�
 - 已繫年的作品與書信（寫作日期精確到日者；首次發表日為繫年依據者亦同）列在該日日頁；本站日記缺該日、但有作品繫於該日者，另生成「無日記條目」日頁。年譜頁不再列本年作品與書信（篇目仍可由全集各集目錄到達；年譜只留許譜、補註與「本年出版」）。
 - 日記句內書信連結：`scripts/diary_letters.py` 依 `data/review/shuxin-diary-links.json`、`letter-diary-links.json` 的配對，把連結掛在「寄／復／致／託…信」「得…信」的「信」字上，連結成功者去掉緊接的括號序號（如「（一）」「（14）」），未連結者再由 `strip_serials` 去掉信件句內其餘的純序號（《》書名後的卷期與非純序號括號不動）；整句沒有「信」字者才掛在「…發」詞組。只在渲染時處理，不改 `data/diary`；未連結而被去掉序號者列於 `data/review/diary-serials.json`。
 - 搜尋：每日頁各自一筆（`diary/` 區）；年頁不入索引。
+
+## 魯迅小傳
+
+- `scripts/fetch_xiaozhuan.py` 抓取繁中維基百科〈魯迅〉條目（zh-tw 字詞轉換），擷取導言與「生平」「著作」「語文素養」「寫作目的」「愛好」「思想傾向和政治觀點」「曾用筆名」為純文本，寫入 `data/xiaozhuan.json`；不收「評價」「言論爭議」及「相關」以下各節。維基 API 限流時可先存檔再讀入。
+- `build.py` 以 `templates/xiaozhuan.html` 產生 `xiaozhuan/index.html`（含簡體頁），並納入搜尋索引。
