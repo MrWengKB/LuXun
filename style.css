@@ -105,9 +105,13 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
 .is-target { outline-color: #000; }
 
 /* 年譜總表 */
-.year-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
-.year-table th, .year-table td { padding: .3rem .5rem; border-bottom: 1px solid var(--line); text-align: left; }
-.year-table th { font-family: var(--sans); font-size: .8rem; color: var(--ink-2); }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.year-table { width: 100%; border-collapse: collapse; font-size: .95rem }
+.year-table th { padding: .3rem .5rem; border-bottom: 1px solid var(--line); text-align: left; font-family: var(--sans); font-size: .8rem; color: var(--ink-2); white-space: nowrap; }
+.year-table td { padding: 0; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+.year-table .row-link { display: block; padding: .3rem .5rem; color: inherit; text-decoration: none; }
+.year-table tbody tr:hover td, .year-table tbody tr:focus-within td { background: var(--paper-2); }
+.year-table .row-link:focus-visible { outline: 2px solid var(--red); outline-offset: -2px; }
 
 /* 全集 */
 .coll-list { columns: 2 14rem; padding-left: 1.2rem; }
