@@ -320,3 +320,5 @@ em.pick { font-style: normal; text-emphasis: filled dot; text-emphasis-position:
 .shu-para { text-indent: 2em; margin: .6rem 0; }
 .shu-index td { padding: .3rem .5rem; }
 @media (max-width: 36rem) { .shu-table th:last-child, .shu-table td.sm { min-width: 6rem; } }
+.shu-addr,.shu-fn{font-size:.95em;line-height:1.8}
+.shu-addr{padding-left:1.2em}

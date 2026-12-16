@@ -22,18 +22,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "shuzhang")
 sys.path.insert(0, os.path.dirname(__file__))
 
-N = "〇○零一二三四五六七八九十百乙"            # 數字（含原文用的「○」「〇」與排印誤字「乙」）
+N = "〇○零一二三四五六七八九十百乙壹"            # 數字（含原文用的「○」「〇」與排印誤字「乙」）
 D = "〇○零一二三四五六七八九乙"                # 小數位
-BR = r"(?:［[^］]*］|\[[^\]]*\])"
+BR = r"(?:［[^］]*］|\[[^\]]*\]|〖[^〗]*〗)"
 DEC = rf"(?:[{D}]|〔[{D}]〕)"               # 方括號校注
-PRICE = rf"(?P<int>(?:见泉)?(?:〔[{N}]+〕|[{N}]+))·(?P<dec>(?:{DEC}{BR}?){{2,3}})"
-PRICE2 = rf"(?P<int>(?:见泉)?(?:〔[{N}]+〕|[{N}]+))·(?P<dec>(?:{DEC}{BR}?){{2}})"
-SUBT = rf"(?:见泉)?[{N}]+·[{D}]{{3,4}}"
+PRICE = rf"(?P<int>(?:见泉|豫约|预约)?(?:〔[{N}]+〕|(?:[{N}](?:{BR})?)+))·(?P<dec>(?:{DEC}{BR}?){{2,3}})"
+PRICE2 = rf"(?P<int>(?:见泉|豫约|预约)?(?:〔[{N}]+〕|(?:[{N}](?:{BR})?)+))·(?P<dec>(?:{DEC}{BR}?){{2}})"
+SUBT = rf"(?:见泉|豫约|预约)?[{N}]+·[{D}]{{3,4}}"
 MONTH = r"(?:正|十[二一乙]|十|[一二三四五六七八九乙])"
 DAY = r"(?:[二三]?十[一二三四五六七八九]?|[廿卅][一二三四五六七八九]?|[一二三四五六七八九])"
-DATE = rf"[〔\[［]?{MONTH}{BR}?月{DAY}{BR}?日[〕\]］]?"
+DATE = rf"[〔〖\[［]?{MONTH}{BR}?月{DAY}{BR}?日[〕〗\]］]?"
 DATE_RE = re.compile(DATE)
-UNIT = "册枚本卷叶部纸帖张种坐分"
+UNIT = "册枚本卷叶部纸帖张种坐分幅帙函组"
 MONTHS = {"正": 1, "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10, "十一": 11, "十二": 12, "十乙": 11, "乙": 1}
 FOOT = re.compile(r"^(?:书帐)?总计|^本年|^审自|^平均|^平匀|^一年共用")
 KANA = re.compile(r"[぀-ヿ]")
@@ -83,20 +83,22 @@ def _num(s: str) -> int | None:
 
 def resolve_date(text: str):
     """日期原文 → (月, 日, 是否經方括號校注改讀)。方括號內為編者校正字，替換其前一字（組）。"""
-    t = text.strip("〔〕[]［］")
+    t = text.strip("〔〕〖〗[]［］")
     m = re.fullmatch(rf"({MONTH})({BR})?月({DAY})({BR})?日", t)
     if not m:
         return None
     mo, mbr, dy, dbr = m.groups()
     fixed = False
     if mbr:
-        mo = re.sub(r"[\[\]［］]", "", mbr)
+        mo = re.sub(r"[\[\]［］〖〗]", "", mbr)
         fixed = True
     if dbr:
         fixed = True
-        inner = re.sub(r"[\[\]［］]", "", dbr)
+        inner = re.sub(r"[\[\]［］〖〗]", "", dbr)
         if inner and len(inner) >= 2:
             dy = inner
+        elif dy.endswith("十"):
+            dy = dy + inner
         elif len(dy) > 1:
             dy = dy[:-1] + inner
         else:
@@ -116,7 +118,8 @@ def split_price(tok_from_price: str):
     if m2:
         rest = tok_from_price[m2.end():]
         rest_tok = rest.split()[0] if rest.split() else ""
-        if rest == "" or rest[0].isspace() or DATE_RE.match(rest) or (re.fullmatch(SUBT, rest_tok) and rest_tok[0] not in "〇○"):
+        if rest == "" or rest[0].isspace() or DATE_RE.match(rest) or (re.match(rf"(?:{SUBT})(?:{DATE})?$", rest_tok) and rest_tok[0] not in "〇○") \
+                or (re.fullmatch(rf"[{N}]{{2,}}·[{D}]{{2,4}}", rest_tok) and rest_tok[0] not in "〇○"):
             return m2.group(0), rest
     m3 = re.match(PRICE, tok_from_price)
     if m3:
@@ -136,7 +139,7 @@ def parse_item(line: str):
     name_end = None
     rest = ""
     for t in toks:
-        if re.match(rf"^(?:见泉)?(?:〔[{N}]+〕|[{N}]+)·(?:[{D}]|〔[{D}]〕)", t.group(0)):
+        if re.match(rf"^(?:见泉|豫约|预约)?(?:〔[{N}]+〕|(?:[{N}](?:{BR})?)+)·(?:[{D}]|〔[{D}]〕)", t.group(0)):
             p, after = split_price(line[t.start():])
             if p and not DATE_RE.search(line[:t.start()]) and not (len(line[:t.start()]) > 60 and re.fullmatch(SUBT, p)):
                 price, rest, name_end = p, after, t.start()
@@ -174,7 +177,11 @@ def parse_item(line: str):
             pass
     rest = rest.strip()
     sub = pre_sub
-    m = None if pre_sub else re.search(rf"(?<=日)((?:见泉)?[{N}]+·[{D}]{{2,4}})$", rest) or re.search(rf"({SUBT})$", rest)
+    if not sub:
+        m0 = re.match(rf"({SUBT})(?=(?:{DATE}))", rest) or re.fullmatch(rf"([{N}]{{2,}}·[{D}]{{2,4}})", rest)
+        if m0 and rest[0] not in "〇○":      # 月計在日期之前（「二·五〇一五〇·三〇〇十月三十一日」）或兩位小數的月計
+            sub, rest = m0.group(1), rest[m0.end():].strip()
+    m = None if pre_sub else re.search(rf"(?<=日)((?:见泉|豫约|预约)?[{N}]+·[{D}]{{2,4}})$", rest) or re.search(rf"({SUBT})$", rest)
     if m and (m.start() == 0 or not re.search(rf"[{N}]$", rest[:m.start()]) or True):
         # 價錢黏月計（如「一·四○六八·○○○」）：價錢已在 split_price 取兩位，此處 rest 即月計本身
         sub = m.group(1)
@@ -185,6 +192,10 @@ def parse_item(line: str):
     if dm:
         date = dm.group(0)
         note_pre, note_post = rest[:dm.start()].strip(), rest[dm.end():].strip()
+        pm = re.fullmatch(rf"((?:[{N}](?:{BR})?)+·[{D}]{{2}})", note_post.split()[-1]) if note_post and not price else None
+        if pm:                       # 日期在前、價錢在後（「五月二十日 二四·○○」）
+            price = pm.group(1)
+            note_post = note_post[:note_post.rfind(pm.group(1))].strip()
     else:
         note_pre = rest
     return {"name": name, "price": price or "", "date": date, "note": " ".join(x for x in (note_pre, note_post) if x),
@@ -192,12 +203,26 @@ def parse_item(line: str):
 
 
 def parse(raw: str, year: int):
-    lines = [l.rstrip() for l in raw.replace("\r", "").split("\n")]
+    lines = []
+    for l in raw.replace("\r", "").split("\n"):
+        l = l.rstrip()
+        st = l.strip().strip("\u3000")
+        if lines and st and not l.startswith("\u3000"):
+            prev = lines[-1].strip()
+            # 折行：單獨成行的日期，或前一條尚無價錢的單獨價錢，併回上一行
+            if re.fullmatch(DATE, st) or (re.fullmatch(rf"(?:[{N}](?:{BR})?)+·[{D}]{{2,4}}", st) and prev
+                    and parse_item(prev)["price"] == "" and not DATE_RE.search(prev) and not re.fullmatch(SUBT, prev)
+                    and not FOOT.match(prev) and not prev.endswith("书帐")):
+                lines[-1] = lines[-1] + " " + st
+                continue
+        lines.append(l)
     out = {"year": year, "title": "", "blocks": []}
     review = []
     cur_md = None
     footer = False
     para_mode = False
+    addr = False
+    prev_md = None
     blocks = out["blocks"]
     for ln in lines:
         s = ln.strip().strip("　").strip()
@@ -208,6 +233,17 @@ def parse(raw: str, year: int):
             continue
         if s == "鲁迅" and not blocks:
             continue
+        if re.match(r"^\[\d+\]", s):
+            blocks.append({"t": "fn", "text": s})
+            continue
+        if s == "居帐":
+            blocks.append({"t": "head", "text": s})
+            addr = True
+            continue
+        if addr and s != "书帐":
+            blocks.append({"t": "addr", "text": s})
+            continue
+        addr = False
         if s == "西牖书钞":
             blocks.append({"t": "head", "text": s})
             para_mode = footer = True
@@ -220,7 +256,7 @@ def parse(raw: str, year: int):
         if footer:
             blocks.append({"t": "foot", "text": s})
             continue
-        if re.search(r"书帐$", s) and "·" not in s and not re.search(rf"[{N}]{{3}}", s):
+        if re.search(r"[书居]帐$", s) and "·" not in s and not re.search(rf"[{N}]{{3}}", s):
             blocks.append({"t": "head", "text": s})
             continue
         if re.fullmatch(SUBT, s):
@@ -239,12 +275,17 @@ def parse(raw: str, year: int):
             r = resolve_date(d)
             if r:
                 cur_md = f"{r[0]:02d}-{r[1]:02d}"
+                if prev_md and cur_md < prev_md:
+                    review.append({"year": year, "line": s, "why": f"日期倒序（前一個明寫日期為 {prev_md}），照錄，沿用以行序為準"})
+                prev_md = cur_md
                 fixed = r[2]
             else:
                 review.append({"year": year, "line": s, "why": "日期無法解析"})
         row = {"t": "item", "name": it["name"], "price": it["price"], "date": d, "note": it["note"], "md": cur_md}
         if it["notepre"] and it["notepre"] != it["note"]:
             row["notepre"] = it["notepre"]
+        if d and d[0] in "〔〖[［" and not fixed:
+            review.append({"year": year, "line": s, "why": "日期為編者括號補記（〔〕〖〗[]），照錄"})
         if fixed:
             row["fixed"] = True
             review.append({"year": year, "line": s, "why": "日期含方括號校注，連結依校注讀法"})
@@ -297,6 +338,7 @@ def layout(data):
     item 列帶 first（該日期在本年頁的第一列，掛錨點 d-YYYY-MM-DD）、inherit（日期沿用上一條）。"""
     y = data["year"]
     secs, cur, seen = [], None, set()
+    fns, fn_sec = [], None
 
     def new(head=None, kind="table"):
         nonlocal cur
@@ -307,7 +349,7 @@ def layout(data):
     for b in data["blocks"]:
         t = b["t"]
         if t == "head":
-            new(b["text"], "para" if b["text"] in ("西牖書鈔", "西牖书钞") else "table")
+            new(b["text"], "para" if b["text"] in ("西牖書鈔", "西牖书钞") else "addr" if b["text"] in ("居帳", "居帐") else "table")
             continue
         if cur is None:
             new()
@@ -320,12 +362,23 @@ def layout(data):
                 mo, dy = b["md"].split("-")
                 row["md_text"] = f"{cn_num(int(mo))}月{cn_num(int(dy))}日"
             cur["rows"].append(row)
+        elif t == "addr":
+            if cur["kind"] != "addr":
+                cur["kind"] = "addr"
+            cur["rows"].append(b)
+        elif t == "fn":
+            if not fns:
+                fns.append(b)
+                fn_sec = {"head": "居帳腳註", "kind": "fn", "rows": [], "foot": []}
+            fn_sec["rows"].append(b)
         elif t in ("sub", "child"):
             cur["rows"].append(b)
         elif t == "foot":
             cur["foot"].append(b["text"])
         elif t == "para":
             cur["rows"].append(b)
+    if fn_sec:
+        secs.append(fn_sec)
     return secs
 
 

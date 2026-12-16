@@ -17,6 +17,10 @@
 {% if s.head %}<h2>{{ s.head }}</h2>{% endif %}
 {% if s.kind == 'para' %}
 {% for r in s.rows %}<p class="shu-para">{{ r.text }}</p>{% endfor %}
+{% elif s.kind == 'addr' %}
+<ul class="shu-addr">{% for r in s.rows %}<li>{{ r.text }}</li>{% endfor %}</ul>
+{% elif s.kind == 'fn' %}
+<ol class="shu-fn" style="list-style:none;padding-left:0">{% for r in s.rows %}<li>{{ r.text }}</li>{% endfor %}</ol>
 {% elif s.rows %}
 <div class="table-scroll">
 <table class="shu-table">
