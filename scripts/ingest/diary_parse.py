@@ -1,6 +1,7 @@
 import re,ws,json,sys,calendar
 sys.path.insert(0,'/home/user/work')
 import extract
+import footnote_marks
 PAGES=['壬子日記','癸丑日記','甲寅日記','乙卯日記','丙辰日記','丁巳日記','戊午日記','己未日記','日記第九','日記第十','日記十一','日記十二','日記十三','日記十四','日記十五','日記十六','日記十七','日記十八','日記十九','日記二十']
 MON={'正':1,'一':1,'二':2,'三':3,'四':4,'五':5,'六':6,'七':7,'八':8,'九':9,'十':10,'十一':11,'十二':12}
 Z='〇一二三四五六七八九'
@@ -31,7 +32,7 @@ def parse(title,year):
         body=re.split(r'^=+\s*[註注]釋\s*=+\s*$',body,flags=re.M)[0]
         body=re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]',r'\1',body)
         body=body.replace("'''",'').replace("''",'')
-        body=re.sub(r'〔\d+〕','\u0001',body)
+        body=footnote_marks.to_marks(body)  # 註腳號碼含「 4]」「〔2 〕」等變體，見 footnote_marks.py
         body=body.replace('\u3000',' ')
         mdays=calendar.monthrange(year,mo)[1]
         units=[]  # [explicit day or None, text]
@@ -111,6 +112,7 @@ def place(units,year,mo,problems):
         last=0
         for dd,txt,inf in out:
             txt=txt.replace('\u0001','').strip(); txt=re.sub(r'\s+',' ',txt)
+            for lo in footnote_marks.leftovers(txt): problems.append((mo,'疑似註腳殘留',lo))
             fixed=None
             if dd<=last:
                 fixed=dd; dd=last+1
