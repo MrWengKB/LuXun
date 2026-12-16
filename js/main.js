@@ -30,3 +30,11 @@
     if (a) location.href = a.href;
   });
 })();
+
+// 年譜總表：Safari 等不支援 tr 作定位容器時，點整行任何位置亦可跳轉
+document.addEventListener('click', function (e) {
+  var tr = e.target.closest && e.target.closest('.year-table tbody tr');
+  if (!tr || e.target.closest('a')) return;
+  var a = tr.querySelector('a.row-link');
+  if (a) location.href = a.href;
+});

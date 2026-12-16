@@ -158,3 +158,9 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
 .diary-day .work-ref { margin-left:.6em; font-size:.9em; }
 .month-nav a { margin-right:.6em; }
 .diary-day:target { background:#e8e8e8; }
+
+/* 年譜總表：整行可點（含空白處） */
+.year-table tbody tr { position: relative; cursor: pointer; }
+.year-table td:first-child .row-link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.year-table .row-link:focus-visible { outline: none; }
+.year-table tbody tr:focus-within { outline: 2px solid var(--red); outline-offset: -2px; }
