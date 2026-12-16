@@ -178,3 +178,6 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
 .year-table td:first-child .row-link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .year-table .row-link:focus-visible { outline: none; }
 .year-table tbody tr:focus-within { outline: 2px solid var(--red); outline-offset: -2px; }
+
+/* 詩歌／韻文：逐行換行、不縮排、不兩端對齊 */
+.text .verse { text-indent: 0; text-align: left; margin: 1.1em 0; padding-left: 1em; line-height: 2.1; word-break: normal; overflow-wrap: anywhere; }

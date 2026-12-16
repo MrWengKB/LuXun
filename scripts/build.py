@@ -54,6 +54,59 @@ def load_text(work):
     return None
 
 
+VERSE_MAXLEN = 24  # 非詩類作品中，段內各行皆不超過此字數且至少兩行者視為韻文
+
+
+def _plain(h):
+    return re.sub(r"<[^>]+>", "", h)
+
+
+def _verse_lines(body):
+    """把段落內容依 <br> 拆行，去除行首全形空格／行尾空白，丟棄空行。"""
+    lines = re.split(r"<br\s*/?>", body)
+    out = []
+    for l in lines:
+        l = re.sub(r"^[\s\u3000]+|[\s\u3000]+$", "", l)
+        if _plain(l).strip():
+            out.append(l)
+    return out
+
+
+def format_verse(html, is_poem):
+    """韻文排版：詩類作品整篇處理，其他作品只處理「多行短句」段落。
+    輸出 <p class="verse">，各行以 <br> 逐行換行；樣式見 style.css 的 .verse。"""
+    if is_poem:
+        # <dl><dd>…</dd></dl> 舊式縮排寫法（含巢狀錯誤）→ 一節一段
+        if "<dl" in html:
+            html = re.sub(r"</?dl>", "\x01", html)
+            html = re.sub(r"<dd>", "", html)
+            html = html.replace("</dd>", "<br>")
+            parts = [p for p in html.split("\x01") if _plain(p).strip()]
+            html = "\n".join(p if "<p" in p else "<p>" + p + "</p>" for p in parts)
+
+    def para(m):
+        attrs, body = m.group(1), m.group(2)
+        if "class=" in attrs:
+            return m.group(0)
+        lines = _verse_lines(body)
+        if not lines:
+            return ""
+        longest = max(len(_plain(l)) for l in lines)
+        if is_poem:
+            verse = longest <= 40 or len(lines) > 1
+        else:
+            verse = len(lines) >= 2 and longest <= VERSE_MAXLEN
+        if not verse:
+            return m.group(0)
+        return '<p class="verse">' + "<br>\n".join(lines) + "\n</p>"
+
+    html = re.sub(r"<p([^>]*)>(.*?)</p>", para, html, flags=re.S)
+    if is_poem:
+        html = re.sub(r"\n\s*<br>\s*(?=\n|$)", "\n", html)  # 段落之間游離的 <br>
+        html = re.sub(r"(?m)^[\s\u3000]+$", "", html)
+    return html
+
+
 def date_sort_key(d):
     """日期字串（YYYY、YYYY-MM、YYYY-MM-DD）排序鍵；月份不明者排最後。"""
     if not d:
@@ -226,6 +279,7 @@ def main():
             text = load_text(w)
             if text is None:
                 continue
+            text = format_verse(text, w.get("kind") == "詩")
             site.render("work.html", w["url"], w=w, c=c, text=text,
                         prev=items[j - 1] if j else None,
                         next=items[j + 1] if j + 1 < len(items) else None,
