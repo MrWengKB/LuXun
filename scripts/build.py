@@ -161,6 +161,8 @@ def main():
     translations = load("translations.json", [])
     appendix = load("appendix.json", [])
     diary_years = sorted(int(os.path.basename(p)[:4]) for p in glob.glob(os.path.join(DATA, "diary", "*.json")))
+    diary = {y: load(f"diary/{y}.json", {"days": [], "meta": {}}) for y in diary_years}
+    diary_dates = {d["date"] for y in diary_years for d in diary[y]["days"]}
 
     validate_years(years)
     validate_works(works, collections)
@@ -210,7 +212,7 @@ def main():
                     published=published_by_year.get(y, []),
                     prev=all_years[i - 1] if i else None,
                     next=all_years[i + 1] if i + 1 < len(all_years) else None,
-                    all_years=all_years, diary=y in diary_years,
+                    all_years=all_years, diary=y in diary_years, diary_n=len(diary[y]["days"]) if y in diary_years else 0,
                     nwork=sum(len(g["rows"]) for g in groups))
     counts = {y: len(v) for y, v in works_by_year.items()}
     site.render("nianpu_index.html", "nianpu/index.html", all_years=all_years, counts=counts,
@@ -227,7 +229,7 @@ def main():
             site.render("work.html", w["url"], w=w, c=c, text=text,
                         prev=items[j - 1] if j else None,
                         next=items[j + 1] if j + 1 < len(items) else None,
-                        diary_years=diary_years)
+                        diary_years=diary_years, diary_dates=diary_dates)
     vols = defaultdict(list)
     for c in collections:
         vols[c.get("vol1938") or 0].append(c)
@@ -246,7 +248,23 @@ def main():
         if ps:
             t["prefaces"] = [{"title": p["title"], "url": "../works/" + p["url"]} for p in ps]
     site.render("translations.html", "works/translations.html", translations=sorted(translations, key=lambda t: (t.get("vol1938") or 0, t["id"])))
-    site.render("diary_index.html", "diary/index.html", diary_years=diary_years)
+    works_by_date = defaultdict(list)
+    for w in works:
+        wd = (w.get("written") or {}).get("date")
+        if wd and len(wd) == 10 and wd in diary_dates:
+            works_by_date[wd].append(w)
+    for y in diary_years:
+        months = defaultdict(list)
+        for d in diary[y]["days"]:
+            d["works"] = [w for w in works_by_date.get(d["date"], [])]
+            d["day"] = int(d["date"][8:])
+            months[int(d["date"][5:7])].append(d)
+        yi = year_meta(y)
+        site.render("diary_year.html", f"diary/{y}.html", y=y, ym=yi, months=dict(sorted(months.items())),
+                    meta=diary[y].get("meta", {}), nd=len(diary[y]["days"]),
+                    prev=y - 1 if y - 1 in diary_years else None, next=y + 1 if y + 1 in diary_years else None)
+    site.render("diary_index.html", "diary/index.html", diary_years=diary_years,
+                dcounts={y: len(diary[y]["days"]) for y in diary_years}, dmeta={y: diary[y].get("meta", {}) for y in diary_years})
 
     # 首頁、關於
     site.render("index.html", "index.html", all_years=all_years, counts=counts,
@@ -277,6 +295,15 @@ def main():
                     wh = f.read()
                 if f"nianpu/{y}.html#w-{w['id']}" not in wh:
                     err(f"作品頁 {w['url']} 未連回 {y} 年譜")
+
+    # 日記連結驗證
+    import re as _re
+    for w in works:
+        wd = (w.get("written") or {}).get("date")
+        if wd and len(wd) == 10 and wd in diary_dates and not args.check:
+            with open(os.path.join(ROOT, f"diary/{wd[:4]}.html"), encoding="utf-8") as f:
+                if f'id="d-{wd}"' not in f.read():
+                    err(f"日記 {wd[:4]} 年頁缺少錨點 d-{wd}")
 
     for wmsg in warnings[:20]:
         print("注意：", wmsg)

@@ -145,3 +145,10 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
 .conv { font-size: .85em; color: #8a6a3b; }
 .draft-note { background:#fff6e0; border-left:4px solid #d9a441; padding:.6em 1em; text-indent:0 !important; }
 .pgno { color:#999; font-size:.8em; margin-right:.3em; }
+.diary-day { margin: .5em 0; padding-left: 4.5em; text-indent: -4.5em; }
+.diary-day .dd { display:inline-block; width:3.8em; text-indent:0; font-weight:bold; }
+.diary-day .wx { color:#6a7a5a; }
+.diary-day .flag { color:#b06a00; cursor:help; }
+.diary-day .work-ref { margin-left:.6em; font-size:.9em; }
+.month-nav a { margin-right:.6em; }
+.diary-day:target { background:#fff6d8; }
