@@ -243,9 +243,9 @@ def validate_works(works, collections):
 
 LUXUNLIB_DIARY = "https://luxunlib.com/diary/"
 # 日記缺漏：正在解析掃描中，將陸續補入。1922 年為原稿已佚，維持許壽裳摘錄斷片說明。
-LUXUNLIB_START = {1933: 11122, 1934: 11487, 1935: 11852, 1936: 12217}  # 各年 1 月 1 日單則頁
+LUXUNLIB_START = {1934: 11487, 1935: 11852, 1936: 12217}  # 各年 1 月 1 日單則頁
 SCANNING = {
-    **{y: f"{y} 年日記正文尚未錄入" for y in range(1933, 1937)},
+    **{y: f"{y} 年日記正文尚未錄入" for y in range(1934, 1937)},
 }
 
 
