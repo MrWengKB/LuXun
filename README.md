@@ -56,3 +56,9 @@ python3 scripts/diary_links.py    # 日記篇名連結清單；只在日記或�
 
 - **搜尋**：Pagefind 1.6.0（固定版本）。`scripts/build_search.py` 分全集、年譜、日記三份索引輸出到 `pagefind/<區>/`（共約 14 MB），搜尋頁 `search.html` 與 `js/search.js` 依選取的區才載入對應索引。日記以每日的 `<h3 id="d-日期">` 作錨點，結果可直接跳到當天。索引內容由模板上的 `data-pagefind-*` 屬性決定；同一機器重建結果相同，但不同機器上檔名可能不同，所以 CI 只驗證索引可建置、不比對索引檔；改動 HTML 後請在本機重跑 `build_search.py` 並一併提交。頁首導覽有「搜尋」，首頁有搜尋框。
 - **日記篇名連結**：日記裡的《…》若與集名、譯作書目或單篇篇名完全相同，由 `scripts/diary_links.py` 產生 `data/review/diary-links.json`。高信心者（`auto`：集名；譯本書名；四字以上且年份相近的單篇）建置時直接加連結；同名多篇、書名過泛（如《故鄉》《小引》《後記》）或年份對不上者為 `pending`，不加連結。人工把 `pending` 改成 `confirmed`（加連結）或 `rejected`，多個候選時把要用的放第一位，再執行 `build.py`；重跑 `diary_links.py` 會保留人工決定。沒有篇名的「作文一篇」不在清單內。
+## 階段六：據 1938 年版掃描頁補錄缺篇
+
+- `scripts/ingest/supplement.py`：維基文庫沒有的篇目，改用 Commons《魯迅全集NN (1948).pdf》掃描頁，經 ocr.wmcloud.org（Google engine，zh-Hant）辨識，清洗頁碼、版心後寫入 `data/texts`，並登記 `works.json`。
+- 已補：《唐宋傳奇集》48 篇（卷十 p.199–476）、《會稽郡故書雜集》7 種、《古小說鉤沈》6 種、《兩地書》第三集、〈無禮與非禮〉、〈現代電影與有產階級〉。
+- OCR 限制：原書標點全部遺失；直排段落分界未還原；會稽與鉤沈各種注文密排，只保留辨識成句的長行。每篇頁首標「OCR 初稿，待校」，每頁以〔掃描頁N〕標明原圖位置。保留 1938 年版舊式用字。
+- 仍缺：見 `data/review/stage2.json` 的 `missing`（《小說舊聞鈔》英烈傳、華光天王傳正文過短，補遺古籍序跋兩篇，補遺譯文序跋多篇）。
