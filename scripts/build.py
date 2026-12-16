@@ -464,9 +464,9 @@ def main():
         months = defaultdict(list)
         for d in diary[y]["days"]:
             txt = d.get("raw") or d["text"]   # raw＝日記原文（含括號序號）；序號只在連結成功後於渲染時去掉
-            lks = [{"sentence": x["sentence"], "url": f"works/liangdishu/{p['work']}.html#{p['anchor']}", "sender_is_lu": p["sender"] == "魯迅"}
+            lks = [{"sentence": x["sentence"], "url": f"works/liangdishu/{p['work']}.html#{p['anchor']}", "sender_is_lu": p["sender"] == "魯迅", "names": ["廣平", "景宋"]}
                    for p in letter_pairs for x in p.get("dsent", []) if x["date"] == d["date"]]
-            lks += [{"sentence": x["sentence"], "url": f"works/shuxin/{p['work']}.html", "sender_is_lu": True}
+            lks += [{"sentence": x["sentence"], "url": f"works/shuxin/{p['work']}.html", "sender_is_lu": True, "names": shuxin_links.aliases(p["recipient"])}
                     for p in shuxin_pairs for x in p.get("dsent", []) if x["date"] == d["date"]]
             marked, _done = diary_letters.inline(txt, lks)
             marked, gone = diary_letters.strip_serials(marked)   # 未連到本站書信者，編號亦去掉
