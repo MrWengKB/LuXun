@@ -223,3 +223,13 @@ a.pn { text-decoration-style: dotted; text-decoration-color: #777; }
 .diary-page .diary-day { padding-left: 0; text-indent: 0; margin: 1rem 0; }
 .diary-page h1 small { font-size: .55em; color: #444; font-weight: normal; }
 .letter-inline { text-decoration: underline; text-underline-offset: .2em; }
+
+/* 凡例 */
+.fanli-toc { background: var(--bg-2, #f6f6f4); border: 1px solid var(--line); padding: .6rem 1rem; margin: 1rem 0 1.5rem; }
+.fanli-toc ol { margin: 0; padding-left: 1.4rem; columns: 2 14rem; }
+.fanli-toc li { margin: .15rem 0; }
+.fanli h2 { margin-top: 2rem; }
+.fanli ol.fl { padding-left: 1.6rem; }
+.fanli ol.fl > li { margin: .45rem 0; }
+.fanli code { font-size: .85em; overflow-wrap: anywhere; }
+.fanli { overflow-wrap: anywhere; }

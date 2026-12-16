@@ -7,7 +7,7 @@
 ## 結構
 
 - `data/`：內容資料（`years.json` 年譜、`collections.json` 集、`works.json` 篇目與繫年、`texts/` 正文、`diary/` 日記）
-- `templates/`：Jinja2 版型
+- `templates/`：Jinja2 版型（站內「凡例」頁為 `templates/fanli.html`，舊網址 `about.html` 留跳轉）
 - `scripts/`：`lxcal.py` 紀年、干支、農曆換算；`gen_years.py` 產生年份資料；`build.py` 建置與驗證
 - `tests/`：單元測試
 - 產出：`index.html`、`nianpu/`、`works/`、`diary/`（由建置腳本產生，直接提交，GitHub Pages 由 main 根目錄發布）

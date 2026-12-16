@@ -25,7 +25,7 @@
     <a href="{{ root }}nianpu/index.html"{% if path.startswith('nianpu/') %} aria-current="page"{% endif %}>年譜</a>
     <a href="{{ root }}diary/index.html"{% if path.startswith('diary/') %} aria-current="page"{% endif %}>日記</a>
     <a href="{{ root }}people/index.html"{% if path.startswith('people/') %} aria-current="page"{% endif %}>人物</a>
-    <a href="{{ root }}about.html"{% if path == 'about.html' %} aria-current="page"{% endif %}>說明</a>
+    <a href="{{ root }}fanli.html"{% if path == 'fanli.html' %} aria-current="page"{% endif %}>凡例</a>
     <a href="{{ root }}search.html"{% if path == 'search.html' %} aria-current="page"{% endif %}>搜尋</a>
     <a class="script-toggle" data-script="{{ 't' if simp else 's' }}" href="{{ other }}" lang="{{ 'zh-Hant' if simp else 'zh-Hans' }}" title="{{ '切換為繁體' if simp else '切換為簡體' }}" aria-label="{{ '切換為繁體' if simp else '切換為簡體' }}">{{ '繁' if simp else '简' }}</a>
   </nav>
@@ -35,7 +35,7 @@
 {% block main %}{% endblock %}
 </main>
 <footer class="site-footer">
-  <p>魯迅（1881–1936）著作已屬公有領域。正文錄自<a href="https://zh.wikisource.org/wiki/Author:%E9%AD%AF%E8%BF%85">維基文庫</a>（CC BY-SA 4.0），經繁體校訂；年譜正文為許壽裳編《魯迅先生年譜》（1937）。詳見<a href="{{ root }}about.html">說明</a>。{% if simp %}本簡體版由繁體文本經 OpenCC t2s 轉換而成，非原書字形；引用請以繁體版為準。{% endif %}</p>
+  <p>魯迅（1881–1936）著作已屬公有領域。正文錄自<a href="https://zh.wikisource.org/wiki/Author:%E9%AD%AF%E8%BF%85">維基文庫</a>（CC BY-SA 4.0），經繁體校訂；年譜正文為許壽裳編《魯迅先生年譜》（1937）。詳見<a href="{{ root }}fanli.html">凡例</a>。{% if simp %}本簡體版由繁體文本經 OpenCC t2s 轉換而成，非原書字形；引用請以繁體版為準。{% endif %}</p>
 </footer>
 </body>
 </html>

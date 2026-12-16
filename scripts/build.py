@@ -531,7 +531,8 @@ def main():
     # 首頁、關於
     site.render("index.html", "index.html", all_years=all_years, counts=counts,
                 nworks=len(works), ncoll=len(collections), ndiary=len(diary_years))
-    site.render("about.html", "about.html")
+    site.render("fanli.html", "fanli.html")
+    site.redirect("about.html", "fanli.html")  # 舊「說明」頁網址
     site.render("search.html", "search.html")
     site.write_fold()
 
