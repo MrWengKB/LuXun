@@ -194,6 +194,7 @@ ul.rules li { text-indent:0; margin:.2em 0; }
 blockquote.letter { border-left:3px solid #000; margin:1em 0; padding:.2em 1em; }
 blockquote.letter p, .sign { text-indent:0 !important; }
 .sign { text-align:right; }
+.letter-diary{font-size:.9em;color:#666;margin:.2em 0 .8em}
 
 /* 簡繁切換 */
 .site-header nav a.script-toggle { border: 1px solid var(--line); border-radius: 3px; padding: 0 .45em; line-height: 1.6; color: var(--ink); }

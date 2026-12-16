@@ -21,6 +21,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 import lxcal  # noqa: E402
 import diary_links  # noqa: E402
 import luxunlib  # noqa: E402
+import letter_links  # noqa: E402
+import shuxin_links  # noqa: E402
 import scriptconv  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -249,11 +251,34 @@ SCANNING = {
 }
 
 
+
+def annotate_letters(text, w, pairs):
+    """《兩地書》各信標題加錨點，並在已配對的信下方附『當日日記』連結（雙向連結的書信端）。"""
+    if not text or w["collection"] != "liangdishu":
+        return text
+    by_label = {p["anchor"]: p for p in pairs if p["work"] == w["id"]}
+
+    def sub(m):
+        no = m.group(1)
+        anchor = "ldz-" + re.sub(r"<[^>]+>", "", no).strip()
+        p = by_label.get(anchor)
+        h = f'<h2 id="{anchor}">{no}</h2>'
+        if p:
+            links = "、".join(f'<a class="diary-link" href="../../diary/{d[:4]}.html#d-{d}">{d} 日記</a>' for d in p["diary"])
+            h += f'<p class="letter-diary">日記：{links}</p>'
+        return h
+    return re.sub(r"<h2>(.*?)</h2>", sub, text)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     args = ap.parse_args()
     site = Site(check_only=args.check)
+    letter_pairs = [dict(e, diary=[d['date'] for d in e['diary']]) for e in letter_links.load_links()]
+    # 《書信》集：信 ⇄ 日記配對
+    shuxin_pairs = [dict(e, diary=sorted({d['date'] for d in e['diary']})) for e in shuxin_links.load_links()]
+    shuxin_by_work = {p["work"]: p for p in shuxin_pairs}
 
     years = load("years.json", [])
     collections = load("collections.json", [])
@@ -327,7 +352,8 @@ def main():
             if text is None:
                 continue
             text = format_verse(text, w.get("kind") == "詩")
-            site.render("work.html", w["url"], w=w, c=c, text=text,
+            text = annotate_letters(text, w, letter_pairs)
+            site.render("work.html", w["url"], w=w, c=c, text=text, sx=shuxin_by_work.get(w["id"]),
                         prev=items[j - 1] if j else None,
                         next=items[j + 1] if j + 1 < len(items) else None,
                         diary_years=diary_years, diary_dates=diary_dates)
@@ -352,7 +378,7 @@ def main():
     works_by_date = defaultdict(list)
     for w in works:
         wd = (w.get("written") or {}).get("date")
-        if wd and len(wd) == 10 and wd in diary_dates:
+        if wd and len(wd) == 10 and wd in diary_dates and w["collection"] != "shuxin":
             works_by_date[wd].append(w)
     link_map = diary_links.load_link_map()
     for y in diary_years:
@@ -360,6 +386,10 @@ def main():
         for d in diary[y]["days"]:
             d["html"] = diary_links.linkify(d["text"], d["date"], link_map)
             d["works"] = [w for w in works_by_date.get(d["date"], [])]
+            d["letters"] = [{"label": "兩地書" + p["label"], "url": f"works/liangdishu/{p['work']}.html#{p['anchor']}"}
+                            for p in letter_pairs if d["date"] in p["diary"]]
+            d["letters"] += [{"label": "書信" + p["title"],
+                              "url": f"works/shuxin/{p['work']}.html"} for p in shuxin_pairs if d["date"] in p["diary"]]
             d["day"] = int(d["date"][8:])
             months[int(d["date"][5:7])].append(d)
         yi = year_meta(y)
@@ -411,6 +441,38 @@ def main():
             with open(os.path.join(ROOT, f"diary/{wd[:4]}.html"), encoding="utf-8") as f:
                 if f'id="d-{wd}"' not in f.read():
                     err(f"日記 {wd[:4]} 年頁缺少錨點 d-{wd}")
+
+    # 書信⇄日記雙向連結驗證
+    if not args.check:
+        for p in letter_pairs:
+            with open(os.path.join(ROOT, f"works/liangdishu/{p['work']}.html"), encoding="utf-8") as f:
+                wh = f.read()
+            if f'id="{p["anchor"]}"' not in wh:
+                err(f"書信 {p['id']} 頁面缺少錨點 {p['anchor']}")
+            for dd in p["diary"]:
+                if f'href="../../diary/{dd[:4]}.html#d-{dd}"' not in wh:
+                    err(f"書信 {p['id']} 未連到日記 {dd}")
+                with open(os.path.join(ROOT, f"diary/{dd[:4]}.html"), encoding="utf-8") as f:
+                    dh = f.read()
+                if f'id="d-{dd}"' not in dh:
+                    err(f"日記 {dd} 錨點不存在（書信 {p['id']}）")
+                if f'href="../works/liangdishu/{p["work"]}.html#{p["anchor"]}"' not in dh:
+                    err(f"日記 {dd} 未連回書信 {p['id']}")
+
+    # 《書信》集 ⇄ 日記雙向連結驗證
+    if not args.check:
+        for p in shuxin_pairs:
+            with open(os.path.join(ROOT, f"works/shuxin/{p['work']}.html"), encoding="utf-8") as f:
+                wh = f.read()
+            for dd in p["diary"]:
+                if f'href="../../diary/{dd[:4]}.html#d-{dd}"' not in wh:
+                    err(f"書信 {p['id']} 未連到日記 {dd}")
+                with open(os.path.join(ROOT, f"diary/{dd[:4]}.html"), encoding="utf-8") as f:
+                    dh = f.read()
+                if f'id="d-{dd}"' not in dh:
+                    err(f"日記 {dd} 錨點不存在（書信 {p['id']}）")
+                if f'href="../works/shuxin/{p["work"]}.html"' not in dh:
+                    err(f"日記 {dd} 未連回書信 {p['id']}")
 
     # 日記篇名連結：目標頁面與錨點必須存在
     if not args.check:

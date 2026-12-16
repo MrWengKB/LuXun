@@ -30,6 +30,7 @@
   {% if d.alt is defined %}<span class="dt alt-version">〔{{ d.alt.source }}〕{% if d.alt.weather %}<span class="wx">{{ d.alt.weather }}</span> {% endif %}{{ d.alt.text }}</span>{% endif %}
   {% if d.flag is defined %}<span class="flag" title="{{ d.flag }}">※</span>{% endif %}
   {% for w in d.works %}<a class="work-ref" href="../{{ w.url }}">〈{{ w.title }}〉</a>{% endfor %}
+  {% for l in d.letters %}<a class="work-ref letter-ref" href="../{{ l.url }}">〈{{ l.label }}〉</a>{% endfor %}
 </div>
 {% endfor %}
 </section>

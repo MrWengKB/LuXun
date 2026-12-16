@@ -10,7 +10,8 @@
     <dt>繫年</dt><dd><a href="../../nianpu/{{ w.year }}.html#w-{{ w.id }}">{{ w.year }}（{{ BASIS_NAME[w.yearBasis] }}）→ 見 {{ w.year }} 年年譜</a></dd>
     {% if w.yearNote is defined and w.yearNote %}<dt>繫年說明</dt><dd>{{ w.yearNote }}</dd>{% endif %}
     {% if w.note is defined and w.note %}<dt>附註</dt><dd>{{ w.note }}</dd>{% endif %}
-    {% if w.written is defined and w.written %}<dt>寫作</dt><dd>{{ w.written.display if w.written.display is defined else (w.written.date | date) }}{% if w.written.date is defined and w.written.date in diary_dates %} <a class="diary-link" href="../../diary/{{ w.written.date[:4] }}.html#d-{{ w.written.date }}">當日日記</a>{% endif %}</dd>{% endif %}
+    {% if w.written is defined and w.written %}<dt>寫作</dt><dd>{{ w.written.display if w.written.display is defined else (w.written.date | date) }}{% if w.collection != "shuxin" and w.written.date is defined and w.written.date in diary_dates %} <a class="diary-link" href="../../diary/{{ w.written.date[:4] }}.html#d-{{ w.written.date }}">當日日記</a>{% endif %}</dd>{% endif %}
+    {% if sx %}<dt>日記</dt><dd>{% for dd in sx.diary %}<a class="diary-link" href="../../diary/{{ dd[:4] }}.html#d-{{ dd }}">{{ dd }} 日記</a>{% if not loop.last %}、{% endif %}{% endfor %}</dd>{% endif %}
     {% if w.published is defined and w.published %}<dt>發表</dt><dd>{{ w.published.date | date }}{% if w.published.venue is defined %}　{{ w.published.venue }}{% endif %}</dd>{% endif %}
     <dt>收入</dt><dd>《{{ c.title }}》{% if c.vol1938 %}，一九三八年版第{{ c.vol1938 }}卷{% else %}（一九三八年版未收，列入補遺）{% endif %}</dd>
   </dl>
