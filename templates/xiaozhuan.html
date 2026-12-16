@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}魯迅小傳｜{{ SITE_TITLE }}{% endblock %}
+{% block desc %}魯迅小傳：生平、著作、語文素養、寫作目的、愛好、思想傾向和政治觀點、曾用筆名。錄自維基百科〈魯迅〉條目（CC BY-SA 4.0）。{% endblock %}
+{% block bodyclass %}page-xiaozhuan{% endblock %}
+{% block main %}
+<article class="prose xiaozhuan" data-pagefind-body data-pagefind-meta="title:魯迅小傳">
+<h1>魯迅小傳</h1>
+{% for s in xz.sections %}
+{% if s.h %}<h{{ s.lv }} id="s{{ loop.index }}">{{ s.h }}</h{{ s.lv }}>{% endif %}
+{% for b in s.blocks %}
+{% if b.k == 'p' %}<p{% if not s.h %} class="lead"{% endif %}>{{ b.t }}</p>
+{% elif b.k == 'q' %}<blockquote><p>{{ b.t }}</p></blockquote>
+{% elif b.k == 'ul' %}<ul>{% for i in b['items'] %}<li>{{ i.t }}{% if i['sub'] is defined %}<ul>{% for j in i['sub'] %}<li>{{ j.t }}</li>{% endfor %}</ul>{% endif %}</li>{% endfor %}</ul>
+{% endif %}
+{% endfor %}
+{% endfor %}
+<p class="source" data-pagefind-ignore>本文錄自維基百科〈<a href="{{ xz.source }}" rel="noopener">魯迅</a>〉條目（繁體中文，版本 <a href="https://zh.wikipedia.org/zh-tw/?oldid={{ xz.revid }}" rel="noopener">{{ xz.revid }}</a>，{{ xz.fetched }} 取用），以 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant" rel="noopener">CC BY-SA 4.0</a> 授權；作者見該條目<a href="https://zh.wikipedia.org/w/index.php?title=%E9%AD%AF%E8%BF%85&amp;action=history" rel="noopener">編輯歷史</a>。僅收純文字，已略去連結、註釋標記與圖片；未收「評價」「言論爭議」及「相關」以下各節。內容為維基百科編者所撰，非本站所作，其說法與本站年譜、日記或有出入，一切以原始文獻為準。完整條目請見<a href="{{ xz.source }}" rel="noopener">維基百科〈魯迅〉</a>。</p>
+</article>
+{% endblock %}

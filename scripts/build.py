@@ -581,6 +581,7 @@ def main():
     site.render("index.html", "index.html", all_years=all_years, counts=counts,
                 nworks=len(works), ncoll=len(collections), ndiary=len(diary_years))
     site.render("fanli.html", "fanli.html")
+    site.render("xiaozhuan.html", "xiaozhuan/index.html", xz=load("xiaozhuan.json", None))
     site.redirect("about.html", "fanli.html")  # 舊「說明」頁網址
     site.render("search.html", "search.html")
     site.write_fold()
