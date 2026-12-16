@@ -54,12 +54,28 @@
   }
 
   // 多個詞時，Pagefind 的多組引號並用不可靠，故每個詞分別查，再於前端取交集（須同時出現）。
+  // 若引號（整詞）查詢在某些環境回傳 0 筆，退回不加引號查詢，再以摘要中是否含連續的詞來過濾。
+  function plain(html) { return new DOMParser().parseFromString(String(html || "").replace(/<\/?mark>/g, ""), "text/html").body.textContent; }
+  function merge(rs) {
+    var seen = {}, all = [];
+    rs.forEach(function (r) { r.results.forEach(function (x) { if (!seen[x.id]) { seen[x.id] = x; all.push(x); } }); });
+    all.sort(function (a, b) { return (b.score || 0) - (a.score || 0); });
+    return all;
+  }
   function searchWord(pf, variants) {
     return Promise.all(variants.map(function (v) { return pf.search(v); })).then(function (rs) {
-      var seen = {}, all = [];
-      rs.forEach(function (r) { r.results.forEach(function (x) { if (!seen[x.id]) { seen[x.id] = x; all.push(x); } }); });
-      all.sort(function (a, b) { return (b.score || 0) - (a.score || 0); });
-      return all;
+      var all = merge(rs);
+      var words = variants.map(function (v) { return v.replace(/"/g, ""); });
+      if (all.length || words[0].length < 2) return all;
+      return Promise.all(words.map(function (v) { return pf.search(v); })).then(function (rs2) {
+        var cand = merge(rs2).slice(0, 400);
+        return Promise.all(cand.map(function (x) { return x.data(); })).then(function (ds) {
+          return cand.filter(function (x, i) {
+            var d = ds[i], texts = [d.excerpt].concat((d.sub_results || []).map(function (s) { return s.excerpt; }));
+            return texts.some(function (t) { var tx = plain(t); return words.some(function (w) { return tx.indexOf(w) >= 0; }); });
+          });
+        });
+      });
     });
   }
 
