@@ -1,8 +1,9 @@
 {
- "_說明": "書信⇄日記配對審閱清單。auto/confirmed 建置時建立雙向連結；pending 待人工（改 confirmed 或 rejected）；rejected 不連。重跑 scripts/letter_links.py 保留人工已定項。站內目前只有《兩地書》集一、集二的部分信可逐信定位；集三為整篇 OCR 尚未分信；《書信》各集未入庫。",
+ "_說明": "書信⇄日記配對審閱清單。auto/confirmed 建置時建立雙向連結；pending 待人工（改 confirmed 或 rejected）；rejected 不連。重跑 scripts/letter_links.py 保留人工已定項。站內目前只有《兩地書》集一、集二的部分信可逐信定位；集三（第一一四至一三五信）已據虛閣網分信；《書信》各集未入庫。",
  "counts": {
-  "auto": 11,
-  "pending": 3
+  "auto": 28,
+  "pending": 3,
+  "confirmed": 5
  },
  "entries": [
   {
@@ -255,6 +256,424 @@
    "reason": "無日期，不配對",
    "status": "pending",
    "diary": []
+  },
+  {
+   "id": "liangdishu-003-一一四",
+   "work": "liangdishu-003",
+   "label": "第一一四信",
+   "anchor": "ldz-一一四",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1929-05-14",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『14日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-18",
+     "sentence": "夜得廣平信，十四日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一一五",
+   "work": "liangdishu-003",
+   "label": "第一一五信",
+   "anchor": "ldz-一一五",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1929-05-16",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『16日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-20",
+     "sentence": "上午得廣平信，十六日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一一六",
+   "work": "liangdishu-003",
+   "label": "第一一六信",
+   "anchor": "ldz-一一六",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1929-05-15",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "日記該段時間無『寄廣平信』",
+   "status": "confirmed",
+   "diary": [
+    {
+     "date": "1929-05-16",
+     "sentence": "晨寄三弟信，附致廣平函一封"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一一七",
+   "work": "liangdishu-003",
+   "label": "第一一七信",
+   "anchor": "ldz-一一七",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1929-05-17",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-18",
+     "sentence": "寄廣平信，附與柔石箋"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一一八",
+   "work": "liangdishu-003",
+   "label": "第一一八信",
+   "anchor": "ldz-一一八",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1929-05-21",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-21",
+     "sentence": "午後寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一一九",
+   "work": "liangdishu-003",
+   "label": "第一一九信",
+   "anchor": "ldz-一一九",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1929-05-17",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『17日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-21",
+     "sentence": "得廣平信，十七日發，附欽文信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一二〇",
+   "work": "liangdishu-003",
+   "label": "第一二〇信",
+   "anchor": "ldz-一二〇",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1929-05-17",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『17日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-21",
+     "sentence": "得廣平信，十七日發，附欽文信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一二一",
+   "work": "liangdishu-003",
+   "label": "第一二一信",
+   "anchor": "ldz-一二一",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1929-05-22",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-23",
+     "sentence": "午後寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一二二",
+   "work": "liangdishu-003",
+   "label": "第一二二信",
+   "anchor": "ldz-一二二",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1929-05-23",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-23",
+     "sentence": "午後寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一二三",
+   "work": "liangdishu-003",
+   "label": "第一二三信",
+   "anchor": "ldz-一二三",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1929-05-19",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『19日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-24",
+     "sentence": "下午得廣平信二封，一十九發，一二十發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一二四",
+   "work": "liangdishu-003",
+   "label": "第一二四信",
+   "anchor": "ldz-一二四",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1929-05-20",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "confirmed",
+   "diary": [
+    {
+     "date": "1929-05-24",
+     "sentence": "下午得廣平信二封，一十九發，一二十發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一二五",
+   "work": "liangdishu-003",
+   "label": "第一二五信",
+   "anchor": "ldz-一二五",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1929-05-25",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-25",
+     "sentence": "寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一二六",
+   "work": "liangdishu-003",
+   "label": "第一二六信",
+   "anchor": "ldz-一二六",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1929-05-26",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-27",
+     "sentence": "上午寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一二七",
+   "work": "liangdishu-003",
+   "label": "第一二七信",
+   "anchor": "ldz-一二七",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1929-05-21",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『21日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-27",
+     "sentence": "得廣平信，廿一日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一二八",
+   "work": "liangdishu-003",
+   "label": "第一二八信",
+   "anchor": "ldz-一二八",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1929-05-27",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-27",
+     "sentence": "上午寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一二九",
+   "work": "liangdishu-003",
+   "label": "第一二九信",
+   "anchor": "ldz-一二九",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1929-05-29",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-29",
+     "sentence": "午後寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一三〇",
+   "work": "liangdishu-003",
+   "label": "第一三〇信",
+   "anchor": "ldz-一三〇",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1929-05-23",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "confirmed",
+   "diary": [
+    {
+     "date": "1929-05-30",
+     "sentence": "得廣平信二函，廿三及廿五日發，下午復"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一三一",
+   "work": "liangdishu-003",
+   "label": "第一三一信",
+   "anchor": "ldz-一三一",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1929-05-24",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "confirmed",
+   "diary": [
+    {
+     "date": "1929-05-30",
+     "sentence": "得廣平信二函，廿三及廿五日發，下午復"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一三二",
+   "work": "liangdishu-003",
+   "label": "第一三二信",
+   "anchor": "ldz-一三二",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1929-05-30",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-05-30",
+     "sentence": "得廣平信二函，廿三及廿五日發，下午復"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一三三",
+   "work": "liangdishu-003",
+   "label": "第一三三信",
+   "anchor": "ldz-一三三",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1929-05-27",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『27日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-06-01",
+     "sentence": "得廣平信，五月二十七日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一三四",
+   "work": "liangdishu-003",
+   "label": "第一三四信",
+   "anchor": "ldz-一三四",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1929-05-28",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "confirmed",
+   "diary": [
+    {
+     "date": "1929-06-01",
+     "sentence": "得廣平信，上月二十九日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-003-一三五",
+   "work": "liangdishu-003",
+   "label": "第一三五信",
+   "anchor": "ldz-一三五",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1929-06-01",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-06-01",
+     "sentence": "寄廣平信"
+    }
+   ]
   }
  ]
 }
