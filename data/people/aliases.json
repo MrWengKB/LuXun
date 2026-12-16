@@ -1,0 +1,1285 @@
+[
+ {
+  "id": "zhou-zuo-ren",
+  "name": "周作人",
+  "cat": "kin",
+  "aliases": [
+   "二弟",
+   "啓孟",
+   "啟孟",
+   "周作人",
+   "豈明"
+  ],
+  "note": ""
+ },
+ {
+  "id": "zhou-jian-ren",
+  "name": "周建人",
+  "cat": "kin",
+  "aliases": [
+   "三弟",
+   "喬峯"
+  ],
+  "note": ""
+ },
+ {
+  "id": "lu-rui",
+  "name": "魯瑞",
+  "cat": "kin",
+  "aliases": [
+   "母親"
+  ],
+  "note": "日記稱「母親」"
+ },
+ {
+  "id": "xu-guang-ping",
+  "name": "許廣平",
+  "cat": "kin",
+  "aliases": [
+   {
+    "a": "廣平",
+    "from": "1925-01-01"
+   },
+   {
+    "a": "景宋",
+    "from": "1925-01-01",
+    "neg": "^(?:本|刻|王|版|槧)"
+   },
+   "許廣平"
+  ],
+  "note": ""
+ },
+ {
+  "id": "zhou-hai-ying",
+  "name": "周海嬰",
+  "cat": "kin",
+  "aliases": [
+   "海嬰"
+  ],
+  "note": ""
+ },
+ {
+  "id": "yu-tai-xin-zi",
+  "name": "羽太信子",
+  "cat": "kin",
+  "aliases": [
+   "二弟婦",
+   "信子"
+  ],
+  "note": ""
+ },
+ {
+  "id": "yu-tai-fang-zi",
+  "name": "羽太芳子",
+  "cat": "kin",
+  "aliases": [
+   "芳子",
+   {
+    "a": "三弟婦",
+    "to": "1926-12-31"
+   }
+  ],
+  "note": "日記「三弟婦」1914–1919 年間；周建人妻，信子之妹（據日記語境，待核）"
+ },
+ {
+  "id": "wang-yun-ru",
+  "name": "王蘊如",
+  "cat": "kin",
+  "aliases": [
+   "蘊如",
+   {
+    "a": "三弟婦",
+    "from": "1927-01-01"
+   }
+  ],
+  "note": "周建人之妻（據日記「三弟婦」「蘊如攜阿菩來」）"
+ },
+ {
+  "id": "a-pu",
+  "name": "阿菩",
+  "cat": "kin",
+  "aliases": [
+   "阿菩"
+  ],
+  "note": "日記語境：蘊如攜來，與阿玉同為三弟之子女"
+ },
+ {
+  "id": "a-yu",
+  "name": "阿玉",
+  "cat": "kin",
+  "aliases": [
+   "阿玉"
+  ],
+  "note": "日記語境：蘊如攜來，與阿菩同為三弟之子女"
+ },
+ {
+  "id": "yu-tai-zhong-jiu",
+  "name": "羽太重久",
+  "cat": "kin",
+  "aliases": [
+   "重久"
+  ],
+  "note": ""
+ },
+ {
+  "id": "yu-tai-fu-zi",
+  "name": "羽太福子",
+  "cat": "kin",
+  "aliases": [
+   "福子"
+  ],
+  "note": ""
+ },
+ {
+  "id": "yu-tai-jia",
+  "name": "羽太家",
+  "cat": "kin",
+  "aliases": [
+   "羽太家"
+  ],
+  "note": "二弟婦（羽太信子）娘家，日記作「羽太家」"
+ },
+ {
+  "id": "zhu-an",
+  "name": "朱安",
+  "cat": "kin",
+  "aliases": [
+   "朱安",
+   "朱夫人"
+  ],
+  "note": ""
+ },
+ {
+  "id": "xiao-jiu-fu",
+  "name": "小舅父",
+  "cat": "kin",
+  "aliases": [
+   "小舅父"
+  ],
+  "note": "日記作「小舅父」，名不詳"
+ },
+ {
+  "id": "xu-shou-shang",
+  "name": "許壽裳",
+  "cat": "fr",
+  "aliases": [
+   "季巿",
+   "季上",
+   "季黻",
+   "許壽裳",
+   "季市"
+  ],
+  "note": ""
+ },
+ {
+  "id": "li-xiao-feng",
+  "name": "李小峰",
+  "cat": "fr",
+  "aliases": [
+   "小峯"
+  ],
+  "note": ""
+ },
+ {
+  "id": "sun-fu-yuan",
+  "name": "孫伏園",
+  "cat": "fr",
+  "aliases": [
+   "伏園"
+  ],
+  "note": ""
+ },
+ {
+  "id": "xu-qin-wen",
+  "name": "許欽文",
+  "cat": "fr",
+  "aliases": [
+   "欽文"
+  ],
+  "note": ""
+ },
+ {
+  "id": "cao-jing-hua",
+  "name": "曹靖華",
+  "cat": "fr",
+  "aliases": [
+   "靖華"
+  ],
+  "note": ""
+ },
+ {
+  "id": "shu-qing",
+  "name": "淑卿",
+  "cat": "fr",
+  "aliases": [
+   "淑卿"
+  ],
+  "note": "待查"
+ },
+ {
+  "id": "song-zi-pei",
+  "name": "宋紫佩",
+  "cat": "fr",
+  "aliases": [
+   "紫佩",
+   "子佩"
+  ],
+  "note": ""
+ },
+ {
+  "id": "song-zhi-fang",
+  "name": "宋知方",
+  "cat": "fr",
+  "aliases": [
+   "宋知方"
+  ],
+  "note": "待查"
+ },
+ {
+  "id": "jing-you-lin",
+  "name": "荊有麟",
+  "cat": "fr",
+  "aliases": [
+   "有麟"
+  ],
+  "note": ""
+ },
+ {
+  "id": "xu-shi-quan",
+  "name": "徐詩荃",
+  "cat": "fr",
+  "aliases": [
+   "詩荃"
+  ],
+  "note": ""
+ },
+ {
+  "id": "li-ji-ye",
+  "name": "李霽野",
+  "cat": "fr",
+  "aliases": [
+   "霽野"
+  ],
+  "note": ""
+ },
+ {
+  "id": "zhang-ting-qian",
+  "name": "章廷謙",
+  "cat": "fr",
+  "aliases": [
+   "矛塵",
+   "川島"
+  ],
+  "note": ""
+ },
+ {
+  "id": "zeng-tian-she",
+  "name": "增田涉",
+  "cat": "fr",
+  "aliases": [
+   "增田"
+  ],
+  "note": ""
+ },
+ {
+  "id": "li-xia-qing",
+  "name": "李遐卿",
+  "cat": "fr",
+  "aliases": [
+   "李遐卿",
+   "遐卿"
+  ],
+  "note": ""
+ },
+ {
+  "id": "li-xia-qing2",
+  "name": "李霞卿",
+  "cat": "fr",
+  "aliases": [
+   "李霞卿",
+   "霞卿"
+  ],
+  "note": ""
+ },
+ {
+  "id": "qian-xuan-tong",
+  "name": "錢玄同",
+  "cat": "fr",
+  "aliases": [
+   "玄同",
+   "錢玄同"
+  ],
+  "note": ""
+ },
+ {
+  "id": "li-lie-wen",
+  "name": "黎烈文",
+  "cat": "fr",
+  "aliases": [
+   "烈文"
+  ],
+  "note": ""
+ },
+ {
+  "id": "xiao-jun",
+  "name": "蕭軍",
+  "cat": "fr",
+  "aliases": [
+   "蕭軍"
+  ],
+  "note": ""
+ },
+ {
+  "id": "han-shi-heng",
+  "name": "韓侍桁",
+  "cat": "fr",
+  "aliases": [
+   "侍桁"
+  ],
+  "note": ""
+ },
+ {
+  "id": "tai-jing-nong",
+  "name": "臺靜農",
+  "cat": "fr",
+  "aliases": [
+   "靜農"
+  ],
+  "note": ""
+ },
+ {
+  "id": "zheng-zhen-duo",
+  "name": "鄭振鐸",
+  "cat": "fr",
+  "aliases": [
+   "西諦",
+   "振鐸",
+   "鄭振鐸"
+  ],
+  "note": ""
+ },
+ {
+  "id": "huang-yuan",
+  "name": "黃源",
+  "cat": "fr",
+  "aliases": [
+   "河清"
+  ],
+  "note": ""
+ },
+ {
+  "id": "zhang-you-song",
+  "name": "張友松",
+  "cat": "fr",
+  "aliases": [
+   "友松"
+  ],
+  "note": ""
+ },
+ {
+  "id": "meng-shi-hai",
+  "name": "孟十還",
+  "cat": "fr",
+  "aliases": [
+   "孟十還",
+   "十還"
+  ],
+  "note": ""
+ },
+ {
+  "id": "yao-ke",
+  "name": "姚克",
+  "cat": "fr",
+  "aliases": [
+   "姚克"
+  ],
+  "note": ""
+ },
+ {
+  "id": "zhao-jia-bi",
+  "name": "趙家璧",
+  "cat": "fr",
+  "aliases": [
+   "家璧"
+  ],
+  "note": ""
+ },
+ {
+  "id": "yu-da-fu",
+  "name": "郁達夫",
+  "cat": "fr",
+  "aliases": [
+   "達夫"
+  ],
+  "note": ""
+ },
+ {
+  "id": "xu-mao-yong",
+  "name": "徐懋庸",
+  "cat": "fr",
+  "aliases": [
+   "懋庸"
+  ],
+  "note": ""
+ },
+ {
+  "id": "shang-qi-heng",
+  "name": "商契衡",
+  "cat": "fr",
+  "aliases": [
+   "契衡"
+  ],
+  "note": ""
+ },
+ {
+  "id": "wei-su-yuan",
+  "name": "韋素園",
+  "cat": "fr",
+  "aliases": [
+   "素園",
+   "漱園"
+  ],
+  "note": ""
+ },
+ {
+  "id": "wei-cong-wu",
+  "name": "韋叢蕪",
+  "cat": "fr",
+  "aliases": [
+   "叢蕪"
+  ],
+  "note": ""
+ },
+ {
+  "id": "qi-shou-shan",
+  "name": "齊壽山",
+  "cat": "fr",
+  "aliases": [
+   "壽山"
+  ],
+  "note": ""
+ },
+ {
+  "id": "ming-fu",
+  "name": "明甫",
+  "cat": "fr",
+  "aliases": [
+   "明甫"
+  ],
+  "note": "待查"
+ },
+ {
+  "id": "lin-yu-tang",
+  "name": "林語堂",
+  "cat": "fr",
+  "aliases": [
+   "語堂"
+  ],
+  "note": ""
+ },
+ {
+  "id": "cao-ju-ren",
+  "name": "曹聚仁",
+  "cat": "fr",
+  "aliases": [
+   "聚仁"
+  ],
+  "note": ""
+ },
+ {
+  "id": "a-zhi",
+  "name": "阿芷",
+  "cat": "fr",
+  "aliases": [
+   "阿芷"
+  ],
+  "note": "待查"
+ },
+ {
+  "id": "li-yong-qian",
+  "name": "李庸倩",
+  "cat": "fr",
+  "aliases": [
+   "庸倩"
+  ],
+  "note": ""
+ },
+ {
+  "id": "zhang-yi-ping",
+  "name": "章衣萍",
+  "cat": "fr",
+  "aliases": [
+   "衣萍"
+  ],
+  "note": ""
+ },
+ {
+  "id": "wu-lang-xi",
+  "name": "吳朗西",
+  "cat": "fr",
+  "aliases": [
+   "朗西"
+  ],
+  "note": ""
+ },
+ {
+  "id": "li-shen-zhai",
+  "name": "李慎齋",
+  "cat": "fr",
+  "aliases": [
+   "慎齋"
+  ],
+  "note": ""
+ },
+ {
+  "id": "jiang-shao-yuan",
+  "name": "江紹原",
+  "cat": "fr",
+  "aliases": [
+   "紹原"
+  ],
+  "note": ""
+ },
+ {
+  "id": "pan-qi-shen",
+  "name": "潘企莘",
+  "cat": "fr",
+  "aliases": [
+   "企莘"
+  ],
+  "note": ""
+ },
+ {
+  "id": "shen-yan-bing",
+  "name": "沈雁冰",
+  "cat": "fr",
+  "aliases": [
+   "雁冰"
+  ],
+  "note": ""
+ },
+ {
+  "id": "li-yu-an",
+  "name": "李遇安",
+  "cat": "fr",
+  "aliases": [
+   "遇安"
+  ],
+  "note": ""
+ },
+ {
+  "id": "yang-ji-yun",
+  "name": "楊霽雲",
+  "cat": "fr",
+  "aliases": [
+   "楊霽雲",
+   "楊霽云",
+   "霽雲",
+   "霽云"
+  ],
+  "note": ""
+ },
+ {
+  "id": "qiu-zi-yuan",
+  "name": "裘子元",
+  "cat": "fr",
+  "aliases": [
+   "子元"
+  ],
+  "note": ""
+ },
+ {
+  "id": "sun-fu-xi",
+  "name": "孫福熙",
+  "cat": "fr",
+  "aliases": [
+   "春臺"
+  ],
+  "note": ""
+ },
+ {
+  "id": "ji-zi-qiu",
+  "name": "季自求",
+  "cat": "fr",
+  "aliases": [
+   "季自求"
+  ],
+  "note": ""
+ },
+ {
+  "id": "yang-wei-quan",
+  "name": "楊維銓",
+  "cat": "fr",
+  "aliases": [
+   "維銓"
+  ],
+  "note": ""
+ },
+ {
+  "id": "xiang-pei-liang",
+  "name": "向培良",
+  "cat": "fr",
+  "aliases": [
+   "培良"
+  ],
+  "note": ""
+ },
+ {
+  "id": "jiang-jing-san",
+  "name": "蔣徑三",
+  "cat": "fr",
+  "aliases": [
+   "徑三"
+  ],
+  "note": ""
+ },
+ {
+  "id": "nei-shan-wan-zao",
+  "name": "內山完造",
+  "cat": "fr",
+  "aliases": [
+   "內山君",
+   "內山完造",
+   "內山"
+  ],
+  "note": ""
+ },
+ {
+  "id": "wang-shi-qian",
+  "name": "王式乾",
+  "cat": "fr",
+  "aliases": [
+   "式乾"
+  ],
+  "note": ""
+ },
+ {
+  "id": "luo-qing-zhen",
+  "name": "羅清楨",
+  "cat": "fr",
+  "aliases": [
+   "清楨"
+  ],
+  "note": ""
+ },
+ {
+  "id": "cai-yuan-pei",
+  "name": "蔡元培",
+  "cat": "fr",
+  "aliases": [
+   "蔡先生",
+   "蔡孑民",
+   "孑民",
+   "蔡元培"
+  ],
+  "note": "「蔡先生」多指蔡元培，待逐條核"
+ },
+ {
+  "id": "du-hai-sheng",
+  "name": "杜海生",
+  "cat": "fr",
+  "aliases": [
+   "杜海生"
+  ],
+  "note": ""
+ },
+ {
+  "id": "chen-zi-ying",
+  "name": "陳子英",
+  "cat": "fr",
+  "aliases": [
+   "陳子英",
+   "子英"
+  ],
+  "note": ""
+ },
+ {
+  "id": "li-bing-zhong",
+  "name": "李秉中",
+  "cat": "fr",
+  "aliases": [
+   "秉中"
+  ],
+  "note": ""
+ },
+ {
+  "id": "shi-min",
+  "name": "石民",
+  "cat": "fr",
+  "aliases": [
+   "石民"
+  ],
+  "note": ""
+ },
+ {
+  "id": "yang-lv-shi",
+  "name": "楊律師",
+  "cat": "fr",
+  "aliases": [
+   "楊律師"
+  ],
+  "note": "待查"
+ },
+ {
+  "id": "rou-shi",
+  "name": "柔石",
+  "cat": "fr",
+  "aliases": [
+   "柔石"
+  ],
+  "note": ""
+ },
+ {
+  "id": "meng-ke",
+  "name": "猛克",
+  "cat": "fr",
+  "aliases": [
+   "猛克"
+  ],
+  "note": ""
+ },
+ {
+  "id": "wang-jing-qing",
+  "name": "王鏡清",
+  "cat": "fr",
+  "aliases": [
+   "鏡清"
+  ],
+  "note": ""
+ },
+ {
+  "id": "cui-zhen-wu",
+  "name": "崔真吾",
+  "cat": "fr",
+  "aliases": [
+   "真吾"
+  ],
+  "note": ""
+ },
+ {
+  "id": "tao-kang-de",
+  "name": "陶亢德",
+  "cat": "fr",
+  "aliases": [
+   "亢德"
+  ],
+  "note": ""
+ },
+ {
+  "id": "gao-zhang-hong",
+  "name": "高長虹",
+  "cat": "fr",
+  "aliases": [
+   "長虹"
+  ],
+  "note": ""
+ },
+ {
+  "id": "xie-yu-sheng",
+  "name": "謝玉生",
+  "cat": "fr",
+  "aliases": [
+   "玉生"
+  ],
+  "note": ""
+ },
+ {
+  "id": "ma-you-yu",
+  "name": "馬幼漁",
+  "cat": "fr",
+  "aliases": [
+   "幼漁"
+  ],
+  "note": ""
+ },
+ {
+  "id": "liu-ban-nong",
+  "name": "劉半農",
+  "cat": "fr",
+  "aliases": [
+   "半農"
+  ],
+  "note": ""
+ },
+ {
+  "id": "wang-ye-qiu",
+  "name": "王冶秋",
+  "cat": "fr",
+  "aliases": [
+   "冶秋"
+  ],
+  "note": ""
+ },
+ {
+  "id": "che-geng-nan",
+  "name": "車耕南",
+  "cat": "fr",
+  "aliases": [
+   "耕南"
+  ],
+  "note": ""
+ },
+ {
+  "id": "jiang-yi-zhi",
+  "name": "蔣抑卮",
+  "cat": "fr",
+  "aliases": [
+   "抑之",
+   "抑卮"
+  ],
+  "note": ""
+ },
+ {
+  "id": "wang-pin-qing",
+  "name": "王品青",
+  "cat": "fr",
+  "aliases": [
+   "品青"
+  ],
+  "note": ""
+ },
+ {
+  "id": "ji-ye",
+  "name": "季野",
+  "cat": "fr",
+  "aliases": [
+   "季野"
+  ],
+  "note": "待查"
+ },
+ {
+  "id": "ji-zhi-ren",
+  "name": "季志仁",
+  "cat": "fr",
+  "aliases": [
+   "志仁"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hu-shi",
+  "name": "胡適",
+  "cat": "fr",
+  "aliases": [
+   "胡適之",
+   "胡適"
+  ],
+  "note": ""
+ },
+ {
+  "id": "zhang-feng-ju",
+  "name": "張鳳舉",
+  "cat": "fr",
+  "aliases": [
+   "鳳舉"
+  ],
+  "note": ""
+ },
+ {
+  "id": "lv-yun-zhang",
+  "name": "呂雲章",
+  "cat": "fr",
+  "aliases": [
+   "雲章"
+  ],
+  "note": ""
+ },
+ {
+  "id": "he-bai-tao",
+  "name": "何白濤",
+  "cat": "fr",
+  "aliases": [
+   "白濤"
+  ],
+  "note": ""
+ },
+ {
+  "id": "gong-zhu-xin",
+  "name": "宮竹心",
+  "cat": "fr",
+  "aliases": [
+   "竹心"
+  ],
+  "note": ""
+ },
+ {
+  "id": "wang-li-e",
+  "name": "王立峨",
+  "cat": "fr",
+  "aliases": [
+   "立峨"
+  ],
+  "note": "待查"
+ },
+ {
+  "id": "wang-zhi-zhi",
+  "name": "王志之",
+  "cat": "fr",
+  "aliases": [
+   "志之"
+  ],
+  "note": ""
+ },
+ {
+  "id": "fei-shen-xiang",
+  "name": "費慎祥",
+  "cat": "fr",
+  "aliases": [
+   "慎祥"
+  ],
+  "note": ""
+ },
+ {
+  "id": "cao-bai",
+  "name": "曹白",
+  "cat": "fr",
+  "aliases": [
+   "曹白"
+  ],
+  "note": ""
+ },
+ {
+  "id": "wu-bo",
+  "name": "吳渤",
+  "cat": "fr",
+  "aliases": [
+   "吳渤"
+  ],
+  "note": ""
+ },
+ {
+  "id": "liu-xian",
+  "name": "劉峴",
+  "cat": "fr",
+  "aliases": [
+   "劉峴"
+  ],
+  "note": ""
+ },
+ {
+  "id": "gu-fei",
+  "name": "谷非",
+  "cat": "fr",
+  "aliases": [
+   "谷非"
+  ],
+  "note": ""
+ },
+ {
+  "id": "zhang-xie-he",
+  "name": "張協和",
+  "cat": "fr",
+  "aliases": [
+   "協和"
+  ],
+  "note": ""
+ },
+ {
+  "id": "cai-gu-qing",
+  "name": "蔡谷青",
+  "cat": "fr",
+  "aliases": [
+   "谷青"
+  ],
+  "note": ""
+ },
+ {
+  "id": "jin-ming-ruo",
+  "name": "金溟若",
+  "cat": "fr",
+  "aliases": [
+   "溟若"
+  ],
+  "note": ""
+ },
+ {
+  "id": "sun-yong",
+  "name": "孫用",
+  "cat": "fr",
+  "aliases": [
+   "孫用"
+  ],
+  "note": ""
+ },
+ {
+  "id": "feng-xue-feng",
+  "name": "馮雪峰",
+  "cat": "fr",
+  "aliases": [
+   "雪峯"
+  ],
+  "note": ""
+ },
+ {
+  "id": "wei-fu-mian",
+  "name": "魏福綿",
+  "cat": "fr",
+  "aliases": [
+   "福綿"
+  ],
+  "note": ""
+ },
+ {
+  "id": "wu-shu-tian",
+  "name": "吳曙天",
+  "cat": "fr",
+  "aliases": [
+   "曙天"
+  ],
+  "note": ""
+ },
+ {
+  "id": "di-yong-kun",
+  "name": "翟永坤",
+  "cat": "fr",
+  "aliases": [
+   "永坤"
+  ],
+  "note": ""
+ },
+ {
+  "id": "zhang-xi-chen",
+  "name": "章錫琛",
+  "cat": "fr",
+  "aliases": [
+   "雪村"
+  ],
+  "note": ""
+ },
+ {
+  "id": "wang-fang-ren",
+  "name": "王方仁",
+  "cat": "fr",
+  "aliases": [
+   "方仁"
+  ],
+  "note": ""
+ },
+ {
+  "id": "er-ye",
+  "name": "耳耶",
+  "cat": "fr",
+  "aliases": [
+   "耳耶"
+  ],
+  "note": "待查"
+ },
+ {
+  "id": "wu-fang-hou",
+  "name": "吳方侯",
+  "cat": "fr",
+  "aliases": [
+   "方侯"
+  ],
+  "note": ""
+ },
+ {
+  "id": "tang-tao",
+  "name": "唐弢",
+  "cat": "fr",
+  "aliases": [
+   "唐弢"
+  ],
+  "note": ""
+ },
+ {
+  "id": "xu-ming-bo",
+  "name": "許銘伯",
+  "cat": "fr",
+  "aliases": [
+   "銘伯"
+  ],
+  "note": ""
+ },
+ {
+  "id": "xu-teng-wu-bai-san",
+  "name": "須藤五百三",
+  "cat": "fr",
+  "aliases": [
+   "須藤"
+  ],
+  "note": ""
+ },
+ {
+  "id": "shan-ben-chu-zhi",
+  "name": "山本初枝",
+  "cat": "fr",
+  "aliases": [
+   "山本夫人"
+  ],
+  "note": ""
+ },
+ {
+  "id": "nei-shan-fu-ren",
+  "name": "內山夫人",
+  "cat": "fr",
+  "aliases": [
+   "內山夫人"
+  ],
+  "note": ""
+ },
+ {
+  "id": "tao-yuan-qing",
+  "name": "陶元慶",
+  "cat": "fr",
+  "aliases": [
+   "璇卿",
+   "陶元慶"
+  ],
+  "note": ""
+ },
+ {
+  "id": "chen-wang-dao",
+  "name": "陳望道",
+  "cat": "fr",
+  "aliases": [
+   "望道"
+  ],
+  "note": ""
+ },
+ {
+  "id": "shen-jian-shi",
+  "name": "沈兼士",
+  "cat": "fr",
+  "aliases": [
+   "兼士"
+  ],
+  "note": ""
+ },
+ {
+  "id": "chen-shi-ceng",
+  "name": "陳師曾",
+  "cat": "fr",
+  "aliases": [
+   "師曾"
+  ],
+  "note": ""
+ },
+ {
+  "id": "qian-dao-sun",
+  "name": "錢稻孫",
+  "cat": "fr",
+  "aliases": [
+   "稻孫"
+  ],
+  "note": ""
+ },
+ {
+  "id": "xu-xian-su",
+  "name": "許羨蘇",
+  "cat": "fr",
+  "aliases": [
+   "羨蘇"
+  ],
+  "note": ""
+ },
+ {
+  "id": "jin-zhong-yun",
+  "name": "金仲芸",
+  "cat": "fr",
+  "aliases": [
+   "仲芸"
+  ],
+  "note": ""
+ },
+ {
+  "id": "li-ji-ye2",
+  "name": "李寄野",
+  "cat": "fr",
+  "aliases": [
+   "寄野"
+  ],
+  "note": ""
+ },
+ {
+  "id": "hu-feng",
+  "name": "胡風",
+  "cat": "fr",
+  "aliases": [
+   "胡風"
+  ],
+  "note": ""
+ },
+ {
+  "id": "zhang-zi-sheng",
+  "name": "張梓生",
+  "cat": "fr",
+  "aliases": [
+   "梓生"
+  ],
+  "note": ""
+ },
+ {
+  "id": "xu-ji-xuan",
+  "name": "徐吉軒",
+  "cat": "fr",
+  "aliases": [
+   "吉軒"
+  ],
+  "note": ""
+ },
+ {
+  "id": "shou-zhu-lin",
+  "name": "壽洙鄰",
+  "cat": "fr",
+  "aliases": [
+   "洙鄰"
+  ],
+  "note": ""
+ },
+ {
+  "id": "dai-lu-ling",
+  "name": "戴蘆舲",
+  "cat": "fr",
+  "aliases": [
+   "蘆舲"
+  ],
+  "note": ""
+ },
+ {
+  "id": "xiu-fu",
+  "name": "修甫",
+  "cat": "fr",
+  "aliases": [
+   "修甫"
+  ],
+  "note": "待查"
+ },
+ {
+  "id": "li-wu-cheng",
+  "name": "李霧城",
+  "cat": "fr",
+  "aliases": [
+   "霧城"
+  ],
+  "note": ""
+ },
+ {
+  "id": "he-sen",
+  "name": "和森",
+  "cat": "fr",
+  "aliases": [
+   "和森"
+  ],
+  "note": "待查"
+ },
+ {
+  "id": "xiao-hong",
+  "name": "蕭紅",
+  "cat": "fr",
+  "aliases": [
+   "悄吟",
+   "蕭紅"
+  ],
+  "note": ""
+ },
+ {
+  "id": "chen-xue-zhao",
+  "name": "陳學昭",
+  "cat": "fr",
+  "aliases": [
+   "學昭"
+  ],
+  "note": ""
+ }
+]
