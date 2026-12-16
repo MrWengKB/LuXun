@@ -330,7 +330,7 @@ def main():
         yi = year_meta(y)
         site.render("diary_year.html", f"diary/{y}.html", y=y, ym=yi, months=dict(sorted(months.items())),
                     meta=diary[y].get("meta", {}), nd=len(diary[y]["days"]), scanning=SCANNING.get(y), lib_url=LUXUNLIB_DIARY,
-                    ext_months={**luxunlib.by_year(), 1913: luxunlib.year_1913()}.get(y), lib_start=(f"https://luxunlib.com/documents/{LUXUNLIB_START[y]}/" if y in LUXUNLIB_START else None),
+                    ext_months={**luxunlib.by_year(), 1913: luxunlib.year_1913(), 1916: luxunlib.y1916_gap()}.get(y), lib_start=(f"https://luxunlib.com/documents/{LUXUNLIB_START[y]}/" if y in LUXUNLIB_START else None),
                     prev=y - 1 if y - 1 in diary_years else None, next=y + 1 if y + 1 in diary_years else None)
     site.render("diary_index.html", "diary/index.html", diary_years=diary_years,
                 dcounts={y: len(diary[y]["days"]) for y in diary_years}, dmeta={y: diary[y].get("meta", {}) for y in diary_years},

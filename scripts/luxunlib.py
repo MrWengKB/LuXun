@@ -40,3 +40,12 @@ def year_1913():
             {"day": d.day, "date": d.isoformat(), "url": f"{BASE}{n}/", "note": ""})
         d += dt.timedelta(1)
     return res
+
+
+# 1916-04-13 至 04-30 缺漏：04-13 = 5319，04-30 = 5336（18 日，逐日加 1）
+def y1916_gap():
+    out = []
+    for i in range(18):
+        d = dt.date(1916, 4, 13 + i)
+        out.append({"day": d.day, "date": d.isoformat(), "url": f"{BASE}{5319 + i}/", "note": ""})
+    return {4: out}
