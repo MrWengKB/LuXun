@@ -21,6 +21,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import lxcal  # noqa: E402
 import diary_links  # noqa: E402
 import luxunlib  # noqa: E402
+import scriptconv  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -30,6 +31,25 @@ GA_ID = "G-LVJJ4GY9FC"
 KIND_ORDER = ["小說", "散文", "散文詩", "雜文", "詩", "學術", "輯校", "序跋", "書信", "譯作"]
 BASIS_MARK = {"written": "寫", "published": "刊", "heading": "集", "edited": "編", "estimated": "估"}
 BASIS_NAME = {"written": "寫作", "published": "發表", "heading": "集內年份", "edited": "編定／出版", "estimated": "估定"}
+
+# 底本字形：依來源名稱推定；個別作品可在 works.json 的 source.script 寫 orig／s2t／ws 覆寫。
+SCRIPT_LABEL = {
+    "orig": "一九三八年版繁體原貌（據掃描頁錄入）",
+    "s2t": "簡體來源（一九八一年版系統）經 OpenCC s2t 轉為繁體並校核",
+    "ws": "維基文庫繁體錄入稿（其中簡體頁已以 OpenCC s2t 轉為繁體）",
+}
+SCRIPT_BY_SOURCE = (("維基文庫（Commons 掃描）", "orig"), ("虛閣網", "s2t"), ("中文馬克思主義文庫", "s2t"), ("維基文庫", "ws"))
+
+
+def script_label(source):
+    """作品 source 欄位 → 底本字形說明（無從判斷時回空字串）。"""
+    if not source:
+        return ""
+    code = source.get("script")
+    if code is None:
+        code = next((c for pre, c in SCRIPT_BY_SOURCE if source.get("name", "").startswith(pre)), None)
+    return SCRIPT_LABEL.get(code, code or "")
+
 
 errors: list[str] = []
 warnings: list[str] = []
@@ -149,21 +169,38 @@ class Site:
         self.env.filters["date"] = fmt_date
         self.env.filters["md"] = fmt_md
         self.env.globals.update(SITE_TITLE=SITE_TITLE, GA_ID=GA_ID, BASIS_MARK=BASIS_MARK,
-                                BASIS_NAME=BASIS_NAME, FIRST=lxcal.FIRST_YEAR, LAST=lxcal.LAST_YEAR)
+                                BASIS_NAME=BASIS_NAME, script_label=script_label, SCRIPT_LABEL=SCRIPT_LABEL, FIRST=lxcal.FIRST_YEAR, LAST=lxcal.LAST_YEAR)
         self.written: list[str] = []
+        self.chars: set[str] = set()
 
     def render(self, tpl, out, **ctx):
+        """渲染繁體頁，並同時產生 s/ 之下的簡體頁（OpenCC t2s，建置時預先轉好）。"""
         depth = out.count("/")
         ctx.setdefault("root", "../" * depth)
         ctx.setdefault("path", out)
-        text = self.env.get_template(tpl).render(**ctx)
-        self.written.append(out)
+        tpl_obj = self.env.get_template(tpl)
+        trad = tpl_obj.render(simp=False, other=ctx["root"] + "s/" + out, **ctx)
+        simp = scriptconv.to_simplified_page(
+            tpl_obj.render(simp=True, other="../" + ctx["root"] + out, **ctx))
+        self.chars |= scriptconv.text_chars(trad)
+        self.written += [out, "s/" + out]
         if self.check_only:
             return
-        p = os.path.join(ROOT, out)
-        os.makedirs(os.path.dirname(p), exist_ok=True)
-        with open(p, "w", encoding="utf-8") as f:
-            f.write(text)
+        for rel, text in ((out, trad), ("s/" + out, simp)):
+            p = os.path.join(ROOT, rel)
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            with open(p, "w", encoding="utf-8") as f:
+                f.write(text)
+
+    def write_fold(self):
+        """js/fold.js：搜尋頁用的簡繁字表（由本次建置的全部文字產生）。"""
+        if self.check_only:
+            return
+        t2s, r = scriptconv.fold_table(self.chars)
+        dump = lambda d: json.dumps(d, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        with open(os.path.join(ROOT, "js", "fold.js"), "w", encoding="utf-8") as f:
+            f.write("// 自動產生（scripts/build.py），勿手改。T2S：繁→簡單字；R：簡→本站出現過的繁體字（含自身）\n"
+                    f"window.LX_FOLD={{T2S:{dump(t2s)},R:{dump(r)}}};\n")
 
 
 def year_meta(y):
@@ -339,6 +376,7 @@ def main():
                 nworks=len(works), ncoll=len(collections), ndiary=len(diary_years))
     site.render("about.html", "about.html")
     site.render("search.html", "search.html")
+    site.write_fold()
 
     # 交叉驗證：年譜錨點 ↔ 作品頁
     for w in works:

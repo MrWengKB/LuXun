@@ -38,3 +38,11 @@ document.addEventListener('click', function (e) {
   var a = tr.querySelector('a.row-link');
   if (a) location.href = a.href;
 });
+
+// 簡繁切換：記住選擇（localStorage "luxun-script"：s＝簡體、t＝繁體），並保留搜尋字串與錨點
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a.script-toggle");
+  if (!a) return;
+  try { localStorage.setItem("luxun-script", a.getAttribute("data-script")); } catch (err) {}
+  a.href = a.getAttribute("href") + location.search + location.hash;
+});

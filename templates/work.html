@@ -17,7 +17,7 @@
   <div class="text">
 {{ text | safe }}
   </div>
-  {% if w.source is defined %}<p class="source">底本：<a href="{{ w.source.url }}">{{ w.source.name }}</a>{% if w.source.note is defined %}；{{ w.source.note }}{% endif %}</p>{% endif %}
+  {% if w.source is defined %}<p class="source">底本：<a href="{{ w.source.url }}">{{ w.source.name }}</a>{% if w.source.note is defined %}；{{ w.source.note }}{% endif %}{% if script_label(w.source) %}。底本字形：{{ script_label(w.source) }}{% endif %}{% if simp %}。本頁簡體字形由繁體文本經 OpenCC t2s 轉換{% endif %}</p>{% endif %}
 </article>
 <nav class="year-nav">
   {% if prev %}<a rel="prev" href="{{ prev.id }}.html">← {{ prev.title }}</a>{% else %}<span></span>{% endif %}

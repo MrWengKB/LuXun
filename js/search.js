@@ -10,6 +10,59 @@
   var base = new URL(".", document.currentScript ? document.currentScript.src : location.href);
   var root = new URL("../", base); // js/ 的上一層即站台根
   var $ = function (id) { return document.getElementById(id); };
+  var SIMP = document.documentElement.getAttribute("data-script") === "s";
+  var FOLD = window.LX_FOLD || { T2S: {}, R: {} };
+  var linkRoot = SIMP ? new URL("s/", root) : root; // 簡體版連到 s/ 之下的簡體頁
+  var CAP = 24; // 一次查詢最多展開成幾個繁體寫法
+
+  // 簡體版下，動態文字（摘要、篇名、狀態）以字表逐字轉簡體（頁面本身已由建置時 OpenCC 詞級轉換）
+  function cv(t) {
+    if (!SIMP || !t) return t;
+    var o = "";
+    for (var ch of String(t)) o += FOLD.T2S[ch] || ch;
+    return o;
+  }
+
+  // 簡繁通檢：索引存的是繁體正文。查詢中的每個字展開成「自身＋本站出現過、可化為該字的繁體字」，
+  // 各種寫法分別查，結果合併去重（輸入繁體字只查該字，輸入簡體字連同對應各繁體字一併查）。
+  function expand(q) {
+    var words = q.split(/\s+/).filter(Boolean);
+    var slots = [];
+    words.forEach(function (w, wi) {
+      if (wi) slots.push(null);
+      Array.from(w).forEach(function (ch) {
+        var alts = FOLD.R[ch] ? Array.from(FOLD.R[ch]) : [ch];
+        if (alts.indexOf(ch) < 0) alts.unshift(ch);
+        slots.push(alts);
+      });
+    });
+    function size() { return slots.reduce(function (n, a) { return a ? n * a.length : n; }, 1); }
+    while (size() > CAP) { // 太多組合時，從候選最多的字開始只留前面的
+      var best = -1;
+      slots.forEach(function (a, i) { if (a && a.length > 1 && (best < 0 || a.length > slots[best].length)) best = i; });
+      if (best < 0) break;
+      slots[best] = slots[best].slice(0, slots[best].length - 1);
+    }
+    var out = [""];
+    slots.forEach(function (a) {
+      if (!a) { out = out.map(function (x) { return x + " "; }); return; }
+      var next = [];
+      out.forEach(function (x) { a.forEach(function (c) { next.push(x + c); }); });
+      out = next;
+    });
+    return out;
+  }
+
+  function searchAll(pf, q) {
+    return Promise.all(expand(q).map(function (v) { return pf.search(v); })).then(function (rs) {
+      if (rs.length === 1) return rs[0];
+      var seen = {}, all = [];
+      rs.forEach(function (r) { r.results.forEach(function (x) { if (!seen[x.id]) { seen[x.id] = 1; all.push(x); } }); });
+      all.sort(function (a, b) { return (b.score || 0) - (a.score || 0); });
+      return { results: all };
+    });
+  }
+
   var loaded = {}, state = { q: "", area: "works", results: {}, shown: 0, token: 0 };
 
   function load(area) {
@@ -24,7 +77,7 @@
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
-    if (text != null) e.textContent = text;
+    if (text != null) e.textContent = cv(text);
     return e;
   }
 
@@ -34,7 +87,7 @@
     String(html || "").split(/(<mark>|<\/mark>)/).reduce(function (inMark, part) {
       if (part === "<mark>") return true;
       if (part === "</mark>") return false;
-      var t = new DOMParser().parseFromString(part, "text/html").body.textContent;
+      var t = cv(new DOMParser().parseFromString(part, "text/html").body.textContent);
       if (inMark) { var m = el("mark", null, t); p.appendChild(m); } else if (t) { p.appendChild(document.createTextNode(t)); }
       return inMark;
     }, false);
@@ -71,7 +124,7 @@
         var sub = d.sub_results && d.sub_results.length ? d.sub_results[0] : null;
         var url = (sub && sub.url) || d.url;
         var a = el("a", "hit-title", (d.meta && d.meta.title) || d.url);
-        a.href = url.replace(/^\//, "") ? new URL(url.replace(/^\//, ""), root).href : url;
+        a.href = url.replace(/^\//, "") ? new URL(url.replace(/^\//, ""), linkRoot).href : url;
         li.appendChild(a);
         if (d.meta && d.meta.coll) li.appendChild(el("span", "hit-coll", " " + d.meta.coll));
         var subs = (d.sub_results || []).filter(function (s) { return /#d-\d{4}-\d\d-\d\d$/.test(s.url); }).slice(0, 3);
@@ -80,12 +133,12 @@
             var m = s.url.match(/#d-(\d{4})-(\d\d)-(\d\d)$/);
             var row = el("div", "sub-hit");
             var sa = el("a", null, m[1] + " 年 " + +m[2] + " 月 " + +m[3] + " 日");
-            sa.href = new URL(s.url.replace(/^\//, ""), root).href;
+            sa.href = new URL(s.url.replace(/^\//, ""), linkRoot).href;
             row.appendChild(sa);
             row.appendChild(excerptNode(s.excerpt));
             li.appendChild(row);
           });
-          a.removeAttribute("href"); a.href = new URL(d.url.replace(/^\//, ""), root).href;
+          a.removeAttribute("href"); a.href = new URL(d.url.replace(/^\//, ""), linkRoot).href;
         } else {
           li.appendChild(excerptNode(sub && sub.excerpt ? sub.excerpt : d.excerpt));
         }
@@ -102,13 +155,13 @@
     var token = ++state.token;
     state.q = q;
     if (area) state.area = area;
-    if (!q) { status.textContent = "請輸入要搜尋的字詞。"; return; }
-    status.textContent = "搜尋中…";
+    if (!q) { status.textContent = cv("請輸入要搜尋的字詞。"); return; }
+    status.textContent = cv("搜尋中…");
     state.results = {};
     // 先搜目前區，其餘區並行，結果到了就更新頁籤
     var order = [state.area].concat(AREAS.map(function (a) { return a.id; }).filter(function (i) { return i !== state.area; }));
     var pending = order.map(function (id) {
-      return load(id).then(function (pf) { return pf.search(q); }).then(function (res) {
+      return load(id).then(function (pf) { return searchAll(pf, q); }).then(function (res) {
         if (token !== state.token) return;
         state.results[id] = res;
         renderTabs();
@@ -118,12 +171,12 @@
     Promise.all(pending).then(function () {
       if (token !== state.token) return;
       var total = AREAS.reduce(function (s, a) { return s + (state.results[a.id] ? state.results[a.id].results.length : 0); }, 0);
-      status.textContent = total ? "「" + q + "」共 " + total + " 筆結果。" : "找不到「" + q + "」。可試試較短的詞，或改用繁體字形。";
+      status.textContent = cv(total ? "「" + q + "」共 " + total + " 筆結果。" : "找不到「" + q + "」。可試試較短的詞。");
       if (total && !state.results[state.area].results.length) {
         var first = AREAS.filter(function (a) { return state.results[a.id].results.length; })[0];
         state.area = first.id; renderTabs(); renderResults(true);
       }
-    }).catch(function (e) { status.textContent = "搜尋索引載入失敗：" + e.message; });
+    }).catch(function (e) { status.textContent = cv("搜尋索引載入失敗：") + e.message; });
   }
 
   function init() {
