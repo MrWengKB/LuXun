@@ -17435,8 +17435,9 @@
   "year": 1914,
   "yearBasis": "estimated",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/《魏子》序"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/gjxb/14.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄殘字，據虛閣網補全"
   },
   "yearNote": "輯校古籍序跋，成於1914—1915年間，年份待核"
  },
@@ -17586,12 +17587,17 @@
   "kind": "序跋",
   "order": 7,
   "year": 1922,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/桃色的云"
+   "name": "虛閣網（1981 年版正文）",
+   "url": "https://www.xuges.com/xdmj/luxun/ywx/025.htm",
+   "note": "已刪去注釋與編者按語，僅取正文；簡體以 OpenCC s2t 轉為繁體並校核；維基文庫僅錄目次或誤錄他篇，據虛閣網改為序跋全文"
   },
-  "yearNote": "據譯本年份"
+  "written": {
+   "date": "1922-07-02",
+   "calendar": "solar",
+   "source": "文末署"
+  }
  },
  {
   "id": "buyi-yiwen-005",

@@ -6,7 +6,7 @@ D = L.Data()
 COLL = 'buyi-yiwen'
 def key(t): return re.sub(r'^《([^《》]*)》$', r'\1', t)
 ours = {L.norm(key(w['title'])): w for w in D.works if w['collection'] == COLL}
-REPLACE = {'月界旅行', '桃色的雲', '苦悶的象徵', '十月', '表', '出了象牙之塔'}   # 維基文庫僅錄目次／誤錄他篇
+REPLACE = {'月界旅行', '桃色的云', '桃色的雲', '苦悶的象徵', '十月', '表', '出了象牙之塔'}   # 維基文庫僅錄目次／誤錄他篇
 SKIP = {'山民牧唱', '死魂靈'}                                              # 本庫已分篇收錄
 # 手動繫年：標題 -> ('w', written日期, 依據) | ('p', 發表日期, 刊物)
 MAN = {
