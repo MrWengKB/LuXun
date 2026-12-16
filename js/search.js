@@ -128,14 +128,27 @@
     return e;
   }
 
+  function termsRe() {
+    var set = {};
+    expand(state.q).forEach(function (vs) { vs.forEach(function (v) { set[v.replace(/"/g, "")] = 1; }); });
+    var ts = Object.keys(set).filter(Boolean).sort(function (a, b) { return b.length - a.length; });
+    return ts.length ? new RegExp("(" + ts.map(function (t) { return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }).join("|") + ")") : null;
+  }
+
   // Pagefind 的摘要只含 <mark>，其餘已跳脫；在此只保留 <mark>。
   function excerptNode(html) {
     var p = el("p", "excerpt");
     String(html || "").split(/(<mark>|<\/mark>)/).reduce(function (inMark, part) {
       if (part === "<mark>") return true;
       if (part === "</mark>") return false;
-      var t = cv(new DOMParser().parseFromString(part, "text/html").body.textContent);
-      if (inMark) { var m = el("mark", null, t); p.appendChild(m); } else if (t) { p.appendChild(document.createTextNode(t)); }
+      var raw = new DOMParser().parseFromString(part, "text/html").body.textContent;
+      if (inMark) { p.appendChild(el("mark", null, raw)); return inMark; }
+      // Pagefind 只標出第一個詞（各詞分開查詢），其餘詞在摘要中出現時由此補上標記
+      var re = termsRe();
+      (re ? raw.split(re) : [raw]).forEach(function (seg, i) {
+        if (!seg) return;
+        if (i % 2) p.appendChild(el("mark", null, seg)); else p.appendChild(document.createTextNode(cv(seg)));
+      });
       return inMark;
     }, false);
     return p;
