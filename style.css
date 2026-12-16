@@ -262,3 +262,5 @@ a.pn { text-decoration-style: dotted; text-decoration-color: #777; }
 .tl-months .off { color: #aaa; }
 .tl-months .mr-nianpu { margin-left: auto; }
 .timeline a.open { background: var(--paper-2); outline: 1px solid var(--red); }
+.timeline .tl-months a { border: 0; padding: .2rem .4rem; text-decoration: underline; text-underline-offset: .2em; }
+.timeline .tl-months { margin: .3rem 0 .5rem; }
