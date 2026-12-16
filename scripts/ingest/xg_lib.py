@@ -6,7 +6,7 @@ import xuges
 S2T = opencc.OpenCC('s2t'); T2S = opencc.OpenCC('t2s')
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..'))
 CLOUD = ['白云','黑云','乌云','云彩','云雾','云霄','云端','云集','风云','浮云','云层','云母','云烟','彩云','云海','云石','云朵','云霞','云雨','云翳','云峰','云气','云影','青云','烟云','云山','云天','云梯','红云','阴云','暮云','云锦','云鬓','云鬟','云间','祥云','云车','云龙','云中','乱云','碧云','愁云','云母','云汉','腾云','云游','云枝','云林','湿云','溼云','层云','云南','云水','云合','云门','云更','云长','云州','云岩','宝云','次云','吴云','云驹','云骏']
-REPL = [('懼幹忌', '懼干忌'), ('複評刻', '復評刻')]
+REPL = [('懼幹忌', '懼干忌'), ('複評刻', '復評刻'), ('街頭髮議論', '街頭發議論'), ('隻要', '只要'), ('鍾兒', '鐘兒')]
 _Y_PRE = set('〇一二三四五六七八九十百千萬万两兩數数多有尚其剩無无之不而所年歲岁里丈月斤寸尺茶史')
 _Y_NEXT = set('年卷人部種种里日月載载首篇章回力地暇波音味額额款孽黨党燼烬興兴悸韻韵生事资论')
 def _yu_more(s, i):
@@ -87,3 +87,46 @@ class Data:
         """依 ids 順序重編 order（1 起）；集內未列者接在後面。"""
         rest = [w['id'] for w in sorted([w for w in self.works if w['collection'] == coll], key=lambda w: w.get('order', 0)) if w['id'] not in ids]
         for i, wid in enumerate(list(ids) + rest, 1): self.by[wid]['order'] = i
+
+# ---------- 日期 ----------
+_D = {'〇': 0, '○': 0, '零': 0, 'O': 0, '一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6, '七': 7, '八': 8, '九': 9}
+def zhnum(s):
+    s = s.strip()
+    if re.fullmatch(r'\d+', s): return int(s)
+    if '十' in s:
+        a, b = s.split('十', 1)
+        return (_D.get(a, 1) if a else 1) * 10 + (_D.get(b, 0) if b else 0)
+    if s and all(c in _D for c in s): return int(''.join(str(_D[c]) for c in s))
+    return None
+_NUM = r'[〇○零一二三四五六七八九十\d]'
+def dates_in(s):
+    """依出現順序抽出 (年, 月|None, 日|None)。支援「一九二九年八月三十日」「1929年8月3日」「一千九百二十五年」。"""
+    out = []
+    for m in re.finditer(r'(%s{4})年(?:(%s{1,3})月)?(?:(%s{1,3})[日號号])?' % (_NUM, _NUM, _NUM), s):
+        y = zhnum(m.group(1)); mo = zhnum(m.group(2)) if m.group(2) else None; d = zhnum(m.group(3)) if m.group(3) else None
+        if y and 1881 <= y <= 1936: out.append((y, mo if mo and mo <= 12 else None, d if d and d <= 31 else None))
+    for m in re.finditer(r'一千九百(二十|三十)([一二三四五六七八九]?)年(?:(%s{1,3})月)?(?:(%s{1,3})[日號号])?' % (_NUM, _NUM), s):
+        y = 1900 + (20 if m.group(1) == '二十' else 30) + (_D[m.group(2)] if m.group(2) else 0)
+        mo = zhnum(m.group(3)) if m.group(3) else None; d = zhnum(m.group(4)) if m.group(4) else None
+        out.append((y, mo if mo and mo <= 12 else None, d if d and d <= 31 else None))
+    return out
+def fmt(t):
+    y, mo, d = t
+    return f'{y:04d}' + (f'-{mo:02d}' if mo else '') + (f'-{d:02d}' if mo and d else '')
+def last_date(paras_trad):
+    """最後幾段（署名行）中最後出現的日期"""
+    for p in reversed(paras_trad[-3:]):
+        ds = dates_in(p)
+        if ds: return ds[-1]
+    return None
+def pub_info(notes):
+    """注釋「最初發表于……」→ ((年,月,日), 刊物字串)"""
+    n = re.sub(r'<[^>]+>', '', notes)
+    m = re.search(r'最初[^。]{0,40}?发表于([^。；]{0,70})', n)
+    if m:
+        seg = conv(m.group(1))
+        ds = dates_in(seg)
+        v = re.search(r'《[^》]+》[^，。（]{0,12}', seg)
+        if ds: return ds[0], (v.group(0) if v else '')
+    return None, ''
+def pub_date(notes): return pub_info(notes)[0]
