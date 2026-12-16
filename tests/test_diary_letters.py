@@ -22,7 +22,7 @@ class PhraseTest(unittest.TestCase):
         self.assertEqual(landed("下午復西諦信"), "信")
 
     def test_receipt_xin_never_linked_for_lu_letters(self):
-        self.assertIsNone(landed("得曹聚仁寄蕭軍信，即轉寄"))
+        self.assertEqual(landed("得曹聚仁寄蕭軍信，即轉寄"), "轉寄")
         self.assertNotEqual(landed("得二弟復信，即寄母親信", names=["母親"]), None)
 
     def test_recipient_alias_preferred(self):
