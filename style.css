@@ -75,10 +75,11 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
 
 /* 時間軸 */
 .timeline { display: flex; flex-direction: column; gap: .3rem; margin: 1.5rem 0; font-family: var(--sans); font-size: .85rem; }
-.decade { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem; }
-.decade-label { width: 3.2rem; color: var(--ink-2); font-weight: 700; }
+.decade { display: flex; align-items: flex-start; gap: .25rem; }
+.decade .yrs { display: flex; flex-wrap: wrap; gap: .25rem; flex: 1; min-width: 0; }
+.decade-label { flex: none; width: 3.2rem; padding-top: .1rem; color: var(--ink-2); font-weight: 700; }
 .timeline a {
-  min-width: 2.1rem; text-align: center; padding: .05rem .3rem; border: 1px solid var(--line);
+  min-width: 2.6rem; text-align: center; padding: .05rem .25rem; border: 1px solid var(--line);
   border-radius: 3px; color: var(--ink); background: var(--paper);
 }
 .timeline a { text-decoration: none; }
