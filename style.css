@@ -47,6 +47,7 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
   padding: 1.2rem 1.25rem 2rem; text-align: center; font-family: var(--sans);
 }
 .site-footer p { max-width: var(--w); margin: 0 auto; }
+.site-footer .feedback { margin-top: .5rem; }
 
 /* 首頁 */
 .hero { text-align: center; padding: 2.5rem 0 1rem; }
