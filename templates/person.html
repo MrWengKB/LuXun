@@ -11,6 +11,11 @@
 {% if p.note is defined %}<p class="draft-note">{{ p.note }}</p>{% endif %}
 {% if p.rel is not defined %}<p class="source">此人與魯迅的關係，本站暫無可據的記載，待查證後補入。</p>{% endif %}
 
+{% if bio %}
+<h2 id="bio">簡介</h2>
+<p>{{ bio.text }}</p>
+<p class="source">{% for sname, surl, slabel in bio.sources %}{% if not loop.first %}；{% endif %}來源：<a href="{{ surl }}" target="_blank" rel="noopener">{{ slabel }}〈{{ sname }}〉</a>{% endfor %}（本站依其內容改寫；原條目以 CC BY-SA 4.0 授權）。</p>
+{% endif %}
 <h2 id="diary">日記中的出現</h2>
 {% if st.n %}
 <p>1912–1936 日記中共出現 <b>{{ st.n }}</b> 次，見於 <b>{{ st.days|length }}</b> 日。首次：<a href="../diary/{{ st.days[0][:4] }}/{{ st.days[0][5:] }}.html">{{ st.days[0] }}</a>；末次：<a href="../diary/{{ st.days[-1][:4] }}/{{ st.days[-1][5:] }}.html">{{ st.days[-1] }}</a>。</p>
@@ -51,6 +56,6 @@
 {% endfor %}
 </div>
 {% endif %}
-<p class="source">人名據別名表（data/people/people.json）自動比對日記正文，可能有同名誤計或漏計；日記底本、缺漏與字形見<a href="../diary/index.html">日記總目</a>。{% if p.life is defined %}生卒年依通行說法。{% endif %}</p>
+<p class="source">人名據別名表（data/people/people.json）自動比對日記正文，可能有同名誤計或漏計；日記底本、缺漏與字形見<a href="../diary/index.html">日記總目</a>。</p>
 </article>
 {% endblock %}

@@ -318,7 +318,8 @@ def main():
     people_all = peoplelib.load_people()
     pdays = [(d["date"], d["text"]) for y in diary_years for d in diary[y]["days"]]
     pres = peoplelib.scan(people_all, pdays)
-    ppages = peoplelib.selected(people_all, pres)
+    bios = load("people/bios.json", {})
+    ppages = [p for p in peoplelib.selected(people_all, pres) if p["cat"] == "kin" or p["id"] in bios]
     pmatcher = peoplelib.Matcher(people_all)
     plinkable = {p["id"] for p in ppages if not (p.get("note") or "").startswith("待查")}
 
@@ -491,7 +492,7 @@ def main():
         for d in r["days"]:
             daysby[d[:4]].append(d)
         maxn = max(r["byyear"].values(), default=1)
-        site.render("person.html", f"people/{p['id']}.html", p=p, st=r, letters=lts,
+        site.render("person.html", f"people/{p['id']}.html", p=p, st=r, letters=lts, bio=bios.get(p["id"]),
                     liangdishu=p["name"] == "許廣平",
                     aliases=[a for a, _ in r["alias"].most_common() if a != p["name"]],
                     byyear=[(y, r["byyear"].get(y, 0)) for y in diary_years], maxn=maxn,
