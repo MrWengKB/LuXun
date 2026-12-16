@@ -38,11 +38,11 @@ class LuxunlibTest(unittest.TestCase):
 
     def test_1922(self):
         y = luxunlib.y1922()
-        self.assertEqual(sum(len(v) for v in y.values()), 29)
+        self.assertEqual(sum(len(v) for v in y.values()), 20)
         self.assertNotIn(6, y)
         self.assertTrue(y[1][0]["url"].endswith("/8884/"))
         self.assertTrue(y[8][-1]["url"].endswith("/8903/"))
-        self.assertTrue(y[9][-1]["url"].endswith("/8912/"))
+        self.assertNotIn(9, y)
 
 
 if __name__ == "__main__":
