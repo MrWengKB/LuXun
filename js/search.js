@@ -76,21 +76,40 @@
       return new Promise(function (ok) { setTimeout(ok, 600); }).then(function () { return retry(f, n - 1); });
     });
   }
+  function pool(items, n, fn) { // 最多 n 個並發
+    var out = new Array(items.length), i = 0;
+    function worker() {
+      if (i >= items.length) return Promise.resolve();
+      var k = i++;
+      return fn(items[k]).then(function (r) { out[k] = r; }).then(worker);
+    }
+    var ws = [];
+    for (var j = 0; j < n; j++) ws.push(worker());
+    return Promise.all(ws).then(function () { return out; });
+  }
   function searchWord(pf, variants) {
     return seq(variants, function (v) { return pf.search(v); }).then(function (rs) {
       var all = merge(rs);
+      if (!all.length) { // 偶發空結果（如索引分片 503）：稍等再試一次
+        return new Promise(function (ok) { setTimeout(ok, 800); }).then(function () {
+          return seq(variants, function (v) { return pf.search(v); });
+        }).then(function (rs1) { return finish(merge(rs1)); });
+      }
+      return finish(all);
+    });
+    function finish(all) {
       var words = variants.map(function (v) { return v.replace(/"/g, ""); });
       if (all.length || words[0].length < 2) return all;
       return seq(words, function (v) { return pf.search(v); }).then(function (rs2) {
-        var cand = merge(rs2).slice(0, 40);
-        return seq(cand, function (x) { return x.data(); }).then(function (ds) {
+        var cand = merge(rs2).slice(0, 120);
+        return pool(cand, 4, function (x) { return retry(function () { return x.data(); }); }).then(function (ds) {
           return cand.filter(function (x, i) {
             var d = ds[i], texts = [d.excerpt].concat((d.sub_results || []).map(function (s) { return s.excerpt; }));
             return texts.some(function (t) { var tx = plain(t); return words.some(function (w) { return tx.indexOf(w) >= 0; }); });
           });
         });
       });
-    });
+    }
   }
 
   function searchAll(pf, q) {
@@ -138,17 +157,21 @@
   // Pagefind 的摘要只含 <mark>，其餘已跳脫；在此只保留 <mark>。
   function excerptNode(html) {
     var p = el("p", "excerpt");
-    String(html || "").split(/(<mark>|<\/mark>)/).reduce(function (inMark, part) {
-      if (part === "<mark>") return true;
-      if (part === "</mark>") return false;
-      var raw = new DOMParser().parseFromString(part, "text/html").body.textContent;
-      if (inMark) { p.appendChild(el("mark", null, raw)); return inMark; }
-      // Pagefind 只標出第一個詞（各詞分開查詢），其餘詞在摘要中出現時由此補上標記
-      var re = termsRe();
-      (re ? raw.split(re) : [raw]).forEach(function (seg, i) {
+    var re = termsRe();
+    var text = String(html || "").replace(/<\/?mark>/g, "");
+    var plainText = new DOMParser().parseFromString(text, "text/html").body.textContent;
+    if (re && re.test(plainText)) { // 以查詢詞自行標記（連續整詞），避免 Pagefind 逐字標記
+      plainText.split(re).forEach(function (seg, i) {
         if (!seg) return;
         if (i % 2) p.appendChild(el("mark", null, seg)); else p.appendChild(document.createTextNode(cv(seg)));
       });
+      return p;
+    }
+    String(html || "").split(/(<mark>|<\/mark>)/).reduce(function (inMark, part) {
+      if (part === "<mark>") return true;
+      if (part === "</mark>") return false;
+      var t = cv(new DOMParser().parseFromString(part, "text/html").body.textContent);
+      if (inMark) { p.appendChild(el("mark", null, t)); } else if (t) { p.appendChild(document.createTextNode(t)); }
       return inMark;
     }, false);
     return p;
