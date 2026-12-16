@@ -36,6 +36,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/狂人日記"
+  },
+  "published": {
+   "date": "1918-05",
+   "source": "蔡譜",
+   "venue": "新青年 4卷5號"
   }
  },
  {
@@ -56,6 +61,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/孔乙己"
+  },
+  "published": {
+   "date": "1919-04",
+   "source": "蔡譜",
+   "venue": "新青年 6卷4號"
   }
  },
  {
@@ -76,6 +86,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/藥"
+  },
+  "published": {
+   "date": "1919-05",
+   "source": "蔡譜",
+   "venue": "新青年 6卷5號"
   }
  },
  {
@@ -85,18 +100,25 @@
   "vol1938": 1,
   "kind": "小說",
   "order": 5,
-  "year": 1920,
+  "year": 1919,
   "yearBasis": "written",
   "group": "目錄",
   "written": {
-   "date": "1920-06",
+   "date": "1919-06",
    "calendar": "solar",
-   "source": "文末署"
+   "source": "蔡譜：六月末或七月初",
+   "display": "1919年6月末或7月初"
   },
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/明天"
-  }
+  },
+  "published": {
+   "date": "1919-10",
+   "source": "蔡譜",
+   "venue": "新潮 2卷1號"
+  },
+  "yearNote": "《吶喊》本文末署「一九二〇年六月」，但本篇已於1919年10月刊於《新潮》，署期有誤；依蔡譜改繫1919年。"
  },
  {
   "id": "nahan-006",
@@ -105,14 +127,24 @@
   "vol1938": 1,
   "kind": "小說",
   "order": 6,
-  "year": 1920,
-  "yearBasis": "estimated",
+  "year": 1919,
+  "yearBasis": "written",
   "group": "目錄",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/一件小事"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "《吶喊》本文末署「一九二〇年七月」，注明初次發表時無此署；依蔡譜與發表年改繫1919年（原為估定1920）。",
+  "written": {
+   "date": "1919-11",
+   "calendar": "solar",
+   "source": "蔡譜"
+  },
+  "published": {
+   "date": "1919-12",
+   "source": "蔡譜",
+   "venue": "晨報副刊·周年紀念增刊"
+  }
  },
  {
   "id": "nahan-007",
@@ -132,6 +164,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/頭髮的故事"
+  },
+  "published": {
+   "date": "1920-10",
+   "source": "蔡譜",
+   "venue": "時事新報·學燈"
   }
  },
  {
@@ -145,14 +182,21 @@
   "yearBasis": "written",
   "group": "目錄",
   "written": {
-   "date": "1920-10",
+   "date": "1920-08",
    "calendar": "solar",
-   "source": "文末署"
+   "source": "蔡譜：八月寫成",
+   "display": "1920年8月"
   },
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/風波"
-  }
+  },
+  "published": {
+   "date": "1920-09",
+   "source": "蔡譜",
+   "venue": "新青年 8卷1號"
+  },
+  "yearNote": "《吶喊》本文末署「一九二〇年十月」，但本篇已於1920年9月刊出，署期有誤；寫作月份依蔡譜。"
  },
  {
   "id": "nahan-009",
@@ -172,6 +216,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/故鄉"
+  },
+  "published": {
+   "date": "1921-05",
+   "source": "蔡譜",
+   "venue": "新青年 9卷1號"
   }
  },
  {
@@ -192,6 +241,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/阿Ｑ正傳"
+  },
+  "published": {
+   "date": "1921-12",
+   "source": "蔡譜",
+   "venue": "晨報副刊（連載至1922年2月12日）"
   }
  },
  {
@@ -212,6 +266,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/端午節"
+  },
+  "published": {
+   "date": "1922-09",
+   "source": "蔡譜",
+   "venue": "小說月報 13卷9號"
   }
  },
  {
@@ -232,6 +291,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/白光"
+  },
+  "published": {
+   "date": "1922-07",
+   "source": "蔡譜",
+   "venue": "東方雜誌 19卷13號"
   }
  },
  {
@@ -252,6 +316,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/兔和貓"
+  },
+  "published": {
+   "date": "1922-10",
+   "source": "蔡譜",
+   "venue": "晨報副刊"
   }
  },
  {
@@ -272,6 +341,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/鴨的喜劇"
+  },
+  "published": {
+   "date": "1922-12",
+   "source": "蔡譜",
+   "venue": "婦女雜誌 8卷12號"
   }
  },
  {
@@ -292,6 +366,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/社戲"
+  },
+  "published": {
+   "date": "1922-12",
+   "source": "蔡譜",
+   "venue": "小說月報 13卷12號"
   }
  },
  {
@@ -411,6 +490,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/我之節烈觀"
+  },
+  "published": {
+   "date": "1918-08",
+   "source": "蔡譜",
+   "venue": "新青年"
   }
  },
  {
@@ -431,6 +515,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/我們現在怎樣做父親"
+  },
+  "published": {
+   "date": "1919-10",
+   "source": "蔡譜",
+   "venue": "新青年 6卷6號"
   }
  },
  {
@@ -461,13 +550,18 @@
   "kind": "雜文",
   "order": 9,
   "year": 1923,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "group": "目录",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/娜拉走後怎樣"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "原為依集內編次估定；蔡譜記1923年12月講演。",
+  "written": {
+   "date": "1923-12",
+   "calendar": "solar",
+   "source": "蔡譜：十二月在北京女子高等師範學校講演"
+  }
  },
  {
   "id": "fen-010",
@@ -476,14 +570,19 @@
   "vol1938": 1,
   "kind": "雜文",
   "order": 10,
-  "year": 1923,
-  "yearBasis": "estimated",
+  "year": 1924,
+  "yearBasis": "written",
   "group": "目录",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/未有天才之前"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "原估定為1923年；蔡譜記1924年1月講演，改繫1924年。",
+  "written": {
+   "date": "1924-01",
+   "calendar": "solar",
+   "source": "蔡譜：一月在北京師範大學講演"
+  }
  },
  {
   "id": "fen-011",
@@ -504,7 +603,12 @@
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/論雷峰塔的倒掉"
   },
-  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表",
+  "published": {
+   "date": "1924-11",
+   "source": "蔡譜",
+   "venue": "語絲 創刊號"
+  }
  },
  {
   "id": "fen-012",
@@ -774,14 +878,19 @@
   "vol1938": 1,
   "kind": "雜文",
   "order": 25,
-  "year": 1925,
-  "yearBasis": "estimated",
+  "year": 1926,
+  "yearBasis": "written",
   "group": "目录",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/寫在《墳》後面"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "原估定為1925年；文末署「一九二六，一一，一一」，改繫1926年。",
+  "written": {
+   "date": "1926-11-11",
+   "calendar": "solar",
+   "source": "文末署"
+  }
  },
  {
   "id": "yecao-001",
@@ -1360,6 +1469,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/熱風/隨感錄/四十"
+  },
+  "published": {
+   "date": "1919-01",
+   "source": "蔡譜、許譜",
+   "venue": "新青年 6卷1號"
   }
  },
  {
@@ -1695,11 +1809,15 @@
   "kind": "雜文",
   "order": 31,
   "year": 1922,
-  "yearBasis": "heading",
+  "yearBasis": "published",
   "group": "一九二二年",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/估《學衡》"
+  },
+  "published": {
+   "date": "1922-02",
+   "source": "蔡譜"
   }
  },
  {
@@ -1920,6 +2038,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/祝福"
+  },
+  "published": {
+   "date": "1924-03",
+   "source": "蔡譜",
+   "venue": "東方雜誌 21卷6號"
   }
  },
  {
@@ -1940,6 +2063,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/弟兄"
+  },
+  "published": {
+   "date": "1926-02",
+   "source": "蔡譜",
+   "venue": "莽原 3期"
   }
  },
  {
@@ -1960,6 +2088,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/離婚"
+  },
+  "published": {
+   "date": "1925-11",
+   "source": "蔡譜",
+   "venue": "語絲 54期"
   }
  },
  {
@@ -1980,6 +2113,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/幸福的家庭"
+  },
+  "published": {
+   "date": "1924-03",
+   "source": "蔡譜",
+   "venue": "婦女雜誌 10卷3號"
   }
  },
  {
@@ -2020,6 +2158,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/長明燈"
+  },
+  "published": {
+   "date": "1925-03",
+   "source": "蔡譜",
+   "venue": "北京民國日報·副刊"
   }
  },
  {
@@ -2060,6 +2203,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/高老夫子"
+  },
+  "published": {
+   "date": "1925-05",
+   "source": "蔡譜",
+   "venue": "語絲 26期"
   }
  },
  {
@@ -2080,6 +2228,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/示衆"
+  },
+  "published": {
+   "date": "1925-04",
+   "source": "蔡譜",
+   "venue": "語絲 22期"
   }
  },
  {
@@ -2100,6 +2253,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/肥皂"
+  },
+  "published": {
+   "date": "1924-03",
+   "source": "蔡譜",
+   "venue": "晨報副刊"
   }
  },
  {
@@ -2120,6 +2278,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/在酒樓上"
+  },
+  "published": {
+   "date": "1924-05",
+   "source": "蔡譜",
+   "venue": "小說月報 15卷5號"
   }
  },
  {
@@ -2399,6 +2562,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/補天"
+  },
+  "published": {
+   "date": "1922-12",
+   "source": "蔡譜",
+   "venue": "晨報副刊·周年紀念增刊（原題〈不周山〉）"
   }
  },
  {
@@ -2419,6 +2587,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/奔月"
+  },
+  "published": {
+   "date": "1927-01",
+   "source": "蔡譜",
+   "venue": "莽原 2卷2期"
   }
  },
  {
@@ -2479,6 +2652,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/鑄劍"
+  },
+  "published": {
+   "date": "1927-04",
+   "source": "蔡譜",
+   "venue": "莽原 2卷8、9期（原題〈眉間尺〉）"
   }
  },
  {
@@ -3779,13 +3957,18 @@
   "kind": "序跋",
   "order": 29,
   "year": 1926,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "group": "目錄",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/華蓋集續編/後記"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "無日期，依集內編年次序推定",
+  "written": {
+   "date": "1926-10-14",
+   "calendar": "solar",
+   "source": "文末署月日，年據集內編次推定"
+  }
  },
  {
   "id": "huagaixu-030",
@@ -3912,14 +4095,19 @@
   "vol1938": 3,
   "kind": "雜文",
   "order": 36,
-  "year": 1926,
-  "yearBasis": "estimated",
+  "year": 1927,
+  "yearBasis": "written",
   "group": "目录",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/海上通信"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "原估定為1926年；文末署「一月十六夜，海上」，日記1927年1月16日「午發廈門」，故為1927年。",
+  "written": {
+   "date": "1927-01-16",
+   "calendar": "solar",
+   "source": "文末署月日，年據日記推定"
+  }
  },
  {
   "id": "eryi-001",
@@ -5190,13 +5378,18 @@
   "vol1938": 4,
   "kind": "序跋",
   "order": 31,
-  "year": 1928,
-  "yearBasis": "estimated",
+  "year": 1929,
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/《小彼得》譯本序"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "原估定為1928年；文末署「一九二九年九月十五日，校訖記」，改繫1929年。",
+  "written": {
+   "date": "1929-09-15",
+   "calendar": "solar",
+   "source": "文末署"
+  }
  },
  {
   "id": "sanxian-032",
@@ -5463,13 +5656,18 @@
   "vol1938": 4,
   "kind": "序跋",
   "order": 10,
-  "year": 1930,
-  "yearBasis": "estimated",
+  "year": 1931,
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/《野草》英文譯本序"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "原估定為1930年；文末署「十一月五日」，依《二心集》編次在1931年各篇之後，改繫1931年。",
+  "written": {
+   "date": "1931-11-05",
+   "calendar": "solar",
+   "source": "文末署月日，年據集內編次推定"
+  }
  },
  {
   "id": "erxin-011",
@@ -5654,13 +5852,18 @@
   "vol1938": 4,
   "kind": "雜文",
   "order": 20,
-  "year": 1930,
-  "yearBasis": "estimated",
+  "year": 1931,
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/關於翻譯的通信"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "原估定為1930年；文末署「一九三一，十二，二八」，改繫1931年。",
+  "written": {
+   "date": "1931-12-28",
+   "calendar": "solar",
+   "source": "文末署"
+  }
  },
  {
   "id": "erxin-021",
@@ -5689,13 +5892,18 @@
   "vol1938": 4,
   "kind": "雜文",
   "order": 22,
-  "year": 1930,
-  "yearBasis": "estimated",
+  "year": 1931,
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/黑暗中國的文藝界的現狀"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "原估定為1930年；蔡譜把本篇列於1931年（1月左聯五作家遇難之後），改繫1931年，月日不詳。",
+  "written": {
+   "date": "1931",
+   "calendar": "solar",
+   "source": "蔡譜：列於1931年條，月日不詳"
+  }
  },
  {
   "id": "erxin-023",
@@ -5744,13 +5952,17 @@
   "year": 1931,
   "yearBasis": "written",
   "written": {
-   "date": "1931-10-27",
+   "date": "1931-07",
    "calendar": "solar",
-   "source": "維基文庫篇首日期"
+   "source": "蔡譜、許譜：七月在社會科學研究會講演"
   },
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/上海文藝之一瞥"
+  },
+  "published": {
+   "date": "1931-10-27",
+   "source": "維基文庫篇首日期"
   }
  },
  {
@@ -6376,13 +6588,18 @@
   "kind": "雜文",
   "order": 18,
   "year": 1933,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/迎頭經"
   },
   "yearNote": "無日期，依集內編年次序推定",
-  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表",
+  "written": {
+   "date": "1933-03-19",
+   "calendar": "solar",
+   "source": "文末署月日，年據集內編次推定"
+  }
  },
  {
   "id": "weiziyou-019",
@@ -7060,12 +7277,17 @@
   "kind": "序跋",
   "order": 5,
   "year": 1932,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/《豎琴》前記"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "無日期，依集內編年次序推定",
+  "written": {
+   "date": "1932-09-09",
+   "calendar": "solar",
+   "source": "文末署"
+  }
  },
  {
   "id": "nanqiang-006",
@@ -7251,7 +7473,7 @@
   "kind": "雜文",
   "order": 15,
   "year": 1933,
-  "yearBasis": "published",
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/為了忘卻的記念"
@@ -7259,6 +7481,11 @@
   "published": {
    "date": "1933-04-01",
    "source": "據注釋所記首次發表日期"
+  },
+  "written": {
+   "date": "1933-02",
+   "calendar": "solar",
+   "source": "蔡譜：二月作"
   }
  },
  {
@@ -7363,13 +7590,18 @@
   "kind": "雜文",
   "order": 21,
   "year": 1933,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/關於女人"
   },
   "yearNote": "無日期，依集內編年次序推定",
-  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表",
+  "written": {
+   "date": "1933-04-11",
+   "calendar": "solar",
+   "source": "文末署月日，年據集內編次推定"
+  }
  },
  {
   "id": "nanqiang-022",
@@ -7379,13 +7611,18 @@
   "kind": "雜文",
   "order": 22,
   "year": 1933,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/真假堂吉訶德"
   },
   "yearNote": "無日期，依集內編年次序推定",
-  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表"
+  "note": "據維基文庫標示，本篇為瞿秋白所作或合作，魯迅修改署名發表",
+  "written": {
+   "date": "1933-04-11",
+   "calendar": "solar",
+   "source": "文末署月日，年據集內編次推定"
+  }
  },
  {
   "id": "nanqiang-023",
@@ -7981,12 +8218,17 @@
   "kind": "雜文",
   "order": 52,
   "year": 1933,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/答楊邨人先生公開信的公開信"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "無日期，依集內編年次序推定",
+  "written": {
+   "date": "1933-12-28",
+   "calendar": "solar",
+   "source": "文末署"
+  }
  },
  {
   "id": "zhunfengyue-001",
@@ -9066,12 +9308,17 @@
   "kind": "雜文",
   "order": 48,
   "year": 1933,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/雙十懷古"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "無日期，依集內編年次序推定",
+  "written": {
+   "date": "1933-10-01",
+   "calendar": "solar",
+   "source": "文末署月日，年據集內編次推定"
+  }
  },
  {
   "id": "zhunfengyue-049",
@@ -10002,13 +10249,18 @@
   "kind": "雜文",
   "order": 26,
   "year": 1934,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "group": "目錄",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/「……」「□□□□」論補"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "無日期，依集內編年次序推定",
+  "written": {
+   "date": "1934-05-24",
+   "calendar": "solar",
+   "source": "文末署月日，年據集內編次推定"
+  }
  },
  {
   "id": "bianwen-027",
@@ -10038,13 +10290,18 @@
   "kind": "雜文",
   "order": 28,
   "year": 1934,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "group": "目錄",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/倒提"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "無日期，依集內編年次序推定",
+  "written": {
+   "date": "1934-06-03",
+   "calendar": "solar",
+   "source": "文末署月日，年據集內編次推定"
+  }
  },
  {
   "id": "bianwen-029",
@@ -10773,11 +11030,16 @@
   "kind": "雜文",
   "order": 3,
   "year": 1934,
-  "yearBasis": "heading",
+  "yearBasis": "written",
   "group": "一九三四年",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/答國際文學社問"
+  },
+  "written": {
+   "date": "1934-03",
+   "calendar": "solar",
+   "source": "蔡譜：三月作"
   }
  },
  {
@@ -11058,12 +11320,18 @@
   "kind": "雜文",
   "order": 19,
   "year": 1934,
-  "yearBasis": "heading",
+  "yearBasis": "written",
   "group": "一九三四年",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/門外文談"
-  }
+  },
+  "written": {
+   "date": "1934-08",
+   "calendar": "solar",
+   "source": "蔡譜：八月作"
+  },
+  "yearNote": "原依集內年份標題繫年；蔡譜記1934年8月作，同年。"
  },
  {
   "id": "qiejieting-020",
@@ -12284,12 +12552,17 @@
   "kind": "雜文",
   "order": 44,
   "year": 1935,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/陀思妥夫斯基的事"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "無日期，依集內編年次序推定",
+  "written": {
+   "date": "1935-11-20",
+   "calendar": "solar",
+   "source": "文末署月日，年據集內編次推定"
+  }
  },
  {
   "id": "qiejieting2-045",
@@ -12338,12 +12611,17 @@
   "kind": "雜文",
   "order": 47,
   "year": 1935,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/「題未定」草（六至九）"
   },
-  "yearNote": "無日期，依集內編年次序推定"
+  "yearNote": "無日期，依集內編年次序推定",
+  "written": {
+   "date": "1935-12-18",
+   "calendar": "solar",
+   "source": "文末署「十二月十八——十九夜」，年據集內編次推定"
+  }
  },
  {
   "id": "qiejieting2-048",
@@ -12610,9 +12888,9 @@
   "year": 1936,
   "yearBasis": "written",
   "written": {
-   "date": "1936",
+   "date": "1936-08",
    "calendar": "solar",
-   "source": "維基文庫篇首日期"
+   "source": "蔡譜：八月作"
   },
   "source": {
    "name": "維基文庫",
@@ -12668,9 +12946,9 @@
   "year": 1936,
   "yearBasis": "written",
   "written": {
-   "date": "1936",
+   "date": "1936-10-17",
    "calendar": "solar",
-   "source": "維基文庫篇首日期"
+   "source": "蔡譜：十月十七日開始寫作，未完"
   },
   "source": {
    "name": "維基文庫",
@@ -13123,6 +13401,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/斯巴達之魂"
+  },
+  "published": {
+   "date": "1903-06",
+   "source": "蔡譜",
+   "venue": "浙江潮 5期"
   }
  },
  {
@@ -13138,6 +13421,11 @@
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/說鈤"
+  },
+  "published": {
+   "date": "1903-10",
+   "source": "蔡譜",
+   "venue": "浙江潮 8期"
   }
  },
  {
@@ -13945,13 +14233,25 @@
   "vol1938": 7,
   "kind": "雜文",
   "order": 1,
-  "year": 1912,
-  "yearBasis": "heading",
+  "year": 1911,
+  "yearBasis": "written",
   "group": "一九一二年",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/懷舊（魯迅《集外集拾遺》）"
-  }
+  },
+  "written": {
+   "date": "1911",
+   "calendar": "solar",
+   "source": "許譜、蔡譜：冬寫成",
+   "display": "1911年冬"
+  },
+  "published": {
+   "date": "1913-04-25",
+   "source": "許譜、蔡譜",
+   "venue": "小說月報 4卷1號（署名周逴）"
+  },
+  "yearNote": "原依集內標題繫1912年；許譜與蔡譜均記1911年冬寫成，1913年4月25日才發表，改繫1911年。"
  },
  {
   "id": "jiwaijishiyi-002",
@@ -17823,13 +18123,18 @@
   "vol1938": null,
   "kind": "序跋",
   "order": 36,
-  "year": 1929,
-  "yearBasis": "estimated",
+  "year": 1931,
+  "yearBasis": "written",
   "source": {
    "name": "維基文庫",
    "url": "https://zh.wikisource.org/wiki/《梅令格的〈关于文学史〉》译者附记"
   },
-  "yearNote": "無日期線索，依鄰近篇目編次推定"
+  "yearNote": "原估定為1929年；文末署「一九三一年十二月三日」，改繫1931年。",
+  "written": {
+   "date": "1931-12-03",
+   "calendar": "solar",
+   "source": "文末署"
+  }
  },
  {
   "id": "buyi-yiwen-037",
@@ -18344,7 +18649,8 @@
   },
   "published": {
    "date": "1903-10",
-   "source": "據注釋所記首次發表日期"
+   "source": "據注釋所記首次發表日期；刊物卷期據蔡譜",
+   "venue": "浙江潮 8期"
   }
  },
  {
@@ -18532,11 +18838,16 @@
   "kind": "序跋",
   "order": 23,
   "year": 1918,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "中文馬克思主義文庫（《魯迅全集》人民文學出版社版錄入）",
    "url": "https://www.marxists.org/chinese/reference-books/luxun/24/014.htm",
    "note": "維基文庫未錄入；已刪去注釋，僅取正文"
+  },
+  "written": {
+   "date": "1918-08-03",
+   "calendar": "solar",
+   "source": "文末署「七年八月三日重閱記之」（民國七年）"
   }
  },
  {
@@ -18625,12 +18936,18 @@
   "kind": "雜文",
   "order": 28,
   "year": 1919,
-  "yearBasis": "estimated",
+  "yearBasis": "published",
   "source": {
    "name": "中文馬克思主義文庫（《魯迅全集》人民文學出版社版錄入）",
    "url": "https://www.marxists.org/chinese/reference-books/luxun/24/020.htm",
    "note": "維基文庫未錄入；已刪去注釋，僅取正文"
-  }
+  },
+  "published": {
+   "date": "1919-08",
+   "source": "蔡譜",
+   "venue": "國民公報·新文藝（署名神飛，連載至9月）"
+  },
+  "yearNote": "原為估定；蔡譜記1919年8至9月發表於《國民公報》「新文藝」欄，署名「神飛」。"
  },
  {
   "id": "buyi-jiwai-029",
@@ -18677,13 +18994,19 @@
   "vol1938": null,
   "kind": "雜文",
   "order": 31,
-  "year": 1921,
-  "yearBasis": "estimated",
+  "year": 1922,
+  "yearBasis": "written",
   "source": {
    "name": "中文馬克思主義文庫（《魯迅全集》人民文學出版社版錄入）",
    "url": "https://www.marxists.org/chinese/reference-books/luxun/24/024.htm",
    "note": "維基文庫未錄入；已刪去注釋，僅取正文"
-  }
+  },
+  "written": {
+   "date": "1922-08-03",
+   "calendar": "solar",
+   "source": "文末署「十一年八月三日」（民國十一年）"
+  },
+  "yearNote": "原估定為1921年；文末署民國十一年（1922）八月三日，改繫1922年。"
  },
  {
   "id": "buyi-jiwai-032",
@@ -18884,11 +19207,16 @@
   "kind": "序跋",
   "order": 42,
   "year": 1925,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "中文馬克思主義文庫（《魯迅全集》人民文學出版社版錄入）",
    "url": "https://www.marxists.org/chinese/reference-books/luxun/24/035.htm",
    "note": "維基文庫未錄入；已刪去注釋，僅取正文"
+  },
+  "written": {
+   "date": "1925-09-10",
+   "calendar": "solar",
+   "source": "文末署"
   }
  },
  {
@@ -19475,11 +19803,16 @@
   "kind": "雜文",
   "order": 74,
   "year": 1930,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "中文馬克思主義文庫（《魯迅全集》人民文學出版社版錄入）",
    "url": "https://www.marxists.org/chinese/reference-books/luxun/24/067.htm",
    "note": "維基文庫未錄入；已刪去注釋，僅取正文"
+  },
+  "written": {
+   "date": "1930-09-01",
+   "calendar": "solar",
+   "source": "文末署"
   }
  },
  {
@@ -19835,11 +20168,16 @@
   "kind": "雜文",
   "order": 93,
   "year": 1934,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "中文馬克思主義文庫（《魯迅全集》人民文學出版社版錄入）",
    "url": "https://www.marxists.org/chinese/reference-books/luxun/24/090.htm",
    "note": "維基文庫未錄入；已刪去注釋，僅取正文"
+  },
+  "written": {
+   "date": "1934-09-03",
+   "calendar": "solar",
+   "source": "文末署月日，戌年即1934年"
   }
  },
  {
@@ -19850,11 +20188,16 @@
   "kind": "雜文",
   "order": 94,
   "year": 1934,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "中文馬克思主義文庫（《魯迅全集》人民文學出版社版錄入）",
    "url": "https://www.marxists.org/chinese/reference-books/luxun/24/091.htm",
    "note": "維基文庫未錄入；已刪去注釋，僅取正文"
+  },
+  "written": {
+   "date": "1934-09-03",
+   "calendar": "solar",
+   "source": "文末署月日，年據同批題跋推定"
   }
  },
  {
@@ -19865,11 +20208,16 @@
   "kind": "雜文",
   "order": 95,
   "year": 1934,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "中文馬克思主義文庫（《魯迅全集》人民文學出版社版錄入）",
    "url": "https://www.marxists.org/chinese/reference-books/luxun/24/092.htm",
    "note": "維基文庫未錄入；已刪去注釋，僅取正文"
+  },
+  "written": {
+   "date": "1934-09",
+   "calendar": "solar",
+   "source": "文末署「狗兒年……九月重裝並記」，年據同批題跋推定"
   }
  },
  {
@@ -19880,11 +20228,16 @@
   "kind": "雜文",
   "order": 96,
   "year": 1934,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "中文馬克思主義文庫（《魯迅全集》人民文學出版社版錄入）",
    "url": "https://www.marxists.org/chinese/reference-books/luxun/24/093.htm",
    "note": "維基文庫未錄入；已刪去注釋，僅取正文"
+  },
+  "written": {
+   "date": "1934-09",
+   "calendar": "solar",
+   "source": "文末署「成年九月」，年據同批題跋推定"
   }
  },
  {
@@ -19929,11 +20282,16 @@
   "kind": "雜文",
   "order": 99,
   "year": 1934,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "中文馬克思主義文庫（《魯迅全集》人民文學出版社版錄入）",
    "url": "https://www.marxists.org/chinese/reference-books/luxun/24/096.htm",
    "note": "維基文庫未錄入；已刪去注釋，僅取正文"
+  },
+  "written": {
+   "date": "1934-12-09",
+   "calendar": "solar",
+   "source": "文末署「成年冬十二月九日」，戌年即1934年"
   }
  },
  {
@@ -20157,11 +20515,17 @@
   "kind": "序跋",
   "order": 111,
   "year": 1909,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "source": {
    "name": "中文馬克思主義文庫（《魯迅全集》人民文學出版社版錄入）",
    "url": "https://www.marxists.org/chinese/reference-books/luxun/24/113.htm",
    "note": "維基文庫未錄入；已刪去注釋，僅取正文"
+  },
+  "written": {
+   "date": "1909-04",
+   "calendar": "lunar",
+   "source": "文末署「己酉三月」（農曆）→1909年4–5月",
+   "display": "1909年4–5月（農曆己酉三月）"
   }
  },
  {

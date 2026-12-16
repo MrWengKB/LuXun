@@ -31,10 +31,12 @@
     <li id="n-{{ loop.index }}"{% if n.flag is defined %} class="flagged"{% endif %}>
       <span class="when">{{ n.display }}{% if n.calendar is defined %}<span class="cal">{{ '陽曆' if n.calendar == 'solar' else ('陰曆' if n.calendar == 'lunar' else '') }}</span>{% endif %}</span>
       <span class="what">{{ n.text | safe }}{% if n.diary is defined and n.diary %} <a class="diary-link" href="../diary/{{ n.diary[:4] }}.html#d-{{ n.diary }}">日記</a>{% endif %}</span>
+      {% if n.xcheck is defined %}<span class="xcheck">互校：{{ n.xcheck }}</span>{% endif %}
       {% if n.flag is defined %}<span class="flag" title="待考">待考：{{ n.flag }}</span>{% endif %}
     </li>
   {% endfor %}
   </ol>
+  {% if notes | selectattr('src', 'defined') | list %}<p class="source">補註據蔡輝振《魯迅年譜》簡譜所記事實由本站改寫；蔡譜月日未標曆法，依通行年譜體例視為公曆，與許譜換算結果不合者標「待考」。</p>{% endif %}
   {% else %}
   <p class="empty">本年無記載。</p>
   {% endif %}

@@ -43,3 +43,9 @@ python3 scripts/build.py
   - `assets/hanxing-angu-yuan.svg`：「寒星闇故園」左起橫排題字，向量描摹，`fill=currentColor`；以 `<img>` 引用顯示黑字，內嵌 `<svg>` 時可隨文字色變化。另有透明底 `assets/hanxing-angu-yuan.png` 與白底 `assets/hanxing-angu-yuan-white.png`。首頁 hero 即用此圖。
   - `favicon.svg`、`favicon.ico`、`favicon-32/192/512.png`、`apple-touch-icon.png`（180×180）：取自落款「魯」字，黑底白字。
 - 全站配色：白底黑字（`style.css` 頂部變數），不再隨系統切換深色。
+
+## 階段三補：蔡譜補註
+
+- `scripts/cai_notes.py`：蔡輝振簡譜的事實，由本站自行改寫（不含原文，蔡譜存檔不入 repo），每條標月日與互校／待考說明；蔡譜已知錯字已更正。
+- `scripts/apply_cai.py`：把上述補註寫入 `data/years.json`（`src: "蔡譜"` 標記，可重跑），並依蔡譜修正「估」篇目繫年、補作品寫作／發表資料與譯作譯成年；結果與待考清單見 `data/review/cai.json`。
+- 蔡譜月日未標曆法，一律依通行年譜體例視為公曆；與許譜（民國前原注為陰曆）換算後不合者，在年譜頁標「待考」。

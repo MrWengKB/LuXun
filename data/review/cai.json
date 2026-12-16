@@ -1,0 +1,1118 @@
+{
+ "missingIds": [],
+ "worksChanged": [
+  {
+   "id": "nahan-005",
+   "title": "明天",
+   "from": {
+    "year": 1920,
+    "basis": "written"
+   },
+   "to": {
+    "year": 1919,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "nahan-006",
+   "title": "一件小事",
+   "from": {
+    "year": 1920,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1919,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "fen-009",
+   "title": "娜拉走後怎樣",
+   "from": {
+    "year": 1923,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1923,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "fen-010",
+   "title": "未有天才之前",
+   "from": {
+    "year": 1923,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1924,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "fen-025",
+   "title": "寫在《墳》後面",
+   "from": {
+    "year": 1925,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1926,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "refeng-031",
+   "title": "估《學衡》",
+   "from": {
+    "year": 1922,
+    "basis": "heading"
+   },
+   "to": {
+    "year": 1922,
+    "basis": "published"
+   }
+  },
+  {
+   "id": "huagaixu-029",
+   "title": "後記",
+   "from": {
+    "year": 1926,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1926,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "huagaixu-036",
+   "title": "海上通信",
+   "from": {
+    "year": 1926,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1927,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "sanxian-031",
+   "title": "《小彼得》譯本序",
+   "from": {
+    "year": 1928,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1929,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "erxin-010",
+   "title": "《野草》英文譯本序",
+   "from": {
+    "year": 1930,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1931,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "erxin-020",
+   "title": "關於翻譯的通信",
+   "from": {
+    "year": 1930,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1931,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "erxin-022",
+   "title": "黑暗中國的文藝界的現狀",
+   "from": {
+    "year": 1930,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1931,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "weiziyou-018",
+   "title": "迎頭經",
+   "from": {
+    "year": 1933,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1933,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "nanqiang-005",
+   "title": "《豎琴》前記",
+   "from": {
+    "year": 1932,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1932,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "nanqiang-015",
+   "title": "為了忘卻的記念",
+   "from": {
+    "year": 1933,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1933,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "nanqiang-021",
+   "title": "關於女人",
+   "from": {
+    "year": 1933,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1933,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "nanqiang-022",
+   "title": "真假堂吉訶德",
+   "from": {
+    "year": 1933,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1933,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "nanqiang-052",
+   "title": "答楊邨人先生公開信的公開信",
+   "from": {
+    "year": 1933,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1933,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "zhunfengyue-048",
+   "title": "雙十懷古",
+   "from": {
+    "year": 1933,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1933,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "bianwen-026",
+   "title": "「……」「□□□□」論補",
+   "from": {
+    "year": 1934,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1934,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "bianwen-028",
+   "title": "倒提",
+   "from": {
+    "year": 1934,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1934,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "qiejieting-003",
+   "title": "答國際文學社問",
+   "from": {
+    "year": 1934,
+    "basis": "heading"
+   },
+   "to": {
+    "year": 1934,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "qiejieting-019",
+   "title": "門外文談",
+   "from": {
+    "year": 1934,
+    "basis": "heading"
+   },
+   "to": {
+    "year": 1934,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "qiejieting2-044",
+   "title": "陀思妥夫斯基的事",
+   "from": {
+    "year": 1935,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1935,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "qiejieting2-047",
+   "title": "「題未定」草（六至九）",
+   "from": {
+    "year": 1935,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1935,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "jiwaijishiyi-001",
+   "title": "懷舊",
+   "from": {
+    "year": 1912,
+    "basis": "heading"
+   },
+   "to": {
+    "year": 1911,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "buyi-yiwen-036",
+   "title": "《梅令格的〈關於文學史〉》譯者附記",
+   "from": {
+    "year": 1929,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1931,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "buyi-jiwai-023",
+   "title": "《墨經正文》重閱後記",
+   "from": {
+    "year": 1918,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1918,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "buyi-jiwai-028",
+   "title": "自言自語",
+   "from": {
+    "year": 1919,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1919,
+    "basis": "published"
+   }
+  },
+  {
+   "id": "buyi-jiwai-031",
+   "title": "《遂初堂書目》抄校說明",
+   "from": {
+    "year": 1921,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1922,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "buyi-jiwai-042",
+   "title": "《中國小說史略》再版附識",
+   "from": {
+    "year": 1925,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1925,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "buyi-jiwai-074",
+   "title": "題贈馮蕙熹",
+   "from": {
+    "year": 1930,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1930,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "buyi-jiwai-093",
+   "title": "題《淞隱漫錄》",
+   "from": {
+    "year": 1934,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1934,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "buyi-jiwai-094",
+   "title": "題《淞隱續錄》殘本",
+   "from": {
+    "year": 1934,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1934,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "buyi-jiwai-095",
+   "title": "題《漫遊隨錄圖記》殘本",
+   "from": {
+    "year": 1934,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1934,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "buyi-jiwai-096",
+   "title": "題《風箏誤》",
+   "from": {
+    "year": 1934,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1934,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "buyi-jiwai-099",
+   "title": "題《芥子園畫譜三集》贈許廣平",
+   "from": {
+    "year": 1934,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1934,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "buyi-jiwai-111",
+   "title": "《勁草》譯本序（殘稿）",
+   "from": {
+    "year": 1909,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1909,
+    "basis": "written"
+   }
+  }
+ ],
+ "translationsChanged": [
+  {
+   "id": "tr-06",
+   "title": "工人綏惠略夫",
+   "from": {
+    "year": 1921,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1920,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-07",
+   "title": "一個青年的夢",
+   "from": {
+    "year": 1922,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1920,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-09",
+   "title": "桃色的雲",
+   "from": {
+    "year": 1923,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1922,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-11",
+   "title": "出了象牙之塔",
+   "from": {
+    "year": 1926,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1925,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-12",
+   "title": "思想·山水·人物",
+   "from": {
+    "year": 1928,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1928,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-18",
+   "title": "近代美術史潮論",
+   "from": {
+    "year": 1929,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1928,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-19",
+   "title": "藝術論（盧那卡爾斯基）",
+   "from": {
+    "year": 1929,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1929,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-21",
+   "title": "藝術論（蒲力汗諾夫）",
+   "from": {
+    "year": 1930,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1930,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-22",
+   "title": "現代新興文學的諸問題",
+   "from": {
+    "year": 1929,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1929,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-23",
+   "title": "文藝與批評",
+   "from": {
+    "year": 1930,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1929,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-25",
+   "title": "十月",
+   "from": {
+    "year": 1930,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1930,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-26",
+   "title": "毀滅",
+   "from": {
+    "year": 1931,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1930,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-29",
+   "title": "豎琴",
+   "from": {
+    "year": 1933,
+    "basis": "published"
+   },
+   "to": {
+    "year": 1932,
+    "basis": "written"
+   }
+  },
+  {
+   "id": "tr-30",
+   "title": "一天的工作",
+   "from": {
+    "year": 1933,
+    "basis": "estimated"
+   },
+   "to": {
+    "year": 1932,
+    "basis": "written"
+   }
+  }
+ ],
+ "notes": 199,
+ "flags": [
+  {
+   "year": 1881,
+   "display": "1881年9月25日",
+   "text": "出生於浙江紹興府會稽縣東昌坊口的新台門周家，與許譜所記農曆八月初三相合。另記幼名",
+   "flag": "許譜以「樟壽」為小名，蔡譜以「樟壽」為本名、「阿張」為小名，稱謂不同。"
+  },
+  {
+   "year": 1887,
+   "display": "1887年春",
+   "text": "入家塾，從叔祖玉田先生初讀《鑑略》。",
+   "flag": "許譜繫於1886年（是年入塾），蔡譜繫於1887年，相差一年；蔡譜虛歲七歲，許譜虛歲六歲。"
+  },
+  {
+   "year": 1888,
+   "display": "1888年11月",
+   "text": "妹端姑因天花夭折，未滿一歲；三弟周建人同月出生。",
+   "flag": "許譜作「妹端生」，農曆十月（公曆11–12月）夭折，與蔡譜十一月大致相合；二人姓名寫法不同（端姑／端生）。建人生月僅見蔡譜。"
+  },
+  {
+   "year": 1893,
+   "display": "1893年7月",
+   "text": "四弟椿壽出生。",
+   "flag": "僅見蔡譜；蔡譜未標曆法，月份是否為農曆待核。"
+  },
+  {
+   "year": 1898,
+   "display": "1898年10月",
+   "text": "不滿水師學堂的守舊腐敗，改考江南陸師學堂附設的礦務鐵路學堂。其時受康梁維新思想影",
+   "flag": "許譜繫於1899年正月（公曆2–3月）改入路礦學堂，蔡譜繫於1898年十月，相差約四個月，待與魯迅博物館版年譜核對。"
+  },
+  {
+   "year": 1901,
+   "display": "1901年11月",
+   "text": "在礦務鐵路學堂讀書期間，到青龍山煤礦實習。",
+   "flag": "僅見蔡譜，月份待核。"
+  },
+  {
+   "year": 1902,
+   "display": "1902年4月",
+   "text": "由兩江總督劉坤一派赴日本留學，入東京弘文學院學習日語。",
+   "flag": "許譜作農曆二月（公曆3–4月）派赴日本，蔡譜以四月入學院計，二者相容。許譜稱「江南督練公所」派遣，派遣機構寫法不同。"
+  },
+  {
+   "year": 1902,
+   "display": "1902年11月",
+   "text": "與許壽裳、陶成章等百餘名浙江留學生在東京組成浙江同鄉會，議定出版《浙江潮》月刊；",
+   "flag": "僅見蔡譜，月份待核。"
+  },
+  {
+   "year": 1906,
+   "display": "1906年1月",
+   "text": "蔡譜稱此時棄醫從文，決定以文藝改變國民精神。",
+   "flag": "許譜說是1906年農曆六月（公曆7–8月）中止學醫；蔡譜此條月份是否與魯迅博物館版年譜一致，尚待核對。蔡譜原句「改變國」缺字，應為「國民精神」之類。"
+  },
+  {
+   "year": 1910,
+   "display": "1910年4月",
+   "text": "祖母蔣太君去世，年六十九歲。",
+   "flag": "許譜明記農曆四月初五（公曆1910年5月13日）；蔡譜四月疑沿用農曆月份，若視為公曆則與許譜差一個月，應以許譜為準。"
+  },
+  {
+   "year": 1911,
+   "display": "1911年11月",
+   "text": "杭州光復；紹興光復後，王金發為首的紹興軍政府委任魯迅為山會初級師範學堂監督。",
+   "flag": "許譜作農曆九月（公曆10–11月）紹興光復，稱任「紹興師範學校校長」，校名、職稱寫法不同。"
+  },
+  {
+   "year": 1914,
+   "display": "1914年11月",
+   "text": "輯《會稽郡故書雜集》成，並作序。",
+   "flag": "蔡譜書名誤作「會稽故事雜集」，且下一年一月又記「輯成《會稽郡故書雜集》」，疑為同一書的兩個階段（序作於1914年，1915年一月印行）。"
+  },
+  {
+   "year": 1919,
+   "display": "1919年6–7月",
+   "text": "小說〈明天〉寫成，10月刊於傅斯年主編的北京《新潮》月刊第二卷第一號。",
+   "flag": "蔡譜說寫於六月末或七月初；但《吶喊》本文末署「一九二〇年六月」，與其刊於1919年10月矛盾，本站依發表年改繫1919年。"
+  },
+  {
+   "year": 1919,
+   "display": "1919年11月",
+   "text": "在《國民公報》「寸鐵」欄，以「黃棘」為筆名發表短評四則。",
+   "flag": "蔡譜繫於十一月，但本站作品資料〈寸鐵〉首次發表為1919年8月12日，疑蔡譜把「同月」誤連到遷居一事上。"
+  },
+  {
+   "year": 1922,
+   "display": "1922年12月",
+   "text": "編成小說集《吶喊》，收1918至1922年的小說十五篇，並作〈自序〉。1930年",
+   "flag": "蔡譜稱次年8月由北京新潮社初版；許譜作1923年9月「印成」，兩者相差一個月。"
+  },
+  {
+   "year": 1925,
+   "display": "1925年1月15日",
+   "text": "起，以〈忽然想到〉為總題陸續寫雜文十一篇，至6月18日完。",
+   "flag": "本站作品資料中〈忽然想到〉各篇起於1925年2月16日，與蔡譜起日不合，待核。"
+  },
+  {
+   "year": 1925,
+   "display": "1925年2月",
+   "text": "小說〈長明燈〉寫成，3月刊於邵元沖主編的北京《民國日報．副刊》。",
+   "flag": "《彷徨》本文末署1925年3月1日，與蔡譜二月不合，作品頁依文末署。"
+  },
+  {
+   "year": 1925,
+   "display": "1925年8月22日",
+   "text": "向平政院遞交控告章士釗的訴狀。",
+   "flag": "當日日記未見記載，待核。"
+  },
+  {
+   "year": 1925,
+   "display": "1925年10月",
+   "text": "編定1924年以前的雜文，書名《熱風》，同月由北京北新書局出版。",
+   "flag": "《熱風》題記作於1925年11月3日，許譜作十一月印成，蔡譜十月之說待核。"
+  },
+  {
+   "year": 1925,
+   "display": "1925年12月",
+   "text": "所譯廚川白村文藝論集《出了象牙之塔》由北京未名社出版；作論文〈論「費厄潑賴」應該",
+   "flag": "許譜作十二月譯成《出了象牙之塔》，蔡譜把譯成與出版並記，出版年待核。"
+  },
+  {
+   "year": 1926,
+   "display": "1926年1月",
+   "text": "女師大復校，新校長易培基就職，魯迅卸去相關職責；同月教育部僉事職務恢復，回部任事",
+   "flag": "許譜同。蔡譜1925年條稱1926年1月17日勝訴，日記該日無相關記載，平政院裁決日期待核。"
+  },
+  {
+   "year": 1926,
+   "display": "1926年3月",
+   "text": "作〈孫中山先生逝世後一周年〉。「三一八慘案」發生後，為聲援學生，陸續寫〈無花的薔",
+   "flag": "許譜稱避難至五月才回寓，與蔡譜「十餘日」不同，待核。"
+  },
+  {
+   "year": 1927,
+   "display": "1927年4月",
+   "text": "歷史小說〈鑄劍〉刊於《莽原》第二卷第八、九期，原題〈眉間尺〉；1932年編入《自",
+   "flag": "蔡譜稱〈鑄劍〉本月寫成，但《故事新編》本文末署1926年10月，蔡譜疑是把寫成與發表兩事混記，作品頁依文末署。許譜稱黃埔政治學校。"
+  },
+  {
+   "year": 1928,
+   "display": "1928年10月",
+   "text": "雜文集《而已集》由上海北新書局出版。",
+   "flag": "許譜作十一月《而已集》印成，蔡譜把十月出版、十一月印成並列，出版月份待核。"
+  },
+  {
+   "year": 1929,
+   "display": "1929年5月13日",
+   "text": "離上海北上探親，15日抵北平；在平期間應燕京大學、北京大學第二院、北平大學第二師",
+   "flag": "許譜把講演學校記為「第二師範學院、第一師範學院」，與蔡譜略異；日記5月13日、15日、6月3日、5日可證行程。"
+  },
+  {
+   "year": 1930,
+   "display": "1930年12月",
+   "text": "譯成法捷耶夫的小說《毀滅》，次年9月由上海大江書鋪出版，10月以三閒書屋名義再版",
+   "flag": "許譜作1931年十一月「制本成」，出版日期說法不一，待核。"
+  },
+  {
+   "year": 1932,
+   "display": "1932年11月9日",
+   "text": "因母病北上探親，13日抵北平；期間應北京大學第二院、輔仁大學、女子文理學院、北京",
+   "flag": "許譜作九日赴平、二十二日起講演，並列北平大學；蔡譜未列北平大學，待核。"
+  },
+  {
+   "year": 1934,
+   "display": "1934年1月",
+   "text": "為所編俄國版畫集《引玉集》作〈後記〉，3月以三閒書屋名義自費印行。",
+   "flag": "許譜稱《引玉集》1934年五月出版，蔡譜作三月，待核。"
+  },
+  {
+   "year": 1934,
+   "display": "1934年7月",
+   "text": "編定中國木刻選集《木刻紀程》並作〈小引〉，8月由上海鐵木藝術社印行。",
+   "flag": "許譜作十月《木刻紀程》印成，兩譜相差；本站作品資料〈小引〉署1934年6月。"
+  },
+  {
+   "year": 1935,
+   "display": "1935年6月",
+   "text": "起，陸續作以〈「題未定」草〉為總題的雜文，至12月止。",
+   "flag": "蔡譜稱共八篇，本站作品資料編為（一）至（九），數目待核。"
+  },
+  {
+   "year": 1936,
+   "display": "1936年1月",
+   "text": "《凱綏．珂勒惠支版畫選集》編定並作〈序目〉，5月以三閒書屋名義自費印行；《海燕》",
+   "flag": "許譜作七月版畫選集出版，蔡譜作五月，待核。"
+  },
+  {
+   "year": 1936,
+   "display": "1936年3月",
+   "text": "肺病加重，體重僅三十七公斤；扶病作《海上述林》上、下卷的序言。該書署「諸夏懷霜社",
+   "flag": "蔡譜寫「教印」，疑為「校印」之誤。許譜稱四月編下卷。"
+  }
+ ],
+ "stillEstimated": [
+  {
+   "id": "zhaohua-008",
+   "title": "父親的病",
+   "year": 1926
+  },
+  {
+   "id": "huagaixu-035",
+   "title": "廈門通信（三）",
+   "year": 1926
+  },
+  {
+   "id": "nanqiang-039",
+   "title": "九一八",
+   "year": 1933
+  },
+  {
+   "id": "buyi-jiwai-004",
+   "title": "“三十年集”編目二種",
+   "year": 1931
+  },
+  {
+   "id": "buyi-guji-001",
+   "title": "謝承《後漢書》序",
+   "year": 1915
+  },
+  {
+   "id": "buyi-guji-002",
+   "title": "［附］關於汪輯本《謝承後漢書》",
+   "year": 1915
+  },
+  {
+   "id": "buyi-guji-003",
+   "title": "［附］汪輯本《謝承後漢書》校記",
+   "year": 1915
+  },
+  {
+   "id": "buyi-guji-004",
+   "title": "謝沈《後漢書》序",
+   "year": 1915
+  },
+  {
+   "id": "buyi-guji-005",
+   "title": "虞預《晉書》序",
+   "year": 1915
+  },
+  {
+   "id": "buyi-guji-006",
+   "title": "《雲谷雜記》跋",
+   "year": 1914
+  },
+  {
+   "id": "buyi-guji-007",
+   "title": "《雲谷雜記》序",
+   "year": 1914
+  },
+  {
+   "id": "buyi-guji-008",
+   "title": "《志林》序",
+   "year": 1914
+  },
+  {
+   "id": "buyi-guji-009",
+   "title": "《廣林》序",
+   "year": 1914
+  },
+  {
+   "id": "buyi-guji-010",
+   "title": "《任子》序",
+   "year": 1914
+  },
+  {
+   "id": "buyi-guji-011",
+   "title": "《魏子》序",
+   "year": 1914
+  },
+  {
+   "id": "buyi-guji-012",
+   "title": "《百喻經》校後記",
+   "year": 1914
+  },
+  {
+   "id": "buyi-guji-013",
+   "title": "《寰宇貞石圖》整理後記",
+   "year": 1915
+  },
+  {
+   "id": "buyi-yiwen-001",
+   "title": "月界旅行",
+   "year": 1903
+  },
+  {
+   "id": "buyi-yiwen-004",
+   "title": "桃色的云",
+   "year": 1922
+  },
+  {
+   "id": "buyi-yiwen-005",
+   "title": "現代日本小說集",
+   "year": 1923
+  },
+  {
+   "id": "buyi-yiwen-006",
+   "title": "苦悶的象徵",
+   "year": 1924
+  },
+  {
+   "id": "buyi-yiwen-007",
+   "title": "出了象牙之塔",
+   "year": 1925
+  },
+  {
+   "id": "buyi-yiwen-013",
+   "title": "十月",
+   "year": 1932
+  },
+  {
+   "id": "buyi-yiwen-016",
+   "title": "一天的工作",
+   "year": 1930
+  },
+  {
+   "id": "buyi-yiwen-022",
+   "title": "表",
+   "year": 1935
+  },
+  {
+   "id": "buyi-yiwen-025",
+   "title": "死魂靈",
+   "year": 1935
+  },
+  {
+   "id": "buyi-yiwen-026",
+   "title": "《死魂靈》第二部第一章譯者附記",
+   "year": 1935
+  },
+  {
+   "id": "buyi-yiwen-027",
+   "title": "《死魂靈》第二部第二章譯者附記",
+   "year": 1935
+  },
+  {
+   "id": "buyi-yiwen-028",
+   "title": "《裴彖飛詩論》譯者附記",
+   "year": 1935
+  },
+  {
+   "id": "buyi-yiwen-029",
+   "title": "《藝術玩賞之教育》譯者附記",
+   "year": 1935
+  },
+  {
+   "id": "buyi-yiwen-030",
+   "title": "《社會教育與趣味》譯者附記",
+   "year": 1935
+  },
+  {
+   "id": "buyi-yiwen-033",
+   "title": "《羅曼羅蘭的真勇主義》譯者附記",
+   "year": 1921
+  },
+  {
+   "id": "buyi-yiwen-041",
+   "title": "《麪包店時代》譯者附記",
+   "year": 1935
+  },
+  {
+   "id": "buyi-yiwen-042",
+   "title": "《描寫自己》和《說述自己的紀德》譯者附記",
+   "year": 1935
+  },
+  {
+   "id": "buyi-yiwen-044",
+   "title": "《一篇很短的傳奇》譯者附記(二)",
+   "year": 1921
+  },
+  {
+   "id": "buyi-yiwen-045",
+   "title": "《貴家婦女》譯者附記",
+   "year": 1921
+  },
+  {
+   "id": "buyi-yiwen-047",
+   "title": "《惡魔》譯者附記",
+   "year": 1928
+  },
+  {
+   "id": "buyi-shi-005",
+   "title": "祭書神文",
+   "year": 1901
+  },
+  {
+   "id": "buyi-shi-008",
+   "title": "替豆萁伸冤",
+   "year": 1901
+  },
+  {
+   "id": "buyi-shi-009",
+   "title": "吊盧騷",
+   "year": 1901
+  },
+  {
+   "id": "buyi-shi-011",
+   "title": "無題",
+   "year": 1931
+  },
+  {
+   "id": "buyi-shi-012",
+   "title": "剝崔顥黃鶴樓詩吊大學生",
+   "year": 1931
+  },
+  {
+   "id": "buyi-jiwai-016",
+   "title": "《大雲寺彌勒重閣碑》校記",
+   "year": 1915
+  },
+  {
+   "id": "buyi-jiwai-019",
+   "title": "《A肱墓誌》考",
+   "year": 1917
+  },
+  {
+   "id": "buyi-jiwai-020",
+   "title": "《徐法智墓誌》考",
+   "year": 1917
+  },
+  {
+   "id": "buyi-jiwai-021",
+   "title": "《鄭季宣殘碑》考",
+   "year": 1917
+  },
+  {
+   "id": "buyi-jiwai-041",
+   "title": "爲北京女師大學生擬呈教育部文二件",
+   "year": 1925
+  },
+  {
+   "id": "buyi-jiwai-083",
+   "title": "題《外套》",
+   "year": 1926
+  },
+  {
+   "id": "buyi-jiwai-098",
+   "title": "做“雜文”也不易",
+   "year": 1934
+  },
+  {
+   "id": "buyi-jiwai-100",
+   "title": "勢所必至，理有固然",
+   "year": 1934
+  },
+  {
+   "id": "buyi-jiwai-128",
+   "title": "開給許世瑛的書單",
+   "year": 1929
+  },
+  {
+   "id": "buyi-jiwai-131",
+   "title": "三閒書屋印行文藝書籍",
+   "year": 1931
+  },
+  {
+   "id": "buyi-jiwai-137",
+   "title": "《十竹齋箋譜》翻印說明",
+   "year": 1934
+  },
+  {
+   "id": "buyi-jiwai-144",
+   "title": "題照贈仲弟",
+   "year": 1902
+  }
+ ],
+ "typoFixes": [
+  "稽康集→嵇康集",
+  "拾來主義→拿來主義",
+  "未有天子之前→未有天才之前",
+  "語私→語絲",
+  "簌息→籟息",
+  "說錫→說鈤",
+  "會稽故事雜集→會稽郡故書雜集",
+  "改變國→改變國民精神（缺字）",
+  "哀聖→哀塵",
+  "中國地質論→中國地質略論",
+  "城新書局→啟新書局",
+  "章錫深→章錫琛",
+  "鶴見佑輔→鶴見祐輔",
+  "教印→校印（疑）",
+  "儗播布→擬播布",
+  "篡輯→纂輯",
+  "重複句號「。。」"
+ ],
+ "worksFilled": 72
+}
