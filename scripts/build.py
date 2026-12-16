@@ -384,8 +384,9 @@ def main():
                     next=all_years[i + 1] if i + 1 < len(all_years) else None,
                     all_years=all_years, diary=y in diary_years, diary_n=len(diary[y]["days"]) if y in diary_years else 0)
     counts = {y: len(v) for y, v in works_by_year.items()}
+    dmonths = {y: {m: sum(1 for d in diary[y]["days"] if int(d["date"][5:7]) == m) for m in range(1, 13)} for y in diary_years}
     site.render("nianpu_index.html", "nianpu/index.html", all_years=all_years, counts=counts,
-                years=years_by_y)
+                years=years_by_y, diary_years=diary_years, dmonths=dmonths)
 
     # 全集
     for c in collections:
@@ -483,7 +484,15 @@ def main():
         for i, d in enumerate(alld):
             site.render("diary_day.html", f"diary/{y}/{d['md']}.html", y=y, ym=yi, d=d, month=int(d["date"][5:7]),
                         prev=alld[i - 1] if i else None, next=alld[i + 1] if i + 1 < len(alld) else None)
-        site.render("diary_year.html", f"diary/{y}.html", y=y, ym=yi, months=dict(sorted(months.items())),
+        mlist = sorted(months)
+        real_n = {m: sum(1 for d in months[m] if not d.get("nodiary")) for m in months}
+        ext_all = {**luxunlib.by_year(), 1913: luxunlib.year_1913(), 1916: luxunlib.y1916_gap(), 1922: luxunlib.y1922()}.get(y) or {}
+        for m in mlist:
+            site.render("diary_month.html", f"diary/{y}/{m:02d}.html", y=y, ym=yi, m=m, days=months[m], nreal=real_n[m],
+                        prev_m=(f"{mlist[mlist.index(m) - 1]:02d}.html" if mlist.index(m) else None),
+                        next_m=(f"{mlist[mlist.index(m) + 1]:02d}.html" if mlist.index(m) + 1 < len(mlist) else None),
+                        ext=ext_all.get(m), scanning=SCANNING.get(y), lib_url=LUXUNLIB_DIARY)
+        site.render("diary_year.html", f"diary/{y}.html", y=y, ym=yi, months=dict(sorted(months.items())), real_n=real_n,
                     meta=diary[y].get("meta", {}), nd=len(have), scanning=SCANNING.get(y), lib_url=LUXUNLIB_DIARY,
                     ext_months={**luxunlib.by_year(), 1913: luxunlib.year_1913(), 1916: luxunlib.y1916_gap(), 1922: luxunlib.y1922()}.get(y), lib_start=(f"https://luxunlib.com/documents/{LUXUNLIB_START[y]}/" if y in LUXUNLIB_START else None),
                     prev=y - 1 if y - 1 in diary_years else None, next=y + 1 if y + 1 in diary_years else None)

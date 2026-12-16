@@ -243,3 +243,17 @@ a.pn { text-decoration-style: dotted; text-decoration-color: #777; }
 .month-days .ydd .dl-snip { color: #444; }
 .month-days .dl-n { font-family: var(--sans); font-size: .75rem; color: var(--red); border: 1px solid var(--red-soft); border-radius: 2px; padding: 0 .25rem; white-space: nowrap; }
 .diary-month { scroll-margin-top: 5rem; }
+
+/* 年頁月份目錄、年譜總表月份列 */
+.month-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5em, 1fr)); gap: .5rem; list-style: none; padding: 0; margin: 1rem 0; }
+.month-grid li { border: 1px solid var(--line); border-radius: 3px; padding: .4rem .6rem; }
+.month-grid li.off { color: #aaa; background: #f6f6f6; }
+.month-grid small { color: #666; font-family: var(--sans); font-size: .75rem; }
+.year-table tr.month-row td { padding: .5rem; background: var(--paper-2); white-space: normal; }
+.mr-in { display: flex; flex-wrap: wrap; gap: .4rem .8rem; align-items: baseline; }
+.mr-label { font-family: var(--sans); font-size: .8rem; color: var(--ink-2); }
+.mr-in a, .mr-in .off { padding: .2rem .4rem; }
+.mr-in .off { color: #aaa; }
+.mr-in .mr-nianpu { margin-left: auto; }
+.year-table tr.has-months.open td { background: var(--paper-2); }
+.page-diary-month .year-nav { display: flex; justify-content: space-between; margin: 1rem 0; }

@@ -10,13 +10,19 @@
   <tbody>
   {% for t in all_years %}
     {% set h = t.year ~ '.html' %}
-    <tr>
-      <td><a class="row-link" href="{{ h }}" aria-label="{{ t.year }}年　{{ t.reignLabel }}">{{ t.year }}</a></td>
+    {% set hasd = t.year in diary_years %}
+    <tr{% if hasd %} class="has-months" data-y="{{ t.year }}"{% endif %}>
+      <td><a class="row-link" href="{{ h }}"{% if hasd %} aria-expanded="false" aria-controls="mr-{{ t.year }}"{% endif %} aria-label="{{ t.year }}年　{{ t.reignLabel }}">{{ t.year }}</a></td>
       <td><a class="row-link" href="{{ h }}" tabindex="-1" aria-hidden="true">{{ t.reignLabel }}</a></td>
       <td><a class="row-link" href="{{ h }}" tabindex="-1" aria-hidden="true">{{ t.ganzhi }}</a></td>
       <td><a class="row-link" href="{{ h }}" tabindex="-1" aria-hidden="true">{{ t.age }}</a></td>
       <td><a class="row-link" href="{{ h }}" tabindex="-1" aria-hidden="true">{{ counts.get(t.year, '') }}</a></td>
     </tr>
+    {% if hasd %}<tr class="month-row" id="mr-{{ t.year }}" hidden><td colspan="5"><div class="mr-in">
+      <span class="mr-label">{{ t.year }} 日記</span>
+      {% for m in range(1, 13) %}{% if dmonths[t.year][m] %}<a href="../diary/{{ t.year }}/{{ '%02d' % m }}.html">{{ m }}月</a>{% else %}<span class="off">{{ m }}月</span>{% endif %}{% endfor %}
+      <a class="mr-nianpu" href="{{ h }}">→ {{ t.year }} 年年譜</a>
+    </div></td></tr>{% endif %}
   {% endfor %}
   </tbody>
 </table>

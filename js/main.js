@@ -34,9 +34,22 @@
 // 年譜總表：Safari 等不支援 tr 作定位容器時，點整行任何位置亦可跳轉
 document.addEventListener('click', function (e) {
   var tr = e.target.closest && e.target.closest('.year-table tbody tr');
-  if (!tr || e.target.closest('a')) return;
+  if (!tr || tr.classList.contains('month-row')) return;
   var a = tr.querySelector('a.row-link');
-  if (a) location.href = a.href;
+  if (!a) return;
+  if (tr.classList.contains('has-months') && (!e.target.closest('a') || e.target.closest('a.row-link'))) {
+    // 有日記的年份：點行展開／收合該年十二個月；年譜頁以展開列內的連結進入
+    e.preventDefault();
+    var mr = document.getElementById('mr-' + tr.getAttribute('data-y'));
+    var open = mr.hasAttribute('hidden');
+    if (open) mr.removeAttribute('hidden'); else mr.setAttribute('hidden', '');
+    tr.classList.toggle('open', open);
+    var first = tr.querySelector('a[aria-expanded]');
+    if (first) first.setAttribute('aria-expanded', open ? 'true' : 'false');
+    return;
+  }
+  if (e.target.closest('a')) return;
+  location.href = a.href;
 });
 
 // 簡繁切換：記住選擇（localStorage "luxun-script"：s＝簡體、t＝繁體），並保留搜尋字串與錨點
@@ -47,13 +60,13 @@ document.addEventListener("click", function (e) {
   a.href = a.getAttribute("href") + location.search + location.hash;
 });
 
-// 舊網址 diary/YYYY.html#d-YYYY-MM-DD → 新的每日頁 diary/YYYY/MM-DD.html（年頁每日列保留原錨點 id）
+// 舊網址 diary/YYYY.html#m-N／#d-YYYY-MM-DD → 新的月份頁 diary/YYYY/MM.html／每日頁 diary/YYYY/MM-DD.html
 (function () {
-  var h = location.hash.match(/^#d-(\d{4})-(\d\d)-(\d\d)$/);
-  if (!h || !/diary\/\d{4}\.html$/.test(location.pathname)) return;
-  document.addEventListener("DOMContentLoaded", function () {
-    var li = document.getElementById(h[0].slice(1));
-    var a = li && li.querySelector("a.dl-date");
-    if (a) location.replace(a.href);
-  });
+  var p = location.pathname.match(/diary\/(\d{4})\.html$/);
+  if (!p) return;
+  var base = location.pathname.replace(/\.html$/, '/');
+  if (!document.querySelector('.month-grid')) return;
+  var m = location.hash.match(/^#m-(\d{1,2})$/), d = location.hash.match(/^#d-\d{4}-(\d\d-\d\d)$/);
+  if (m) location.replace(p[1] + '/' + ('0' + m[1]).slice(-2) + '.html');
+  else if (d) location.replace(p[1] + '/' + d[1] + '.html');
 })();

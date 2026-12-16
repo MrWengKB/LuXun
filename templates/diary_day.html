@@ -5,7 +5,7 @@
 {% block main %}
 <nav class="year-nav top">
   {% if prev %}<a rel="prev" href="{% if prev.date[:4] == d.date[:4] %}{{ prev.md }}.html{% else %}../{{ prev.date[:4] }}/{{ prev.md }}.html{% endif %}">← {{ prev.date[5:7]|int }}月{{ prev.date[8:]|int }}日</a>{% else %}<span></span>{% endif %}
-  <a href="../{{ y }}.html#m-{{ month }}">{{ y }}年{{ month }}月</a>
+  <a href="{{ '%02d' % month }}.html">{{ y }}年{{ month }}月</a>
   {% if next %}<a rel="next" href="{{ next.md }}.html">{{ next.date[5:7]|int }}月{{ next.date[8:]|int }}日 →</a>{% else %}<span></span>{% endif %}
 </nav>
 <article class="diary-page" data-pagefind-body data-pagefind-meta="coll:魯迅日記">

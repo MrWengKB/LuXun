@@ -19,20 +19,10 @@
 <p class="source">{% if y == 1916 %}4 月 13 日至 30 日缺漏{% else %}{{ y }} 年 2 月 1 日缺漏{% endif %}，逐日外部連結（魯迅圖書館，新分頁開啟）：{% for m, ds in ext_months.items() %}{% for d in ds %}<a href="{{ d.url }}" target="_blank" rel="noopener">{{ m }}月{{ d.day }}日 ↗</a>{% if not loop.last %}、{% endif %}{% endfor %}{% endfor %}</p>
 {% endif %}
 {% if months %}
-<p class="month-nav">{% for m in months %}<a href="#m-{{ m }}">{{ m }}月</a> {% endfor %}</p>
-{% for m, ds in months.items() %}
-<section class="diary-month" id="m-{{ m }}" data-pagefind-ignore>
-<h2>{{ m }}月</h2>
-<div class="month-days">
-{% for d in ds %}
-<div class="diary-day ydd" id="d-{{ d.date }}">
-  <h3 class="dd"><a class="dl-date" href="{{ y }}/{{ d.md }}.html">{{ d.day }}日</a></h3>{% if d.weather %} <span class="wx">{{ d.weather }}</span>{% endif %}{% if d.flag is defined %}<span class="flag" title="{{ d.flag }}">※</span>{% endif %}{% if d.works or d.letters %} <a class="dl-n" href="{{ y }}/{{ d.md }}.html" title="本日作品／書信">{{ d.works|length + d.letters|length }} 篇作品／書信</a>{% endif %}
-  {% if d.nodiary is defined %}<span class="dt dl-snip">（無日記條目）</span>{% else %}<span class="dt">{{ d.html_year }}</span>{% endif %}
-</div>
-{% endfor %}
-</div>
-</section>
-{% endfor %}
+<ul class="month-grid">
+{% for m in range(1, 13) %}{% if m in real_n and real_n[m] %}<li><a href="{{ y }}/{{ '%02d' % m }}.html">{{ m }}月</a> <small>{{ real_n[m] }} 日</small></li>{% else %}<li class="off"><span>{{ m }}月</span></li>{% endif %}{% endfor %}
+</ul>
+<p class="source">點選月份閱讀該月日記全文；點日期進入該日頁面，可見當日作品及書信。</p>
 {% elif ext_months %}
 <p class="month-nav">{% for m in ext_months %}<a href="#m-{{ m }}">{{ m }}月</a> {% endfor %}</p>
 <p class="source">以下逐日連結均指向外部網站魯迅圖書館（新分頁開啟），本站尚未錄入正文。{% if y == 1932 %}1 月 31 日無日記條目。{% elif y == 1936 %}6 月 6 日至 30 日無日記。{% endif %}</p>
