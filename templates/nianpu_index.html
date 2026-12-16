@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}魯迅年譜｜1881–1936｜{{ SITE_TITLE }}{% endblock %}
+{% block main %}
+<h1>魯迅年譜</h1>
+<p class="lead">一八八一年（光緒七年）至一九三六年（民國二十五年），每年一頁。正文用許壽裳編《魯迅先生年譜》，另附補註與當年作品。</p>
+{% include "_timeline.html" %}
+<table class="year-table">
+  <thead><tr><th>公元</th><th>紀年</th><th>干支</th><th>歲</th><th>作品</th></tr></thead>
+  <tbody>
+  {% for t in all_years %}
+    <tr><td><a href="{{ t.year }}.html">{{ t.year }}</a></td><td>{{ t.reignLabel }}</td><td>{{ t.ganzhi }}</td><td>{{ t.age }}</td><td>{{ counts.get(t.year, '') }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

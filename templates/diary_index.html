@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}魯迅日記｜{{ SITE_TITLE }}{% endblock %}
+{% block main %}
+<h1>魯迅日記</h1>
+<p class="lead">一九一二年五月五日至一九三六年十月十八日。日記原以干支紀年，日期本身即公曆。</p>
+{% if diary_years %}
+<ul class="diary-years">
+{% for y in diary_years %}<li><a href="{{ y }}.html">{{ y }}</a></li>{% endfor %}
+</ul>
+{% else %}
+<p class="empty">日記整理中。</p>
+{% endif %}
+{% endblock %}

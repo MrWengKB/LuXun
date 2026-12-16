@@ -1,0 +1,265 @@
+"""建置靜態網站：讀 data/，以 templates/ 產生 HTML 到 repo 根目錄。
+
+用法：python3 scripts/build.py          建置並驗證
+      python3 scripts/build.py --check  只驗證不寫檔
+驗證失敗時以非零狀態結束。
+"""
+from __future__ import annotations
+
+import argparse
+import glob
+import html
+import json
+import os
+import re
+import sys
+from collections import defaultdict
+
+from jinja2 import Environment, FileSystemLoader, StrictUndefined
+
+sys.path.insert(0, os.path.dirname(__file__))
+import lxcal  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data")
+SITE_TITLE = "魯迅全集及年譜"
+GA_ID = "G-LVJJ4GY9FC"
+
+KIND_ORDER = ["小說", "散文", "散文詩", "雜文", "詩", "學術", "輯校", "序跋", "書信", "譯作"]
+BASIS_MARK = {"written": "寫", "published": "刊", "heading": "集", "edited": "編", "estimated": "估"}
+BASIS_NAME = {"written": "寫作", "published": "發表", "heading": "集內年份", "edited": "編定／出版", "estimated": "估定"}
+
+errors: list[str] = []
+warnings: list[str] = []
+
+
+def err(msg):
+    errors.append(msg)
+
+
+def load(name, default):
+    p = os.path.join(DATA, name)
+    if not os.path.exists(p):
+        return default
+    with open(p, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def load_text(work):
+    """作品正文 HTML 片段：data/texts/<collection>/<id>.html"""
+    p = os.path.join(DATA, "texts", work["collection"], work["id"] + ".html")
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f:
+            return f.read()
+    return None
+
+
+def date_sort_key(d):
+    """日期字串（YYYY、YYYY-MM、YYYY-MM-DD）排序鍵；月份不明者排最後。"""
+    if not d:
+        return "9999"
+    parts = d.split("-")
+    return "-".join(parts + ["99"] * (3 - len(parts)))
+
+
+def fmt_date(d):
+    if not d:
+        return ""
+    p = [int(x) for x in d.split("-")]
+    if len(p) == 1:
+        return f"{p[0]}年"
+    if len(p) == 2:
+        return f"{p[0]}年{p[1]}月"
+    return f"{p[0]}年{p[1]}月{p[2]}日"
+
+
+def fmt_md(d):
+    """年譜作品清單用：只顯示月日。"""
+    if not d:
+        return "月日不詳"
+    p = [int(x) for x in d.split("-")]
+    if len(p) == 1:
+        return "月日不詳"
+    if len(p) == 2:
+        return f"{p[1]}月"
+    return f"{p[1]}月{p[2]}日"
+
+
+class Site:
+    def __init__(self, check_only=False):
+        self.check_only = check_only
+        self.env = Environment(loader=FileSystemLoader(os.path.join(ROOT, "templates")),
+                               undefined=StrictUndefined, autoescape=True,
+                               trim_blocks=True, lstrip_blocks=True)
+        self.env.filters["date"] = fmt_date
+        self.env.filters["md"] = fmt_md
+        self.env.globals.update(SITE_TITLE=SITE_TITLE, GA_ID=GA_ID, BASIS_MARK=BASIS_MARK,
+                                BASIS_NAME=BASIS_NAME, FIRST=lxcal.FIRST_YEAR, LAST=lxcal.LAST_YEAR)
+        self.written: list[str] = []
+
+    def render(self, tpl, out, **ctx):
+        depth = out.count("/")
+        ctx.setdefault("root", "../" * depth)
+        ctx.setdefault("path", out)
+        text = self.env.get_template(tpl).render(**ctx)
+        self.written.append(out)
+        if self.check_only:
+            return
+        p = os.path.join(ROOT, out)
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, "w", encoding="utf-8") as f:
+            f.write(text)
+
+
+def year_meta(y):
+    r = lxcal.reign(y)
+    return {"year": y, "ganzhi": lxcal.ganzhi(y), "age": lxcal.age(y), "ageLabel": lxcal.age_label(y),
+            "reignLabel": r["label"], "dynasty": r["dynasty"], "reign": r["reign"], "reignYear": r["reignYear"]}
+
+
+def validate_years(years):
+    ys = [e["year"] for e in years]
+    if ys != list(range(lxcal.FIRST_YEAR, lxcal.LAST_YEAR + 1)):
+        err("years.json 年份不完整或順序錯誤")
+    for e in years:
+        m = year_meta(e["year"])
+        for k in ("ganzhi", "age", "dynasty", "reign", "reignYear"):
+            if e.get(k) != m[k]:
+                err(f"years.json {e['year']} 欄位 {k}={e.get(k)!r} 與計算值 {m[k]!r} 不符")
+
+
+def validate_works(works, collections):
+    seen = set()
+    coll_ids = {c["id"] for c in collections}
+    for w in works:
+        wid = w.get("id")
+        if not wid or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", wid):
+            err(f"作品 id 不合法：{wid!r}（{w.get('title')}）")
+        if wid in seen:
+            err(f"作品 id 重複：{wid}")
+        seen.add(wid)
+        y = w.get("year")
+        if not isinstance(y, int) or not lxcal.FIRST_YEAR <= y <= lxcal.LAST_YEAR:
+            err(f"作品 {wid}《{w.get('title')}》繫年無效：{y!r}")
+        if w.get("yearBasis") not in BASIS_MARK:
+            err(f"作品 {wid} 繫年依據無效：{w.get('yearBasis')!r}")
+        if w.get("kind") not in KIND_ORDER:
+            err(f"作品 {wid} 類別無效：{w.get('kind')!r}")
+        if w.get("collection") not in coll_ids:
+            err(f"作品 {wid} 所屬集不存在：{w.get('collection')!r}")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", action="store_true")
+    args = ap.parse_args()
+    site = Site(check_only=args.check)
+
+    years = load("years.json", [])
+    collections = load("collections.json", [])
+    works = load("works.json", [])
+    translations = load("translations.json", [])
+    appendix = load("appendix.json", [])
+    diary_years = sorted(int(os.path.basename(p)[:4]) for p in glob.glob(os.path.join(DATA, "diary", "*.json")))
+
+    validate_years(years)
+    validate_works(works, collections)
+
+    coll_by_id = {c["id"]: c for c in collections}
+    works_by_year = defaultdict(list)
+    works_by_coll = defaultdict(list)
+    for w in works:
+        w["sortDate"] = date_sort_key((w.get(w.get("yearBasis")) or {}).get("date")
+                                      if w.get("yearBasis") in ("written", "published") else None)
+        w["listDate"] = (w.get(w["yearBasis"]) or {}).get("date") if w.get("yearBasis") in ("written", "published") else None
+        w["coll"] = coll_by_id.get(w["collection"], {"id": w["collection"], "title": w["collection"]})
+        w["url"] = f"works/{w['collection']}/{w['id']}.html"
+        w["hasText"] = load_text(w) is not None if not args.check else True
+        works_by_year[w.get("year")].append(w)
+        works_by_coll[w["collection"]].append(w)
+    for t in translations:
+        works_by_year[t.get("year")].append({**t, "kind": "譯作", "sortDate": date_sort_key(t.get("date")),
+                                             "listDate": t.get("date"), "isTranslation": True})
+
+    published_by_year = defaultdict(list)
+    for c in collections:
+        py = (c.get("published") or {}).get("year")
+        if py:
+            published_by_year[py].append(c)
+    for t in translations:
+        py = (t.get("published") or {}).get("year")
+        if py:
+            published_by_year[py].append({**t, "isTranslation": True})
+
+    # 年譜頁
+    all_years = [year_meta(y) for y in range(lxcal.FIRST_YEAR, lxcal.LAST_YEAR + 1)]
+    years_by_y = {e["year"]: e for e in years}
+    anchors_by_year = {}
+    for i, ym in enumerate(all_years):
+        y = ym["year"]
+        e = years_by_y.get(y, {})
+        groups = []
+        for k in KIND_ORDER:
+            items = sorted([w for w in works_by_year.get(y, []) if w["kind"] == k],
+                           key=lambda w: (w["sortDate"], w.get("order", 0)))
+            if items:
+                groups.append({"kind": k, "items": items})
+        anchors_by_year[y] = {f"w-{w['id']}" for w in works_by_year.get(y, []) if not w.get("isTranslation")}
+        notes = sorted(e.get("notes", []), key=lambda n: n.get("sort", "9999"))
+        site.render("year.html", f"nianpu/{y}.html", y=ym, e=e, notes=notes, groups=groups,
+                    published=published_by_year.get(y, []),
+                    prev=all_years[i - 1] if i else None,
+                    next=all_years[i + 1] if i + 1 < len(all_years) else None,
+                    all_years=all_years, diary=y in diary_years,
+                    nwork=sum(len(g["items"]) for g in groups))
+    counts = {y: len(v) for y, v in works_by_year.items()}
+    site.render("nianpu_index.html", "nianpu/index.html", all_years=all_years, counts=counts,
+                years=years_by_y)
+
+    # 全集
+    for c in collections:
+        items = sorted(works_by_coll.get(c["id"], []), key=lambda w: w.get("order", 0))
+        site.render("collection.html", f"works/{c['id']}/index.html", c=c, items=items)
+        for j, w in enumerate(items):
+            text = load_text(w)
+            if text is None:
+                continue
+            site.render("work.html", w["url"], w=w, c=c, text=text,
+                        prev=items[j - 1] if j else None,
+                        next=items[j + 1] if j + 1 < len(items) else None,
+                        diary_years=diary_years)
+    vols = defaultdict(list)
+    for c in collections:
+        vols[c.get("vol1938") or 0].append(c)
+    site.render("works_index.html", "works/index.html", vols=dict(sorted(vols.items())),
+                counts={k: len(v) for k, v in works_by_coll.items()})
+
+    site.render("diary_index.html", "diary/index.html", diary_years=diary_years)
+
+    # 首頁、關於
+    site.render("index.html", "index.html", all_years=all_years, counts=counts,
+                nworks=len(works), ncoll=len(collections), ndiary=len(diary_years))
+    site.render("about.html", "about.html")
+
+    # 交叉驗證：年譜錨點 ↔ 作品頁
+    for w in works:
+        y = w.get("year")
+        if y in anchors_by_year and f"w-{w['id']}" not in anchors_by_year[y]:
+            err(f"作品 {w['id']} 未出現在 {y} 年譜")
+        if not args.check and not w["hasText"]:
+            warnings.append(f"作品 {w['id']}《{w['title']}》無正文")
+
+    for wmsg in warnings[:20]:
+        print("注意：", wmsg)
+    if len(warnings) > 20:
+        print(f"注意：另有 {len(warnings) - 20} 條")
+    if errors:
+        for e in errors:
+            print("錯誤：", e, file=sys.stderr)
+        print(f"建置失敗：{len(errors)} 個錯誤", file=sys.stderr)
+        sys.exit(1)
+    print(f"建置完成：{len(site.written)} 頁，{len(works)} 篇作品，{len(collections)} 集")
+
+
+if __name__ == "__main__":
+    main()

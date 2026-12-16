@@ -1,0 +1,32 @@
+// 魯迅全集及年譜：頁面互動
+(function () {
+  "use strict";
+
+  // 年譜頁：從作品頁跳來時，高亮該篇（#w-xxx）
+  function highlight() {
+    document.querySelectorAll(".is-target").forEach(function (el) { el.classList.remove("is-target"); });
+    var id = decodeURIComponent(location.hash.slice(1));
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.classList.add("is-target");
+    el.scrollIntoView({ block: "center" });
+  }
+  window.addEventListener("hashchange", highlight);
+  document.addEventListener("DOMContentLoaded", highlight);
+
+  // 時間軸：把目前年份捲到可見處
+  document.addEventListener("DOMContentLoaded", function () {
+    var cur = document.querySelector(".timeline [aria-current]");
+    if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: "nearest", inline: "center" });
+  });
+
+  // 鍵盤左右鍵切換上一年／下一年
+  document.addEventListener("keydown", function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey || /input|textarea/i.test(e.target.tagName)) return;
+    var rel = e.key === "ArrowLeft" ? "prev" : e.key === "ArrowRight" ? "next" : null;
+    if (!rel) return;
+    var a = document.querySelector('.year-nav a[rel="' + rel + '"]');
+    if (a) location.href = a.href;
+  });
+})();

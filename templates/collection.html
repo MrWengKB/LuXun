@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}《{{ c.title }}》｜魯迅全集{% endblock %}
+{% block main %}
+<nav class="crumbs"><a href="../index.html">全集</a> › {% if c.vol1938 %}第{{ c.vol1938 }}卷{% else %}補遺{% endif %}</nav>
+<h1>《{{ c.title }}》</h1>
+{% if c.intro is defined and c.intro %}<p class="lead">{{ c.intro }}</p>{% endif %}
+<ol class="toc">
+{% set ns = namespace(g=None) %}
+{% for w in items %}
+  {% if w.group is defined and w.group != ns.g %}{% set ns.g = w.group %}<li class="toc-group">{{ w.group }}</li>{% endif %}
+  <li>{% if w.hasText %}<a href="{{ w.id }}.html">{{ w.title }}</a>{% else %}<span>{{ w.title }}</span>{% endif %}
+    <a class="yr" href="../../nianpu/{{ w.year }}.html#w-{{ w.id }}" title="繫年依據：{{ BASIS_NAME[w.yearBasis] }}">{{ w.year }}</a></li>
+{% endfor %}
+</ol>
+{% endblock %}

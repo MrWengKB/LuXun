@@ -1,0 +1,138 @@
+:root {
+  --paper: #f6f1e7;
+  --paper-2: #efe7d6;
+  --ink: #26211c;
+  --ink-2: #5d544a;
+  --line: #d8cdb8;
+  --red: #a8322d;
+  --red-soft: #f3d9d3;
+  --hl: #fbe9a8;
+  --serif: "Noto Serif TC", "Source Han Serif TC", "Songti TC", "Songti SC", "PMingLiU", "MingLiU", serif;
+  --sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --w: 46rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1d1a17; --paper-2: #26221e; --ink: #e9e2d6; --ink-2: #b1a796;
+    --line: #3d3730; --red: #e0716a; --red-soft: #3c2623; --hl: #4d4220;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--serif); font-size: 18px; line-height: 1.9;
+}
+a { color: var(--red); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+main { max-width: var(--w); margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+h1, h2, h3 { line-height: 1.4; font-weight: 700; }
+h1 { font-size: 1.9rem; margin: .5rem 0 1rem; }
+h2 { font-size: 1.3rem; margin: 2.2rem 0 .8rem; padding-bottom: .3rem; border-bottom: 1px solid var(--line); }
+h3 { font-size: 1.05rem; margin: 1.4rem 0 .4rem; color: var(--ink-2); }
+small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
+.lead { color: var(--ink-2); }
+.empty { color: var(--ink-2); font-style: normal; }
+
+/* 頁首頁尾 */
+.site-header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem;
+  padding: .7rem 1.25rem; border-bottom: 1px solid var(--line); background: var(--paper-2);
+  position: sticky; top: 0; z-index: 10;
+}
+.brand { color: var(--ink); font-weight: 700; font-size: 1.1rem; display: flex; align-items: center; gap: .5rem; }
+.seal {
+  display: inline-grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 4px;
+  background: var(--red); color: var(--paper); font-size: 1.05rem; line-height: 1;
+}
+.site-header nav { display: flex; gap: 1.2rem; font-family: var(--sans); font-size: .95rem; }
+.site-header nav a { color: var(--ink-2); }
+.site-header nav a[aria-current] { color: var(--red); font-weight: 700; }
+.site-footer {
+  border-top: 1px solid var(--line); color: var(--ink-2); font-size: .8rem; line-height: 1.7;
+  padding: 1.2rem 1.25rem 2rem; text-align: center; font-family: var(--sans);
+}
+.site-footer p { max-width: var(--w); margin: 0 auto; }
+
+/* 首頁 */
+.hero { text-align: center; padding: 2.5rem 0 1rem; }
+.hero h1 { font-size: 2.6rem; letter-spacing: .2em; margin: 0; }
+.hero-sub { letter-spacing: .5em; color: var(--ink-2); margin: .2rem 0 1rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; margin: 2rem 0; }
+.card {
+  display: block; padding: 1.1rem 1.2rem; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--paper-2); color: var(--ink);
+}
+.card:hover { border-color: var(--red); text-decoration: none; }
+.card h2 { margin: 0 0 .3rem; border: 0; padding: 0; color: var(--red); }
+.card p { margin: 0; color: var(--ink-2); font-size: .9rem; }
+
+/* 時間軸 */
+.timeline { display: flex; flex-direction: column; gap: .3rem; margin: 1.5rem 0; font-family: var(--sans); font-size: .85rem; }
+.decade { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem; }
+.decade-label { width: 3.2rem; color: var(--ink-2); font-weight: 700; }
+.timeline a {
+  min-width: 2.1rem; text-align: center; padding: .05rem .3rem; border: 1px solid var(--line);
+  border-radius: 3px; color: var(--ink); background: var(--paper);
+}
+.timeline a:hover { border-color: var(--red); text-decoration: none; }
+.timeline a[aria-current] { background: var(--red); color: var(--paper); border-color: var(--red); }
+
+/* 年譜頁 */
+.year-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .1rem; font-size: 1.6rem; }
+.year-title .y { font-size: 2.4rem; color: var(--red); }
+.year-title .sep { color: var(--line); }
+.calendar-note { font-size: .9rem; color: var(--ink-2); background: var(--paper-2); padding: .6rem .9rem; border-left: 3px solid var(--red); }
+.xu-text { text-align: justify; }
+.source { font-size: .85rem; color: var(--ink-2); }
+.note-list { list-style: none; padding: 0; margin: 0; }
+.note-list li { display: grid; grid-template-columns: 11rem 1fr; gap: .2rem 1rem; padding: .45rem 0; border-bottom: 1px dashed var(--line); }
+.note-list .when { color: var(--ink-2); font-size: .9rem; }
+.note-list .cal { font-family: var(--sans); font-size: .7rem; margin-left: .35rem; padding: 0 .25rem; border: 1px solid var(--line); border-radius: 2px; }
+.flag { grid-column: 2; font-family: var(--sans); font-size: .78rem; color: var(--red); }
+.legend { font-family: var(--sans); font-size: .78rem; color: var(--ink-2); }
+.legend b { color: var(--red); font-weight: 400; border: 1px solid var(--line); padding: 0 .2rem; }
+.work-list { list-style: none; padding: 0; margin: 0; }
+.work-list li { padding: .2rem .4rem; border-radius: 3px; scroll-margin-top: 5rem; }
+.work-list .d { display: inline-block; min-width: 5.5rem; color: var(--ink-2); font-size: .85rem; font-family: var(--sans); }
+.work-list .c { color: var(--ink-2); font-size: .85rem; }
+.work-list .mark { font-family: var(--sans); font-size: .7rem; color: var(--red); border: 1px solid var(--red-soft); border-radius: 2px; padding: 0 .2rem; margin-left: .4rem; }
+.is-target { background: var(--hl); outline: 2px solid var(--hl); }
+.year-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 2rem 0 1rem; font-family: var(--sans); font-size: .9rem; }
+.year-nav.top { margin: 0 0 .5rem; }
+.diary-link { font-family: var(--sans); font-size: .75rem; }
+
+/* 年譜總表 */
+.year-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.year-table th, .year-table td { padding: .3rem .5rem; border-bottom: 1px solid var(--line); text-align: left; }
+.year-table th { font-family: var(--sans); font-size: .8rem; color: var(--ink-2); }
+
+/* 全集 */
+.coll-list { columns: 2 14rem; padding-left: 1.2rem; }
+.crumbs { font-family: var(--sans); font-size: .85rem; color: var(--ink-2); }
+.toc { list-style: none; padding: 0; }
+.toc li { display: flex; justify-content: space-between; gap: 1rem; padding: .25rem 0; border-bottom: 1px dotted var(--line); }
+.toc .toc-group { display: block; font-weight: 700; color: var(--ink-2); border: 0; margin-top: 1rem; }
+.toc .yr { font-family: var(--sans); font-size: .8rem; color: var(--ink-2); }
+.work-meta { display: grid; grid-template-columns: 3.5rem 1fr; gap: .1rem .8rem; font-size: .9rem; color: var(--ink-2); margin: 0 0 2rem; padding: .7rem 1rem; background: var(--paper-2); border-radius: 4px; }
+.work-meta dt { font-weight: 700; }
+.work-meta dd { margin: 0; }
+.text { font-size: 1.08rem; line-height: 2.05; text-align: justify; }
+.text p { text-indent: 2em; margin: 0 0 .9em; }
+.text .right, .text .sign { text-align: right; text-indent: 0; }
+.text .center { text-align: center; text-indent: 0; }
+.text blockquote { margin: 1em 2em; }
+.text .note { font-size: .88rem; color: var(--ink-2); text-indent: 0; }
+.zm { text-decoration: underline; text-underline-offset: .25em; text-decoration-thickness: 1px; } /* 專名號 */
+.sm { text-decoration: underline wavy; text-underline-offset: .25em; text-decoration-thickness: 1px; } /* 書名號 */
+.prose li { margin: .3rem 0; }
+.diary-years { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; }
+.diary-years a { display: block; padding: .2rem .6rem; border: 1px solid var(--line); border-radius: 3px; }
+
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  .note-list li { grid-template-columns: 1fr; }
+  .flag { grid-column: 1; }
+  .year-title { font-size: 1.25rem; }
+  .year-title .y { font-size: 1.9rem; }
+}

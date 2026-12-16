@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% block title %}{{ y.year }}年｜{{ y.reignLabel }}｜魯迅年譜{% endblock %}
+{% block desc %}魯迅年譜 {{ y.year }} 年（{{ y.reignLabel }}，{{ y.ganzhi }}，{{ y.ageLabel }}）：許壽裳年譜原文、補註與本年作品。{% endblock %}
+{% block bodyclass %}page-year{% endblock %}
+{% block main %}
+<nav class="year-nav top">
+  {% if prev %}<a rel="prev" href="{{ prev.year }}.html">← {{ prev.year }}</a>{% else %}<span></span>{% endif %}
+  <a href="index.html">年譜總目</a>
+  {% if next %}<a rel="next" href="{{ next.year }}.html">{{ next.year }} →</a>{% else %}<span></span>{% endif %}
+</nav>
+
+<h1 class="year-title"><span class="y">{{ y.year }}</span><span class="sep">｜</span><span>{{ y.reignLabel }}</span><span class="sep">｜</span><span>{{ y.ganzhi }}</span><span class="sep">｜</span><span>{{ y.ageLabel }}</span></h1>
+{% if y.year == 1912 %}
+<p class="calendar-note">清帝於 1912 年 2 月 12 日退位；本年 1–2 月按陰曆仍屬宣統三年（辛亥年），農曆正月初一為 2 月 18 日。民國元年於 1 月 1 日改用陽曆。</p>
+{% endif %}
+
+<section class="xu">
+  <h2>許壽裳年譜</h2>
+  {% if e.xu %}
+  <div class="xu-text">{{ e.xu | safe }}</div>
+  <p class="source">許壽裳編《魯迅先生年譜》，作於民國二十六年五月，原載《魯迅先生紀念集》（1937）{% if e.xuSource is defined and e.xuSource %}；{{ e.xuSource }}{% endif %}。</p>
+  {% else %}
+  <p class="empty">本年許譜無記載。</p>
+  {% endif %}
+</section>
+
+<section class="notes">
+  <h2>補註</h2>
+  {% if notes %}
+  <ol class="note-list">
+  {% for n in notes %}
+    <li id="n-{{ loop.index }}"{% if n.flag is defined %} class="flagged"{% endif %}>
+      <span class="when">{{ n.display }}{% if n.calendar is defined %}<span class="cal">{{ '陽曆' if n.calendar == 'solar' else ('陰曆' if n.calendar == 'lunar' else '') }}</span>{% endif %}</span>
+      <span class="what">{{ n.text | safe }}{% if n.diary is defined and n.diary %} <a class="diary-link" href="../diary/{{ n.diary[:4] }}.html#d-{{ n.diary }}">日記</a>{% endif %}</span>
+      {% if n.flag is defined %}<span class="flag" title="待考">待考：{{ n.flag }}</span>{% endif %}
+    </li>
+  {% endfor %}
+  </ol>
+  {% else %}
+  <p class="empty">本年無記載。</p>
+  {% endif %}
+</section>
+
+<section class="works-of-year">
+  <h2>本年作品{% if nwork %}<small>（{{ nwork }}）</small>{% endif %}</h2>
+  {% if groups %}
+  <p class="legend">繫年依據：<b>寫</b>＝文末署寫作日期　<b>刊</b>＝首次發表　<b>集</b>＝集內年份標題　<b>編</b>＝編定或出版　<b>估</b>＝估定</p>
+  {% for g in groups %}
+  <h3>{{ g.kind }}</h3>
+  <ul class="work-list">
+    {% for w in g.items %}
+    {% if w.isTranslation is defined %}
+    <li id="t-{{ w.id }}"><span class="d">{{ w.listDate | md }}</span> <span class="t">《{{ w.title }}》</span>{% if w.author is defined %} <span class="c">{{ w.author }}</span>{% endif %}<span class="mark">譯</span></li>
+    {% else %}
+    <li id="w-{{ w.id }}"><span class="d">{{ w.listDate | md }}</span> {% if w.hasText %}<a class="t" href="../{{ w.url }}">{{ w.title }}</a>{% else %}<span class="t">{{ w.title }}</span>{% endif %} <span class="c">《{{ w.coll.title }}》</span><span class="mark" title="{{ BASIS_NAME[w.yearBasis] }}">{{ BASIS_MARK[w.yearBasis] }}</span></li>
+    {% endif %}
+    {% endfor %}
+  </ul>
+  {% endfor %}
+  {% else %}
+  <p class="empty">本年無作品繫年。</p>
+  {% endif %}
+  {% if published %}
+  <h3>本年出版</h3>
+  <ul class="work-list">
+    {% for c in published %}
+    <li>{% if c.isTranslation is defined %}<span class="t">《{{ c.title }}》</span><span class="mark">譯</span>{% else %}<a class="t" href="../works/{{ c.id }}/index.html">《{{ c.title }}》</a>{% endif %}{% if c.published.publisher is defined %} <span class="c">{{ c.published.publisher }}</span>{% endif %}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</section>
+
+{% if y.year >= 1912 %}
+<section class="diary-link-box">
+  <h2>本年日記</h2>
+  {% if diary %}<p><a href="../diary/{{ y.year }}.html">魯迅日記 {{ y.year }} 年</a>{% if y.year == 1922 %}（原稿已佚，現存為許壽裳摘錄本）{% endif %}</p>
+  {% else %}<p class="empty">日記整理中。</p>{% endif %}
+</section>
+{% endif %}
+
+<nav class="year-nav">
+  {% if prev %}<a rel="prev" href="{{ prev.year }}.html">← {{ prev.year }}｜{{ prev.reignLabel }}</a>{% else %}<span></span>{% endif %}
+  {% if next %}<a rel="next" href="{{ next.year }}.html">{{ next.year }}｜{{ next.reignLabel }} →</a>{% else %}<span></span>{% endif %}
+</nav>
+{% set cur = y.year %}
+{% include "_timeline.html" %}
+{% endblock %}

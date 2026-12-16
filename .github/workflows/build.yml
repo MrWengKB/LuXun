@@ -1,0 +1,21 @@
+name: 測試與建置驗證
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: 建置並確認產出與提交一致
+        run: |
+          python scripts/build.py
+          git status --porcelain
+          test -z "$(git status --porcelain)" || { echo "產出的 HTML 與提交不一致，請在本機執行 scripts/build.py 後提交"; git diff --stat; exit 1; }

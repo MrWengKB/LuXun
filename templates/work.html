@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}{{ w.title }}｜《{{ c.title }}》｜魯迅全集{% endblock %}
+{% block desc %}魯迅〈{{ w.title }}〉全文，收入《{{ c.title }}》{% if w.vol1938 is defined and w.vol1938 %}（一九三八年版第{{ w.vol1938 }}卷）{% endif %}，繫於 {{ w.year }} 年。{% endblock %}
+{% block bodyclass %}page-work{% endblock %}
+{% block main %}
+<nav class="crumbs"><a href="../index.html">全集</a> › <a href="index.html">《{{ c.title }}》</a></nav>
+<article class="work">
+  <h1>{{ w.title }}</h1>
+  <dl class="work-meta">
+    <dt>繫年</dt><dd><a href="../../nianpu/{{ w.year }}.html#w-{{ w.id }}">{{ w.year }}（{{ BASIS_NAME[w.yearBasis] }}）→ 見 {{ w.year }} 年年譜</a></dd>
+    {% if w.written is defined and w.written %}<dt>寫作</dt><dd>{{ w.written.display if w.written.display is defined else (w.written.date | date) }}{% if w.written.date is defined and w.written.date | length == 10 and w.written.date[:4] | int in diary_years %} <a class="diary-link" href="../../diary/{{ w.written.date[:4] }}.html#d-{{ w.written.date }}">當日日記</a>{% endif %}</dd>{% endif %}
+    {% if w.published is defined and w.published %}<dt>發表</dt><dd>{{ w.published.date | date }}{% if w.published.venue is defined %}　{{ w.published.venue }}{% endif %}</dd>{% endif %}
+    <dt>收入</dt><dd>《{{ c.title }}》{% if c.vol1938 %}，一九三八年版第{{ c.vol1938 }}卷{% else %}（一九三八年版未收，列入補遺）{% endif %}</dd>
+  </dl>
+  <div class="text">
+{{ text | safe }}
+  </div>
+  {% if w.source is defined %}<p class="source">底本：<a href="{{ w.source.url }}">{{ w.source.name }}</a>{% if w.source.note is defined %}；{{ w.source.note }}{% endif %}</p>{% endif %}
+</article>
+<nav class="year-nav">
+  {% if prev %}<a rel="prev" href="{{ prev.id }}.html">← {{ prev.title }}</a>{% else %}<span></span>{% endif %}
+  {% if next %}<a rel="next" href="{{ next.id }}.html">{{ next.title }} →</a>{% else %}<span></span>{% endif %}
+</nav>
+{% endblock %}

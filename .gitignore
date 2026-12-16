@@ -1,0 +1,4 @@
+*.mht
+__pycache__/
+/raw/
+.cache/
