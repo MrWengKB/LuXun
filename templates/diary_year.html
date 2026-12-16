@@ -11,7 +11,7 @@
 <p><a href="../nianpu/{{ y }}.html">→ 見 {{ y }} 年年譜</a>{% if y in BILL_YEARS %}｜<a href="../shuzhang/{{ y }}.html">→ 見 {{ y }} 年書帳</a>{% endif %}</p>
 {% if scanning %}<p class="draft-note scan-note">{{ scanning }}，<strong>正在解析掃描中，將陸續補入</strong>。在補入之前，讀者可暫時查閱外部網站<a href="{{ lib_url }}" target="_blank" rel="noopener">魯迅圖書館・魯迅日記 ↗</a>（外部網站，新分頁開啟，內容與本站無關）。{% if lib_start %}<a href="{{ lib_start }}" target="_blank" rel="noopener">從 {{ y }} 年 1 月 1 日起讀 ↗</a>（外部網站）{% endif %}</p>
 {% endif %}
-{% if meta.note is defined and not scanning %}<p class="draft-note">{{ meta.note }}</p>{% endif %}
+{% if meta.get("note") and not scanning %}<p class="draft-note">{{ meta.note }}</p>{% endif %}
 {% if months and ext_months and y == 1922 %}
 <p class="source">魯迅圖書館所存 1922 年日記條目零星（外部網站，新分頁開啟）；正文已錄入的斷片不再列連結；目前列有 3 至 8 月（6 月無）尚未錄入正文者：{% for m, ds in ext_months.items() %}<br>{{ m }}月：{% for d in ds %}<a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.day }}日 ↗</a>{% if not loop.last %}、{% endif %}{% endfor %}{% endfor %}</p>
 {% elif months and ext_months %}
