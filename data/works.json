@@ -13370,8 +13370,9 @@
   "year": 1933,
   "yearBasis": "edited",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/兩地書/第一集"
+   "name": "虛閣網（《兩地書》原書正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/lds/index.htm",
+   "note": "第一至三十五信"
   }
  },
  {
@@ -13384,8 +13385,9 @@
   "year": 1933,
   "yearBasis": "edited",
   "source": {
-   "name": "維基文庫",
-   "url": "https://zh.wikisource.org/wiki/兩地書/第二集"
+   "name": "虛閣網（《兩地書》原書正文，已刪注釋）",
+   "url": "https://www.xuges.com/xdmj/luxun/lds/index.htm",
+   "note": "第三十六至一一三信"
   }
  },
  {

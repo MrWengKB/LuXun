@@ -1,9 +1,9 @@
 {
- "_說明": "書信⇄日記配對審閱清單。auto/confirmed 建置時建立雙向連結；pending 待人工（改 confirmed 或 rejected）；rejected 不連。重跑 scripts/letter_links.py 保留人工已定項。站內目前只有《兩地書》集一、集二的部分信可逐信定位；集三（第一一四至一三五信）已據虛閣網分信；《書信》各集未入庫。",
+ "_說明": "書信⇄日記配對審閱清單。auto/confirmed 建置時建立雙向連結；pending 待人工（改 confirmed 或 rejected）；rejected 不連。重跑 scripts/letter_links.py 保留人工已定項。《兩地書》一至一三五信逐信配對；《書信》集另見 shuxin-diary-links.json。",
  "counts": {
-  "auto": 28,
-  "pending": 3,
-  "confirmed": 5
+  "auto": 105,
+  "confirmed": 9,
+  "pending": 21
  },
  "entries": [
   {
@@ -14,7 +14,7 @@
    "sender": "許廣平",
    "recipient": "魯迅",
    "date": "1925-03-11",
-   "dateBasis": "信末『十一，三，十四年』",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "high",
    "reason": "同日記載",
    "status": "auto",
@@ -33,7 +33,7 @@
    "sender": "魯迅",
    "recipient": "許廣平",
    "date": "1925-03-11",
-   "dateBasis": "答第一信，內文『今天收到來信』；日期取自《兩地書》原書，站內正文未附",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "medium",
    "reason": "日記記於信末日期後 1 天",
    "status": "auto",
@@ -52,7 +52,7 @@
    "sender": "許廣平",
    "recipient": "魯迅",
    "date": "1925-03-15",
-   "dateBasis": "日期取自《兩地書》原書，站內正文未附",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "medium",
    "reason": "唯一候選，日記記於信末日期後 1 天",
    "status": "auto",
@@ -64,6 +64,614 @@
    ]
   },
   {
+   "id": "liangdishu-001-四",
+   "work": "liangdishu-001",
+   "label": "第四信",
+   "anchor": "ldz-四",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-03-18",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-03-19",
+     "sentence": "復許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-五",
+   "work": "liangdishu-001",
+   "label": "第五信",
+   "anchor": "ldz-五",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-03-20",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "唯一候選，日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-03-21",
+     "sentence": "上午得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-六",
+   "work": "liangdishu-001",
+   "label": "第六信",
+   "anchor": "ldz-六",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-03-23",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-03-24",
+     "sentence": "寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-七",
+   "work": "liangdishu-001",
+   "label": "第七信",
+   "anchor": "ldz-七",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-03-26",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "唯一候選，日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-03-27",
+     "sentence": "得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-八",
+   "work": "liangdishu-001",
+   "label": "第八信",
+   "anchor": "ldz-八",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-03-31",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-04-01",
+     "sentence": "上午寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-九",
+   "work": "liangdishu-001",
+   "label": "第九信",
+   "anchor": "ldz-九",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-04-06",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-04-06",
+     "sentence": "夜得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-一〇",
+   "work": "liangdishu-001",
+   "label": "第一〇信",
+   "anchor": "ldz-一〇",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-04-08",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-04-09",
+     "sentence": "寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-一一",
+   "work": "liangdishu-001",
+   "label": "第一一信",
+   "anchor": "ldz-一一",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-04-10",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "唯一候選，日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-04-11",
+     "sentence": "得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-一二",
+   "work": "liangdishu-001",
+   "label": "第一二信",
+   "anchor": "ldz-一二",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-04-14",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-04-15",
+     "sentence": "上午寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-一三",
+   "work": "liangdishu-001",
+   "label": "第一三信",
+   "anchor": "ldz-一三",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-04-16",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "唯一候選，日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-04-17",
+     "sentence": "下午得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-一四",
+   "work": "liangdishu-001",
+   "label": "第一四信",
+   "anchor": "ldz-一四",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-04-20",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "唯一候選，日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-04-21",
+     "sentence": "下午得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-一五",
+   "work": "liangdishu-001",
+   "label": "第一五信",
+   "anchor": "ldz-一五",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-04-22",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-04-23",
+     "sentence": "寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-一六",
+   "work": "liangdishu-001",
+   "label": "第一六信",
+   "anchor": "ldz-一六",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-04-25",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "唯一候選，日記記於信末日期後 2 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-04-27",
+     "sentence": "晨得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-一七",
+   "work": "liangdishu-001",
+   "label": "第一七信",
+   "anchor": "ldz-一七",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-04-28",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-04-29",
+     "sentence": "上午寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-一八",
+   "work": "liangdishu-001",
+   "label": "第一八信",
+   "anchor": "ldz-一八",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-04-30",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "唯一候選，日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-05-01",
+     "sentence": "得許 廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-一九",
+   "work": "liangdishu-001",
+   "label": "第一九信",
+   "anchor": "ldz-一九",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-05-03",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-05-03",
+     "sentence": "晚寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-二〇",
+   "work": "liangdishu-001",
+   "label": "第二〇信",
+   "anchor": "ldz-二〇",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-05-09",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "唯一候選，日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-05-10",
+     "sentence": "下午得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-二一",
+   "work": "liangdishu-001",
+   "label": "第二一信",
+   "anchor": "ldz-二一",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-05-17",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-05-17",
+     "sentence": "夜得許廣平信並稿"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-二二",
+   "work": "liangdishu-001",
+   "label": "第二二信",
+   "anchor": "ldz-二二",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-05-18",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-05-19",
+     "sentence": "上午寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-二三",
+   "work": "liangdishu-001",
+   "label": "第二三信",
+   "anchor": "ldz-二三",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-05-27",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-05-27",
+     "sentence": "得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-二四",
+   "work": "liangdishu-001",
+   "label": "第二四信",
+   "anchor": "ldz-二四",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-05-30",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-05-31",
+     "sentence": "寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-二五",
+   "work": "liangdishu-001",
+   "label": "第二五信",
+   "anchor": "ldz-二五",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-06-01",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-06-01",
+     "sentence": "得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-二六",
+   "work": "liangdishu-001",
+   "label": "第二六信",
+   "anchor": "ldz-二六",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-06-02",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-06-02",
+     "sentence": "下午寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-二七",
+   "work": "liangdishu-001",
+   "label": "第二七信",
+   "anchor": "ldz-二七",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-06-05",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "唯一候選，日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-06-06",
+     "sentence": "上午得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-二八",
+   "work": "liangdishu-001",
+   "label": "第二八信",
+   "anchor": "ldz-二八",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-06-12",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "唯一候選，日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-06-13",
+     "sentence": "下午得許廣平信並稿"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-二九",
+   "work": "liangdishu-001",
+   "label": "第二九信",
+   "anchor": "ldz-二九",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-06-13",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-06-14",
+     "sentence": "上午寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-三〇",
+   "work": "liangdishu-001",
+   "label": "第三〇信",
+   "anchor": "ldz-三〇",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-06-17",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "唯一候選，日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-06-18",
+     "sentence": "下午得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-三一",
+   "work": "liangdishu-001",
+   "label": "第三一信",
+   "anchor": "ldz-三一",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1925-06-19",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "唯一候選，日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-06-20",
+     "sentence": "得許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-三二",
+   "work": "liangdishu-001",
+   "label": "第三二信",
+   "anchor": "ldz-三二",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-06-28",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "同日多筆，無法判定",
+   "status": "confirmed",
+   "diary": [
+    {
+     "date": "1925-06-29",
+     "sentence": "寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-三三",
+   "work": "liangdishu-001",
+   "label": "第三三信",
+   "anchor": "ldz-三三",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-06-29",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "同日多筆，無法判定",
+   "status": "confirmed",
+   "diary": [
+    {
+     "date": "1925-06-29",
+     "sentence": "晚得許廣平信並稿，即復"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-三四",
+   "work": "liangdishu-001",
+   "label": "第三四信",
+   "anchor": "ldz-三四",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-07-09",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-07-10",
+     "sentence": "上午寄許廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-001-三五",
+   "work": "liangdishu-001",
+   "label": "第三五信",
+   "anchor": "ldz-三五",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1925-07-29",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-07-30",
+     "sentence": "上午寄許廣平信"
+    }
+   ]
+  },
+  {
    "id": "liangdishu-002-三六",
    "work": "liangdishu-002",
    "label": "第三六信",
@@ -71,7 +679,7 @@
    "sender": "魯迅",
    "recipient": "許廣平",
    "date": "1926-09-04",
-   "dateBasis": "信末『九月四日夜』",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "medium",
    "reason": "日記記於信末日期後 1 天",
    "status": "auto",
@@ -90,7 +698,7 @@
    "sender": "許廣平",
    "recipient": "魯迅",
    "date": "1926-09-06",
-   "dateBasis": "信末『六日下午三時』",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "high",
    "reason": "日記註明『6日發』與信末日期相符",
    "status": "auto",
@@ -109,7 +717,7 @@
    "sender": "許廣平",
    "recipient": "魯迅",
    "date": "1926-09-08",
-   "dateBasis": "信末『九月八日』",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "high",
    "reason": "日記註明『8日發』與信末日期相符",
    "status": "auto",
@@ -128,7 +736,7 @@
    "sender": "許廣平",
    "recipient": "魯迅",
    "date": "1926-09-12",
-   "dateBasis": "信末『九月十二晚』",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "low",
    "reason": "候選不唯一或無候選",
    "status": "pending",
@@ -142,7 +750,7 @@
    "sender": "魯迅",
    "recipient": "許廣平",
    "date": "1926-09-11",
-   "dateBasis": "明信片，署『九，十一』",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "medium",
    "reason": "日記記於信末日期後 2 天",
    "status": "auto",
@@ -161,7 +769,7 @@
    "sender": "魯迅",
    "recipient": "許廣平",
    "date": "1926-09-14",
-   "dateBasis": "信末『九月十四日午』",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "high",
    "reason": "同日記載",
    "status": "auto",
@@ -180,7 +788,7 @@
    "sender": "魯迅",
    "recipient": "許廣平",
    "date": "1926-09-20",
-   "dateBasis": "信末『九月二十日下午』",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "high",
    "reason": "同日記載",
    "status": "auto",
@@ -196,14 +804,38 @@
    "work": "liangdishu-002",
    "label": "第四三信",
    "anchor": "ldz-四三",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-09-17",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『17日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-09-22",
+     "sentence": "午後得景宋信，十七日發，晚復"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-四四",
+   "work": "liangdishu-002",
+   "label": "第四四信",
+   "anchor": "ldz-四四",
    "sender": "魯迅",
    "recipient": "許廣平",
    "date": "1926-09-22",
-   "dateBasis": "信末『九月二十二日下午』",
-   "confidence": "low",
-   "reason": "日記該段時間無『寄廣平信』",
-   "status": "pending",
-   "diary": []
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-09-22",
+     "sentence": "午後得景宋信，十七日發，晚復"
+    }
+   ]
   },
   {
    "id": "liangdishu-002-四五",
@@ -213,7 +845,7 @@
    "sender": "許廣平",
    "recipient": "魯迅",
    "date": "1926-09-18",
-   "dateBasis": "信末『九月十八晚』",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "high",
    "reason": "日記註明『18日發』與信末日期相符",
    "status": "auto",
@@ -232,7 +864,7 @@
    "sender": "魯迅",
    "recipient": "許廣平",
    "date": "1926-09-26",
-   "dateBasis": "信末『九月二十六日晚』",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "medium",
    "reason": "日記記於信末日期後 1 天",
    "status": "auto",
@@ -250,10 +882,1169 @@
    "anchor": "ldz-四七",
    "sender": "許廣平",
    "recipient": "魯迅",
-   "date": null,
-   "dateBasis": "站內正文截斷，無日期",
+   "date": "1926-09-23",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
    "confidence": "low",
-   "reason": "無日期，不配對",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-四八",
+   "work": "liangdishu-002",
+   "label": "第四八信",
+   "anchor": "ldz-四八",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-09-30",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-01",
+     "sentence": "上午寄廣平信並《莽原》二"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-四九",
+   "work": "liangdishu-002",
+   "label": "第四九信",
+   "anchor": "ldz-四九",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-09-28",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-五〇",
+   "work": "liangdishu-002",
+   "label": "第五〇信",
+   "anchor": "ldz-五〇",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-10-04",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-05",
+     "sentence": "寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-五一",
+   "work": "liangdishu-002",
+   "label": "第五一信",
+   "anchor": "ldz-五一",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-10-04",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-五二",
+   "work": "liangdishu-002",
+   "label": "第五二信",
+   "anchor": "ldz-五二",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-10-07",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-五三",
+   "work": "liangdishu-002",
+   "label": "第五三信",
+   "anchor": "ldz-五三",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-10-10",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-11",
+     "sentence": "上午寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-五四",
+   "work": "liangdishu-002",
+   "label": "第五四信",
+   "anchor": "ldz-五四",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-10-15",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-16",
+     "sentence": "晨寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-五五",
+   "work": "liangdishu-002",
+   "label": "第五五信",
+   "anchor": "ldz-五五",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-10-10",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『10日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-16",
+     "sentence": "上午得景宋信，十日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-五六",
+   "work": "liangdishu-002",
+   "label": "第五六信",
+   "anchor": "ldz-五六",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-10-16",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-16",
+     "sentence": "晨寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-五七",
+   "work": "liangdishu-002",
+   "label": "第五七信",
+   "anchor": "ldz-五七",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-10-14",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-五八",
+   "work": "liangdishu-002",
+   "label": "第五八信",
+   "anchor": "ldz-五八",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-10-20",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-21",
+     "sentence": "上午寄廣平信並書一包"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-五九",
+   "work": "liangdishu-002",
+   "label": "第五九信",
+   "anchor": "ldz-五九",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-10-18",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-六〇",
+   "work": "liangdishu-002",
+   "label": "第六〇信",
+   "anchor": "ldz-六〇",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-10-23",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-24",
+     "sentence": "上午寄景宋信並《語絲》、《莽原》"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-六一",
+   "work": "liangdishu-002",
+   "label": "第六一信",
+   "anchor": "ldz-六一",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-10-22",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『22日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-27",
+     "sentence": "上午得景宋信，廿二日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-六二",
+   "work": "liangdishu-002",
+   "label": "第六二信",
+   "anchor": "ldz-六二",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-10-28",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-29",
+     "sentence": "上午寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-六三",
+   "work": "liangdishu-002",
+   "label": "第六三信",
+   "anchor": "ldz-六三",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-10-23",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『23日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-29",
+     "sentence": "得景宋信，二十三日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-六四",
+   "work": "liangdishu-002",
+   "label": "第六四信",
+   "anchor": "ldz-六四",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-10-29",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-29",
+     "sentence": "上午寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-六五",
+   "work": "liangdishu-002",
+   "label": "第六五信",
+   "anchor": "ldz-六五",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-10-27",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『27日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-01",
+     "sentence": "午後得廣平信，十月廿七日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-六六",
+   "work": "liangdishu-002",
+   "label": "第六六信",
+   "anchor": "ldz-六六",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-11-01",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-02",
+     "sentence": "上午寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-六七",
+   "work": "liangdishu-002",
+   "label": "第六七信",
+   "anchor": "ldz-六七",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-10-30",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『30日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-04",
+     "sentence": "得景宋信，十月卅日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-六八",
+   "work": "liangdishu-002",
+   "label": "第六八信",
+   "anchor": "ldz-六八",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-11-04",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-05",
+     "sentence": "寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-六九",
+   "work": "liangdishu-002",
+   "label": "第六九信",
+   "anchor": "ldz-六九",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-11-08",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-08",
+     "sentence": "寄景宋信並書一包"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-七〇",
+   "work": "liangdishu-002",
+   "label": "第七〇信",
+   "anchor": "ldz-七〇",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-11-04",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-七一",
+   "work": "liangdishu-002",
+   "label": "第七一信",
+   "anchor": "ldz-七一",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-11-09",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-10",
+     "sentence": "上午寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-七二",
+   "work": "liangdishu-002",
+   "label": "第七二信",
+   "anchor": "ldz-七二",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-11-07",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『7日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-11",
+     "sentence": "得景宋信，七日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-七三",
+   "work": "liangdishu-002",
+   "label": "第七三信",
+   "anchor": "ldz-七三",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-11-15",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-16",
+     "sentence": "下午寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-七四",
+   "work": "liangdishu-002",
+   "label": "第七四信",
+   "anchor": "ldz-七四",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-11-11",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-七五",
+   "work": "liangdishu-002",
+   "label": "第七五信",
+   "anchor": "ldz-七五",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-11-18",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-19",
+     "sentence": "下午寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-七六",
+   "work": "liangdishu-002",
+   "label": "第七六信",
+   "anchor": "ldz-七六",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-11-13",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-七七",
+   "work": "liangdishu-002",
+   "label": "第七七信",
+   "anchor": "ldz-七七",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-11-15",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-七八",
+   "work": "liangdishu-002",
+   "label": "第七八信",
+   "anchor": "ldz-七八",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-11-16",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-七九",
+   "work": "liangdishu-002",
+   "label": "第七九信",
+   "anchor": "ldz-七九",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-11-20",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-21",
+     "sentence": "上午寄景宋信並刊物一束"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-八〇",
+   "work": "liangdishu-002",
+   "label": "第八〇信",
+   "anchor": "ldz-八〇",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-11-17",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『17日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-22",
+     "sentence": "下午得廣平信，十七日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-八一",
+   "work": "liangdishu-002",
+   "label": "第八一信",
+   "anchor": "ldz-八一",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-11-26",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-26",
+     "sentence": "下午寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-八二",
+   "work": "liangdishu-002",
+   "label": "第八二信",
+   "anchor": "ldz-八二",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-11-22",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-八三",
+   "work": "liangdishu-002",
+   "label": "第八三信",
+   "anchor": "ldz-八三",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-11-28",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-29",
+     "sentence": "寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-八四",
+   "work": "liangdishu-002",
+   "label": "第八四信",
+   "anchor": "ldz-八四",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-11-27",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『27日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-02",
+     "sentence": "上午得廣平信，廿七日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-八五",
+   "work": "liangdishu-002",
+   "label": "第八五信",
+   "anchor": "ldz-八五",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-12-02",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "同日多筆，無法判定",
+   "status": "confirmed",
+   "diary": [
+    {
+     "date": "1926-12-03",
+     "sentence": "晨寄廣平信並期刊五本"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-八六",
+   "work": "liangdishu-002",
+   "label": "第八六信",
+   "anchor": "ldz-八六",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-12-03",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "同日多筆，無法判定",
+   "status": "confirmed",
+   "diary": [
+    {
+     "date": "1926-12-03",
+     "sentence": "下午寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-八七",
+   "work": "liangdishu-002",
+   "label": "第八七信",
+   "anchor": "ldz-八七",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-12-02",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『2日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-06",
+     "sentence": "下午得景宋信，二日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-八八",
+   "work": "liangdishu-002",
+   "label": "第八八信",
+   "anchor": "ldz-八八",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-12-06",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-07",
+     "sentence": "上午寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-八九",
+   "work": "liangdishu-002",
+   "label": "第八九信",
+   "anchor": "ldz-八九",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-12-11",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-12",
+     "sentence": "上午寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-九〇",
+   "work": "liangdishu-002",
+   "label": "第九〇信",
+   "anchor": "ldz-九〇",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-12-06",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-九一",
+   "work": "liangdishu-002",
+   "label": "第九一信",
+   "anchor": "ldz-九一",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-12-07",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-九二",
+   "work": "liangdishu-002",
+   "label": "第九二信",
+   "anchor": "ldz-九二",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-12-07",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-九三",
+   "work": "liangdishu-002",
+   "label": "第九三信",
+   "anchor": "ldz-九三",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-12-12",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-12",
+     "sentence": "上午寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-九四",
+   "work": "liangdishu-002",
+   "label": "第九四信",
+   "anchor": "ldz-九四",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-12-12",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『12日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-16",
+     "sentence": "上午得景宋信，十二日發，下午復"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-九五",
+   "work": "liangdishu-002",
+   "label": "第九五信",
+   "anchor": "ldz-九五",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-12-16",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-16",
+     "sentence": "上午得景宋信，十二日發，下午復"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-九六",
+   "work": "liangdishu-002",
+   "label": "第九六信",
+   "anchor": "ldz-九六",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-12-20",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-21",
+     "sentence": "上午寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-九七",
+   "work": "liangdishu-002",
+   "label": "第九七信",
+   "anchor": "ldz-九七",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-12-19",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『19日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-23",
+     "sentence": "下午得景宋信，十九日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-九八",
+   "work": "liangdishu-002",
+   "label": "第九八信",
+   "anchor": "ldz-九八",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-12-23",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-24",
+     "sentence": "上午寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-九九",
+   "work": "liangdishu-002",
+   "label": "第九九信",
+   "anchor": "ldz-九九",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-12-23",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-24",
+     "sentence": "上午寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-一〇〇",
+   "work": "liangdishu-002",
+   "label": "第一〇〇信",
+   "anchor": "ldz-一〇〇",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-12-15",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-一〇一",
+   "work": "liangdishu-002",
+   "label": "第一〇一信",
+   "anchor": "ldz-一〇一",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-12-24",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-24",
+     "sentence": "上午寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-一〇二",
+   "work": "liangdishu-002",
+   "label": "第一〇二信",
+   "anchor": "ldz-一〇二",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1926-12-29",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-30",
+     "sentence": "寄景宋信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-一〇三",
+   "work": "liangdishu-002",
+   "label": "第一〇三信",
+   "anchor": "ldz-一〇三",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-12-23",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-一〇四",
+   "work": "liangdishu-002",
+   "label": "第一〇四信",
+   "anchor": "ldz-一〇四",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1927-01-02",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-01-03",
+     "sentence": "晨寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-一〇五",
+   "work": "liangdishu-002",
+   "label": "第一〇五信",
+   "anchor": "ldz-一〇五",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1927-01-05",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-01-05",
+     "sentence": "上午寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-一〇六",
+   "work": "liangdishu-002",
+   "label": "第一〇六信",
+   "anchor": "ldz-一〇六",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-12-27",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-一〇七",
+   "work": "liangdishu-002",
+   "label": "第一〇七信",
+   "anchor": "ldz-一〇七",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-12-30",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『30日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-01-06",
+     "sentence": "上午得廣平信，十二月三十日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-一〇八",
+   "work": "liangdishu-002",
+   "label": "第一〇八信",
+   "anchor": "ldz-一〇八",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1926-12-30",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『30日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-01-06",
+     "sentence": "上午得廣平信，十二月三十日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-一〇九",
+   "work": "liangdishu-002",
+   "label": "第一〇九信",
+   "anchor": "ldz-一〇九",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1927-01-06",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-01-07",
+     "sentence": "寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-一一〇",
+   "work": "liangdishu-002",
+   "label": "第一一〇信",
+   "anchor": "ldz-一一〇",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1927-01-05",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "候選不唯一或無候選",
+   "status": "pending",
+   "diary": []
+  },
+  {
+   "id": "liangdishu-002-一一一",
+   "work": "liangdishu-002",
+   "label": "第一一一信",
+   "anchor": "ldz-一一一",
+   "sender": "許廣平",
+   "recipient": "魯迅",
+   "date": "1927-01-07",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "high",
+   "reason": "日記註明『7日發』與信末日期相符",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-01-11",
+     "sentence": "上午得景宋信二函，五及七日發"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-一一二",
+   "work": "liangdishu-002",
+   "label": "第一一二信",
+   "anchor": "ldz-一一二",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1927-01-11",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-01-12",
+     "sentence": "寄廣平信"
+    }
+   ]
+  },
+  {
+   "id": "liangdishu-002-一一三",
+   "work": "liangdishu-002",
+   "label": "第一一三信",
+   "anchor": "ldz-一一三",
+   "sender": "魯迅",
+   "recipient": "許廣平",
+   "date": "1927-01-17",
+   "dateBasis": "信末署日（據虛閣網《兩地書》原書正文）",
+   "confidence": "low",
+   "reason": "日記該段時間無『寄廣平信』",
    "status": "pending",
    "diary": []
   },
