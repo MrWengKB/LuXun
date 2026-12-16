@@ -1,0 +1,342 @@
+[
+ {
+  "id": "nahan",
+  "title": "吶喊",
+  "vol1938": 1,
+  "published": {
+   "year": 1923
+  },
+  "order": 0,
+  "intro": "小說集，1923年北新書局出版。"
+ },
+ {
+  "id": "fen",
+  "title": "墳",
+  "vol1938": 1,
+  "published": {
+   "year": 1926
+  },
+  "order": 1,
+  "intro": "論文與雜文集，1927年出版。"
+ },
+ {
+  "id": "yecao",
+  "title": "野草",
+  "vol1938": 1,
+  "published": {
+   "year": 1927
+  },
+  "order": 2,
+  "intro": "散文詩集，1927年出版。"
+ },
+ {
+  "id": "refeng",
+  "title": "熱風",
+  "vol1938": 2,
+  "published": {
+   "year": 1925
+  },
+  "order": 3,
+  "intro": "雜感集，1925年出版。"
+ },
+ {
+  "id": "panghuang",
+  "title": "彷徨",
+  "vol1938": 2,
+  "published": {
+   "year": 1926
+  },
+  "order": 4,
+  "intro": "小說集，1926年出版。"
+ },
+ {
+  "id": "zhaohua",
+  "title": "朝花夕拾",
+  "vol1938": 2,
+  "published": {
+   "year": 1928
+  },
+  "order": 5,
+  "intro": "回憶散文集，1928年出版。"
+ },
+ {
+  "id": "gushixinbian",
+  "title": "故事新編",
+  "vol1938": 2,
+  "published": {
+   "year": 1936
+  },
+  "order": 6,
+  "intro": "歷史小說集，1936年出版。"
+ },
+ {
+  "id": "huagai",
+  "title": "華蓋集",
+  "vol1938": 3,
+  "published": {
+   "year": 1926
+  },
+  "order": 7,
+  "intro": ""
+ },
+ {
+  "id": "huagaixu",
+  "title": "華蓋集續編",
+  "vol1938": 3,
+  "published": {
+   "year": 1927
+  },
+  "order": 8,
+  "intro": "含《華蓋集續編》及其《補編》（維基文庫作《華蓋集續編補編》）。"
+ },
+ {
+  "id": "eryi",
+  "title": "而已集",
+  "vol1938": 3,
+  "published": {
+   "year": 1928
+  },
+  "order": 9,
+  "intro": ""
+ },
+ {
+  "id": "sanxian",
+  "title": "三閒集",
+  "vol1938": 4,
+  "published": {
+   "year": 1932
+  },
+  "order": 10,
+  "intro": ""
+ },
+ {
+  "id": "erxin",
+  "title": "二心集",
+  "vol1938": 4,
+  "published": {
+   "year": 1932
+  },
+  "order": 11,
+  "intro": ""
+ },
+ {
+  "id": "weiziyou",
+  "title": "偽自由書",
+  "vol1938": 4,
+  "published": {
+   "year": 1933
+  },
+  "order": 12,
+  "intro": ""
+ },
+ {
+  "id": "nanqiang",
+  "title": "南腔北調集",
+  "vol1938": 5,
+  "published": {
+   "year": 1934
+  },
+  "order": 13,
+  "intro": ""
+ },
+ {
+  "id": "zhunfengyue",
+  "title": "准風月談",
+  "vol1938": 5,
+  "published": {
+   "year": 1934
+  },
+  "order": 14,
+  "intro": ""
+ },
+ {
+  "id": "bianwen",
+  "title": "花邊文學",
+  "vol1938": 5,
+  "published": {
+   "year": 1936
+  },
+  "order": 15,
+  "intro": ""
+ },
+ {
+  "id": "qiejieting",
+  "title": "且介亭雜文",
+  "vol1938": 6,
+  "published": {
+   "year": 1937
+  },
+  "order": 16,
+  "intro": ""
+ },
+ {
+  "id": "qiejieting2",
+  "title": "且介亭雜文二集",
+  "vol1938": 6,
+  "published": {
+   "year": 1937
+  },
+  "order": 17,
+  "intro": ""
+ },
+ {
+  "id": "qiejietingmo",
+  "title": "且介亭雜文末編",
+  "vol1938": 6,
+  "published": {
+   "year": 1937
+  },
+  "order": 18,
+  "intro": "含《且介亭雜文末編》及其《附集》（維基文庫另列作《且介亭雜文附集》）。"
+ },
+ {
+  "id": "liangdishu",
+  "title": "兩地書",
+  "vol1938": 7,
+  "published": {
+   "year": 1933
+  },
+  "order": 19,
+  "intro": "魯迅與許廣平書信集，1933年出版。維基文庫僅錄第一、二集，第三集待補。"
+ },
+ {
+  "id": "jiwaiji",
+  "title": "集外集",
+  "vol1938": 7,
+  "published": {
+   "year": 1935
+  },
+  "order": 20,
+  "intro": ""
+ },
+ {
+  "id": "jiwaijishiyi",
+  "title": "集外集拾遺",
+  "vol1938": 7,
+  "published": {
+   "year": 1938
+  },
+  "order": 21,
+  "intro": ""
+ },
+ {
+  "id": "kuaiji",
+  "title": "會稽郡故書雜集",
+  "vol1938": 8,
+  "published": {
+   "year": 1915
+  },
+  "order": 22,
+  "intro": "輯校古籍。維基文庫僅錄序及兩種，餘待補。"
+ },
+ {
+  "id": "guxiaoshuo",
+  "title": "古小說鉤沈",
+  "vol1938": 8,
+  "published": {
+   "year": 1938
+  },
+  "order": 23,
+  "intro": "輯校古籍，維基文庫已錄31種。"
+ },
+ {
+  "id": "jikang",
+  "title": "嵇康集",
+  "vol1938": 9,
+  "published": {
+   "year": 1938
+  },
+  "order": 24,
+  "intro": ""
+ },
+ {
+  "id": "xiaoshuoshilue",
+  "title": "中國小說史略",
+  "vol1938": 9,
+  "published": {
+   "year": 1925
+  },
+  "order": 25,
+  "intro": ""
+ },
+ {
+  "id": "xiaoshuojiuwen",
+  "title": "小說舊聞鈔",
+  "vol1938": 10,
+  "published": {
+   "year": 1926
+  },
+  "order": 26,
+  "intro": ""
+ },
+ {
+  "id": "tangsong",
+  "title": "唐宋傳奇集",
+  "vol1938": 10,
+  "published": {
+   "year": 1927
+  },
+  "order": 27,
+  "intro": "維基文庫未錄入，待自1938年版第十卷掃描頁補錄。"
+ },
+ {
+  "id": "hanwenxue",
+  "title": "漢文學史綱要",
+  "vol1938": 10,
+  "published": {
+   "year": 1938
+  },
+  "order": 28,
+  "intro": ""
+ },
+ {
+  "id": "buyi-jiwai",
+  "title": "集外集拾遺補編",
+  "vol1938": null,
+  "published": {
+   "year": 1952
+  },
+  "order": 29,
+  "intro": "1938年版未收，1952年許廣平編。維基文庫僅錄少數，其餘據中文馬克思主義文庫（1981年版）錄入，已刪去注釋。"
+ },
+ {
+  "id": "buyi-guji",
+  "title": "補遺・古籍序跋",
+  "vol1938": null,
+  "published": {
+   "year": 1938
+  },
+  "order": 30,
+  "intro": "1938年版未收的輯校序跋（已見於1938年版者不重複）。"
+ },
+ {
+  "id": "buyi-yiwen",
+  "title": "補遺・譯文序跋",
+  "vol1938": null,
+  "published": {
+   "year": 1938
+  },
+  "order": 31,
+  "intro": "譯本前後魯迅自撰的序、跋、小引、後記與譯者附記（譯文本身不收）。"
+ },
+ {
+  "id": "buyi-shi",
+  "title": "補遺・詩",
+  "vol1938": null,
+  "published": {
+   "year": 1938
+  },
+  "order": 32,
+  "intro": "1938年版未收的詩作（已見於《集外集》《集外集拾遺》《野草》者不重複）。"
+ },
+ {
+  "id": "buyi-qita",
+  "title": "補遺・其他",
+  "vol1938": null,
+  "published": {
+   "year": 1938
+  },
+  "order": 33,
+  "intro": "其他1938年版未收的篇目。"
+ }
+]

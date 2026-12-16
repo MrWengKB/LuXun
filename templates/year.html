@@ -48,7 +48,7 @@
   {% for g in groups %}
   <h3>{{ g.kind }}</h3>
   <ul class="work-list">
-    {% for w in g.items %}
+    {% for w in g.rows %}
     {% if w.isTranslation is defined %}
     <li id="t-{{ w.id }}"><span class="d">{{ w.listDate | md }}</span> <span class="t">《{{ w.title }}》</span>{% if w.author is defined %} <span class="c">{{ w.author }}</span>{% endif %}<span class="mark">譯</span></li>
     {% else %}

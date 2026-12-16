@@ -203,7 +203,7 @@ def main():
             items = sorted([w for w in works_by_year.get(y, []) if w["kind"] == k],
                            key=lambda w: (w["sortDate"], w.get("order", 0)))
             if items:
-                groups.append({"kind": k, "items": items})
+                groups.append({"kind": k, "rows": items})
         anchors_by_year[y] = {f"w-{w['id']}" for w in works_by_year.get(y, []) if not w.get("isTranslation")}
         notes = sorted(e.get("notes", []), key=lambda n: n.get("sort", "9999"))
         site.render("year.html", f"nianpu/{y}.html", y=ym, e=e, notes=notes, groups=groups,
@@ -211,7 +211,7 @@ def main():
                     prev=all_years[i - 1] if i else None,
                     next=all_years[i + 1] if i + 1 < len(all_years) else None,
                     all_years=all_years, diary=y in diary_years,
-                    nwork=sum(len(g["items"]) for g in groups))
+                    nwork=sum(len(g["rows"]) for g in groups))
     counts = {y: len(v) for y, v in works_by_year.items()}
     site.render("nianpu_index.html", "nianpu/index.html", all_years=all_years, counts=counts,
                 years=years_by_y)
@@ -248,6 +248,23 @@ def main():
             err(f"作品 {w['id']} 未出現在 {y} 年譜")
         if not args.check and not w["hasText"]:
             warnings.append(f"作品 {w['id']}《{w['title']}》無正文")
+
+    if not args.check:
+        ycache = {}
+        for w in works:
+            y = w["year"]
+            if y not in ycache:
+                with open(os.path.join(ROOT, f"nianpu/{y}.html"), encoding="utf-8") as f:
+                    ycache[y] = f.read()
+            if f'id="w-{w["id"]}"' not in ycache[y]:
+                err(f"{y} 年譜頁缺少作品錨點 w-{w['id']}")
+            elif w["url"] not in ycache[y].replace("../", ""):
+                err(f"{y} 年譜頁未連到作品 {w['url']}")
+            if w["hasText"]:
+                with open(os.path.join(ROOT, w["url"]), encoding="utf-8") as f:
+                    wh = f.read()
+                if f"nianpu/{y}.html#w-{w['id']}" not in wh:
+                    err(f"作品頁 {w['url']} 未連回 {y} 年譜")
 
     for wmsg in warnings[:20]:
         print("注意：", wmsg)

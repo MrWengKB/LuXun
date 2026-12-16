@@ -136,3 +136,9 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
   .year-title { font-size: 1.25rem; }
   .year-title .y { font-size: 1.9rem; }
 }
+
+/* 專名號、書名號（維基文庫 {{專}} 等模板） */
+.text .zm { text-decoration: underline; text-underline-offset: .25em; }
+.text .wv { text-decoration: underline wavy; text-underline-offset: .25em; }
+.text p { margin: .6em 0; text-indent: 2em; }
+.text h2, .text h3 { margin: 1.2em 0 .5em; }
