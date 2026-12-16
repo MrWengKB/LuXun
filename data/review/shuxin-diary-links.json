@@ -1,0 +1,870 @@
+{
+ "_說明": "《書信》集各信⇄日記配對審閱清單。auto/confirmed 建置時建立雙向連結；pending 待人工（改 confirmed 或 rejected）；none 找不到對應記載；rejected 不連。重跑 scripts/shuxin_links.py 保留人工已定項。",
+ "counts": {
+  "none": 24,
+  "pending": 1,
+  "auto": 36
+ },
+ "entries": [
+  {
+   "id": "shuxin-0001",
+   "work": "shuxin-0001",
+   "title": "致蔣抑卮",
+   "recipient": "蔣抑卮",
+   "date": "1904-10-08",
+   "confidence": "none",
+   "reason": "日記始於1912年5月",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0002",
+   "work": "shuxin-0002",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1910-08-15",
+   "confidence": "none",
+   "reason": "日記始於1912年5月",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0003",
+   "work": "shuxin-0003",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1910-11-15",
+   "confidence": "none",
+   "reason": "日記始於1912年5月",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0004",
+   "work": "shuxin-0004",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1910-12-21",
+   "confidence": "none",
+   "reason": "日記始於1912年5月",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0005",
+   "work": "shuxin-0005",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1911-01-02",
+   "confidence": "none",
+   "reason": "日記始於1912年5月",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0006",
+   "work": "shuxin-0006",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1911-02-06",
+   "confidence": "none",
+   "reason": "日記始於1912年5月",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0007",
+   "work": "shuxin-0007",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1911-03-07",
+   "confidence": "none",
+   "reason": "日記始於1912年5月",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0008",
+   "work": "shuxin-0008",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1911-04-12",
+   "confidence": "none",
+   "reason": "日記始於1912年5月",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0009",
+   "work": "shuxin-0009",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1911-04-20",
+   "confidence": "none",
+   "reason": "日記始於1912年5月",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0010",
+   "work": "shuxin-0010",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1911-07-31",
+   "confidence": "none",
+   "reason": "日記始於1912年5月",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0011",
+   "work": "shuxin-0011",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1916-12-09",
+   "confidence": "low",
+   "reason": "同日多筆，無法判定",
+   "status": "pending",
+   "diary": [
+    {
+     "date": "1916-12-09",
+     "sentence": "午後寄季巿信"
+    },
+    {
+     "date": "1916-12-09",
+     "sentence": "寄季上信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0012",
+   "work": "shuxin-0012",
+   "title": "致蔡元培",
+   "recipient": "蔡元培",
+   "date": "1917-01-25",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0013",
+   "work": "shuxin-0013",
+   "title": "致蔡元培",
+   "recipient": "蔡元培",
+   "date": "1917-03-08",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1917-03-08",
+     "sentence": "夜寄蔡先生信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0014",
+   "work": "shuxin-0014",
+   "title": "致蔡元培",
+   "recipient": "蔡元培",
+   "date": "1917-05-13",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0015",
+   "work": "shuxin-0015",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1918-01-04",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1918-01-05",
+     "sentence": "寄季巿信並講義一卷"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0016",
+   "work": "shuxin-0016",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1918-03-10",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0017",
+   "work": "shuxin-0017",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1918-05-29",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1918-05-29",
+     "sentence": "得許季巿信，廿三日發，午後復之"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0018",
+   "work": "shuxin-0018",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1918-06-19",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1918-06-19",
+     "sentence": "午後寄季巿信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0019",
+   "work": "shuxin-0019",
+   "title": "致錢玄同",
+   "recipient": "錢玄同",
+   "date": "1918-07-05",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1918-07-05",
+     "sentence": "下午得錢玄同信，夜復之"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0020",
+   "work": "shuxin-0020",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1918-08-20",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1918-08-21",
+     "sentence": "寄季黻信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0021",
+   "work": "shuxin-0021",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1919-01-16",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1919-01-16",
+     "sentence": "寄許季巿信並《新潮》一冊"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0022",
+   "work": "shuxin-0022",
+   "title": "致錢玄同",
+   "recipient": "錢玄同",
+   "date": "1919-01-30",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1919-01-30",
+     "sentence": "寄錢玄同信片"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0023",
+   "work": "shuxin-0023",
+   "title": "致錢玄同",
+   "recipient": "錢玄同",
+   "date": "1919-02-16",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1919-02-16",
+     "sentence": "上午寄錢玄同信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0024",
+   "work": "shuxin-0024",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1919-04-19",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 2 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1919-04-21",
+     "sentence": "午後寄二弟及二弟婦信於東京"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0025",
+   "work": "shuxin-0025",
+   "title": "致錢玄同",
+   "recipient": "錢玄同",
+   "date": "1919-04-28",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1919-04-28",
+     "sentence": "寄錢玄同信並稿一篇"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0026",
+   "work": "shuxin-0026",
+   "title": "致錢玄同",
+   "recipient": "錢玄同",
+   "date": "1919-04-30",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1919-04-30",
+     "sentence": "得錢玄同信，晚復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0027",
+   "work": "shuxin-0027",
+   "title": "致錢玄同",
+   "recipient": "錢玄同",
+   "date": "1919-07-04",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1919-07-05",
+     "sentence": "上午寄錢玄同信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0028",
+   "work": "shuxin-0028",
+   "title": "致錢玄同",
+   "recipient": "錢玄同",
+   "date": "1919-08-07",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1919-08-07",
+     "sentence": "寄錢玄同信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0029",
+   "work": "shuxin-0029",
+   "title": "致錢玄同",
+   "recipient": "錢玄同",
+   "date": "1919-08-13",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1919-08-13",
+     "sentence": "上午得錢玄同信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0030",
+   "work": "shuxin-0030",
+   "title": "致宋崇義",
+   "recipient": "宋崇義",
+   "date": "1920-05-04",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0031",
+   "work": "shuxin-0031",
+   "title": "致胡適",
+   "recipient": "胡適",
+   "date": "1921-01-03",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-01-03",
+     "sentence": "午後得胡適之信，即復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0032",
+   "work": "shuxin-0032",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-06-30",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-06-30",
+     "sentence": "午後寄二弟信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0033",
+   "work": "shuxin-0033",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-07-13",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-07-13",
+     "sentence": "下午得二弟信，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0034",
+   "work": "shuxin-0034",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-07-16",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-07-17",
+     "sentence": "晨寄二弟信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0035",
+   "work": "shuxin-0035",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-07-27",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0036",
+   "work": "shuxin-0036",
+   "title": "致宮竹心",
+   "recipient": "宮竹心",
+   "date": "1921-07-29",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-07-30",
+     "sentence": "午代二弟寄宮竹心信並《歐洲文學史》、《或外小說集》各一冊"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0037",
+   "work": "shuxin-0037",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-07-31",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-07-31",
+     "sentence": "得二弟信，下午復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0038",
+   "work": "shuxin-0038",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-08-06",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-08-07",
+     "sentence": "晨寄二弟信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0039",
+   "work": "shuxin-0039",
+   "title": "致宮竹心",
+   "recipient": "宮竹心",
+   "date": "1921-08-16",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-08-17",
+     "sentence": "寄宮竹心信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0040",
+   "work": "shuxin-0040",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-08-17",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-08-18",
+     "sentence": "晨寄二弟信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0041",
+   "work": "shuxin-0041",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-08-25",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0042",
+   "work": "shuxin-0042",
+   "title": "致宮竹心",
+   "recipient": "宮竹心",
+   "date": "1921-08-26",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0043",
+   "work": "shuxin-0043",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-08-29",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-08-29",
+     "sentence": "晚三弟回自西山，得二弟信並稿一篇，說目一枚，夜復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0044",
+   "work": "shuxin-0044",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-08-30",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-08-31",
+     "sentence": "寄二弟信，下午得復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0045",
+   "work": "shuxin-0045",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-09-03",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0046",
+   "work": "shuxin-0046",
+   "title": "致周作人（1）",
+   "recipient": "周作人",
+   "date": "1921-09-04",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0047",
+   "work": "shuxin-0047",
+   "title": "致周作人（2）",
+   "recipient": "周作人",
+   "date": "1921-09-04",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0048",
+   "work": "shuxin-0048",
+   "title": "致宮竹心",
+   "recipient": "宮竹心",
+   "date": "1921-09-05",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-09-06",
+     "sentence": "寄宮竹心信並《說報》八號一冊"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0049",
+   "work": "shuxin-0049",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-09-05",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0050",
+   "work": "shuxin-0050",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-09-08",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-09-09",
+     "sentence": "上午寄二弟信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0051",
+   "work": "shuxin-0051",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-09-11",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-09-12",
+     "sentence": "上午寄二弟信，晚得復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0052",
+   "work": "shuxin-0052",
+   "title": "致周作人",
+   "recipient": "周作人",
+   "date": "1921-09-17",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-09-17",
+     "sentence": "寄二弟信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0053",
+   "work": "shuxin-0053",
+   "title": "致宮竹心",
+   "recipient": "宮竹心",
+   "date": "1921-10-15",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1921-10-15",
+     "sentence": "午前寄宮竹心信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0054",
+   "work": "shuxin-0054",
+   "title": "致宮竹心",
+   "recipient": "宮竹心",
+   "date": "1922-01-04",
+   "confidence": "none",
+   "reason": "日記無相應記載",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0055",
+   "work": "shuxin-0055",
+   "title": "致宮竹心",
+   "recipient": "宮竹心",
+   "date": "1922-02-16",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1922-02-16",
+     "sentence": "寄宮竹心信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0056",
+   "work": "shuxin-0056",
+   "title": "致胡適",
+   "recipient": "胡適",
+   "date": "1922-08-14",
+   "confidence": "none",
+   "reason": "日記該日缺（未錄入或原稿佚）",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0057",
+   "work": "shuxin-0057",
+   "title": "致胡適",
+   "recipient": "胡適",
+   "date": "1922-08-21",
+   "confidence": "none",
+   "reason": "日記該日缺（未錄入或原稿佚）",
+   "status": "none",
+   "diary": []
+  },
+  {
+   "id": "shuxin-0058",
+   "work": "shuxin-0058",
+   "title": "致蔡元培",
+   "recipient": "蔡元培",
+   "date": "1923-01-08",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1923-01-09",
+     "sentence": "寄蔡先生信，附拓片三枚"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0059",
+   "work": "shuxin-0059",
+   "title": "致孫伏園",
+   "recipient": "孫伏園",
+   "date": "1923-06-12",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1923-06-12",
+     "sentence": "晚寄伏園信"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0060",
+   "work": "shuxin-0060",
+   "title": "致孫伏園",
+   "recipient": "孫伏園",
+   "date": "1923-10-24",
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1923-10-24",
+     "sentence": "上午得孫伏園信，午後復"
+    }
+   ]
+  },
+  {
+   "id": "shuxin-0061",
+   "work": "shuxin-0061",
+   "title": "致許壽裳",
+   "recipient": "許壽裳",
+   "date": "1923-12-10",
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1923-12-11",
+     "sentence": "下午寄季巿信並講義一帖"
+    }
+   ]
+  }
+ ]
+}
