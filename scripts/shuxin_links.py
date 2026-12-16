@@ -106,10 +106,10 @@ def sentence_matches(s, name):
             before = s[:m.start()]
             if "得" in before[-4:]:
                 # 「得某信……復」：收到來信後回覆
-                return "復" in s and not re.search(r"[寄致託]", before[-6:])
-            if re.search(r"[寄致託]", before[-6:]) or re.match(r"[寄致託]", s):
+                return "復" in s and not re.search(r"[寄復致託]", before[-6:])
+            if re.search(r"[寄復致託]", before[-6:]) or re.match(r"[寄復致託]", s):
                 return True
-            if re.search(r"[寄致託]", before):
+            if re.search(r"[寄復致託]", before):
                 return True
     return False
 

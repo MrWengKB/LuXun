@@ -79,4 +79,5 @@ python3 scripts/diary_links.py    # 日記篇名連結清單；只在日記或�
 - 只取信件正文：`scripts/ingest/shuxin_parse.py`（解析已抓取頁面，刪注釋段與注號〔n〕）→ `shuxin_import.py <起年> <迄年>`（OpenCC s2t 轉繁，寫入 `data/texts/shuxin/`、`works.json`；可分年份重跑）。抓取時每秒一頁。
 - 繫年：以信末日期（1912 年前原署夏曆，1981 年版已折公曆）逐封繫年；同日數封依 1981 年版次序加（1）（2）。
 - **信 ⇄ 日記**：`scripts/shuxin_links.py` 依日記「寄／復某某信」配對，結果在 `data/review/shuxin-diary-links.json`（auto／confirmed 建置時雙向連結；pending 待人工；none 無對應記載）。日記括號序號一律保留，只有「成功連結且序號在其系列中遞增合理」者才去掉，原文存入該日的 `raw` 欄位可還原（`shuxin_links.py --serials`）。
-- 《兩地書》第三集（第一一四至一三五信，共 22 信）原為整篇 OCR 初稿；已改用虛閣網原書正文（`scripts/ingest/liangdishu3.py`），逐信分節並繫日，配對寫入 `data/review/letter-diary-links.json`（人工核對五封）。維基文庫的第二集只到第四七信（站內正文截斷），第四八至一一三信尚待補。
+- 《兩地書》第三集（第一一四至一三五信，共 22 信）原為整篇 OCR 初稿；已改用虛閣網原書正文（`scripts/ingest/liangdishu3.py`），逐信分節並繫日，配對寫入 `data/review/letter-diary-links.json`（人工核對五封）。《兩地書》第一至一一三信（集一 1–35、集二 36–113）也已據同一來源補齊，全書第一至一三五信逐信分節，日期與信號對照原書（`data/review/liangdishu-letters.json`，`scripts/ingest/liangdishu_all.py` 產生）。
+- 日記已全部錄入（1912–1936）後，`shuxin_links.py` 重跑涵蓋 1934–1936 年的書信；仍無配對者（`none`）多因日記未記該信（或記法不同），可在 `data/review/shuxin-diary-links.json` 人工補 `confirmed`。

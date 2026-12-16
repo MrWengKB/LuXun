@@ -20,6 +20,7 @@ class T(unittest.TestCase):
         self.assertTrue(sl.sentence_matches("午後得胡適之信，即復", "胡適"))
         self.assertTrue(sl.sentence_matches("上午寄二弟信（九）", "周作人"))
         self.assertFalse(sl.sentence_matches("午代二弟寄宮竹心信", "周作人"))
+        self.assertTrue(sl.sentence_matches("下午復徐懋庸信", "徐懋庸"))
         self.assertFalse(sl.sentence_matches("得二弟信", "周作人"))
         self.assertFalse(sl.sentence_matches("上午得靜農及霽野信，十七日發，下午又得霽野信，十四日發", "李霽野"))
 
