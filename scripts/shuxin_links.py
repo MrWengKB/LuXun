@@ -44,6 +44,10 @@ ALIASES = {
     "台靜農": ["靜農", "臺靜農"],
     "鄭振鐸": ["西諦"],
     "增田涉": ["增田"],
+    "章廷謙": ["矛塵", "川島"],
+    "李霽野": ["季野"],
+    "韋叢蕪": ["叢蕪"],
+    "錢君匋": ["君匋"],
 }
 NUM = {c: i for i, c in enumerate("〇一二三四五六七八九")}
 
@@ -64,10 +68,14 @@ def serial_value(t):
 
 
 def aliases(name):
-    al = {name}
-    if len(name) == 3:
-        al.add(name[1:])
-    al.update(ALIASES.get(name, []))
+    al = set()
+    for part in re.split(r"[、，和及]", name):          # 「臺靜農、李霽野」
+        if not part:
+            continue
+        al.add(part)
+        if len(part) == 3:
+            al.add(part[1:])
+        al.update(ALIASES.get(part, []))
     return sorted(al, key=len, reverse=True)
 
 
@@ -125,7 +133,11 @@ def generate():
                 old[e["id"]] = e
     used = set()
     entries = []
-    for w in shuxin_works():
+    ws = shuxin_works()
+    sameday = {}
+    for w in ws:
+        sameday.setdefault((w["recipient"], w["written"]["date"]), []).append(w["id"])
+    for w in ws:
         date = w["written"]["date"]
         who = w["recipient"]
         lid = w["id"]
@@ -154,7 +166,13 @@ def generate():
         else:
             off, d, cands = found
             diary = [{"date": d, "sentence": s} for s in cands]
-            if len(cands) == 1:
+            sib = sameday[(who, date)]
+            if len(sib) > 1 and len(cands) == len(sib):
+                one = cands[sib.index(lid)]
+                e.update(confidence="medium", reason="同日數信，依序對應日記各句",
+                         status="auto", diary=[{"date": d, "sentence": one}])
+                used.add((d, one, who))
+            elif len(cands) == 1:
                 conf = "high" if off == 0 else "medium"
                 e.update(confidence=conf, reason="同日記載" if off == 0 else f"日記記於信末日期後 {off} 天",
                          status="auto", diary=diary)

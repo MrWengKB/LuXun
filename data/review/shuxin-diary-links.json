@@ -1,9 +1,9 @@
 {
  "_說明": "《書信》集各信⇄日記配對審閱清單。auto/confirmed 建置時建立雙向連結；pending 待人工（改 confirmed 或 rejected）；none 找不到對應記載；rejected 不連。重跑 scripts/shuxin_links.py 保留人工已定項。",
  "counts": {
-  "none": 186,
+  "none": 132,
   "pending": 2,
-  "auto": 153
+  "auto": 207
  },
  "entries": [
   {
@@ -1174,10 +1174,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1925-06-22",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1925-06-22",
+     "sentence": "寄章矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0084",
@@ -1328,10 +1333,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1926-02-23",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-02-24",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0094",
@@ -1474,10 +1484,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1926-07-09",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-07-09",
+     "sentence": "晚得矛塵信，即復"
+    }
+   ]
   },
   {
    "id": "shuxin-0105",
@@ -1501,10 +1516,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1926-07-14",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-07-14",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0107",
@@ -1528,10 +1548,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1926-07-27",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-07-27",
+     "sentence": "下午寄矛塵信並還書"
+    }
+   ]
   },
   {
    "id": "shuxin-0109",
@@ -1550,10 +1575,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1926-07-30",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-07-30",
+     "sentence": "得矛塵信，下午復"
+    }
+   ]
   },
   {
    "id": "shuxin-0111",
@@ -1658,10 +1688,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1926-10-03",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-04",
+     "sentence": "上午寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0119",
@@ -1669,10 +1704,15 @@
    "title": "致韋素園、韋叢蕪、李霽野",
    "recipient": "韋素園、韋叢蕪、李霽野",
    "date": "1926-10-04",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-04",
+     "sentence": "寄素園、叢蕪、霽野信"
+    }
+   ]
   },
   {
    "id": "shuxin-0120",
@@ -1712,10 +1752,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1926-10-10",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-11",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0123",
@@ -1750,10 +1795,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1926-10-23",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-10-24",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0126",
@@ -1854,10 +1904,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1926-11-16",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-17",
+     "sentence": "上午寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0135",
@@ -1887,10 +1942,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1926-11-21",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-11-22",
+     "sentence": "上午寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0138",
@@ -1936,10 +1996,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1926-11-30",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1926-12-01",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0142",
@@ -2147,10 +2212,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-02-25",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-02-26",
+     "sentence": "上午寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0157",
@@ -2276,10 +2346,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-05-15",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-05-15",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0166",
@@ -2287,10 +2362,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-05-30",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-05-30",
+     "sentence": "午後寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0167",
@@ -2298,10 +2378,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-06-12",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-06-12",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0168",
@@ -2309,10 +2394,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-06-23",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-06-23",
+     "sentence": "晚寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0169",
@@ -2352,10 +2442,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-07-07",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-07-08",
+     "sentence": "上午寄矛塵信並《遊仙窟》序一篇，又本文一卷"
+    }
+   ]
   },
   {
    "id": "shuxin-0172",
@@ -2363,10 +2458,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-07-17",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-07-17",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0173",
@@ -2401,10 +2501,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-07-31",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-07-31",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0176",
@@ -2428,10 +2533,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-08-08",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-08-08",
+     "sentence": "下午得矛塵信，七月卅日發，晚復"
+    }
+   ]
   },
   {
    "id": "shuxin-0178",
@@ -2439,10 +2549,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-08-17",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-08-17",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0179",
@@ -2461,10 +2576,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-09-19",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-09-20",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0181",
@@ -2472,10 +2592,15 @@
    "title": "致臺靜農、李霽野",
    "recipient": "臺靜農、李霽野",
    "date": "1927-09-22",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-09-23",
+     "sentence": "寄靜農、霽野信並《夜記》一篇，照相四枚"
+    }
+   ]
   },
   {
    "id": "shuxin-0182",
@@ -2505,10 +2630,15 @@
    "title": "致臺靜農、李霽野",
    "recipient": "臺靜農、李霽野",
    "date": "1927-10-04",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-10-05",
+     "sentence": "上午寄靜農、霽野信"
+    }
+   ]
   },
   {
    "id": "shuxin-0185",
@@ -2607,10 +2737,15 @@
    "title": "致李霽野",
    "recipient": "李霽野",
    "date": "1927-11-03",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-11-03",
+     "sentence": "寄季野信並稿一篇"
+    }
+   ]
   },
   {
    "id": "shuxin-0192",
@@ -2618,10 +2753,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-11-07",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-11-08",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0193",
@@ -2780,10 +2920,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1927-12-26",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1927-12-26",
+     "sentence": "得矛塵信並稿，二十五日發，下午復"
+    }
+   ]
   },
   {
    "id": "shuxin-0205",
@@ -2882,10 +3027,15 @@
    "title": "致章廷謙（1）",
    "recipient": "章廷謙",
    "date": "1928-03-06",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "同日數信，依序對應日記各句",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-03-07",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0212",
@@ -2893,10 +3043,15 @@
    "title": "致章廷謙（2）",
    "recipient": "章廷謙",
    "date": "1928-03-06",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-03-07",
+     "sentence": "夜寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0213",
@@ -2920,10 +3075,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-03-14",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 2 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-03-16",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0215",
@@ -2931,10 +3091,15 @@
    "title": "致李霽野",
    "recipient": "李霽野",
    "date": "1928-03-16",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 2 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-03-18",
+     "sentence": "上午寄季野信"
+    }
+   ]
   },
   {
    "id": "shuxin-0216",
@@ -2980,10 +3145,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-05-04",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-05-05",
+     "sentence": "上午寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0220",
@@ -3002,10 +3172,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-05-30",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-05-30",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0222",
@@ -3051,10 +3226,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-07-18",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-07-18",
+     "sentence": "寄矛塵信並《小約翰》二本"
+    }
+   ]
   },
   {
    "id": "shuxin-0226",
@@ -3084,10 +3264,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-08-02",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-08-03",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0229",
@@ -3095,10 +3280,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-08-15",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-08-15",
+     "sentence": "上午得矛塵信，晚復"
+    }
+   ]
   },
   {
    "id": "shuxin-0230",
@@ -3106,10 +3296,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-08-19",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-08-20",
+     "sentence": "午後寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0231",
@@ -3117,10 +3312,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-09-19",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-09-19",
+     "sentence": "夜寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0232",
@@ -3128,10 +3328,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-10-12",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-10-12",
+     "sentence": "上午寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0233",
@@ -3139,10 +3344,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-10-18",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-10-19",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0234",
@@ -3183,10 +3393,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-11-07",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-11-07",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0238",
@@ -3194,10 +3409,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-11-28",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-11-29",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0239",
@@ -3205,10 +3425,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1928-12-27",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1928-12-28",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0240",
@@ -3243,10 +3468,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1929-01-06",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-01-07",
+     "sentence": "上午寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0243",
@@ -3287,10 +3517,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1929-03-09",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-03-09",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0247",
@@ -3298,10 +3533,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1929-03-15",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-03-16",
+     "sentence": "午後寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0248",
@@ -3497,10 +3737,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1929-06-25",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-06-25",
+     "sentence": "得矛塵信，午後復"
+    }
+   ]
   },
   {
    "id": "shuxin-0262",
@@ -3556,10 +3801,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1929-07-21",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 1 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-07-22",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0266",
@@ -3610,10 +3860,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1929-08-17",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-08-17",
+     "sentence": "寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0270",
@@ -3734,10 +3989,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1929-10-26",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "medium",
+   "reason": "日記記於信末日期後 2 天",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1929-10-28",
+     "sentence": "上午寄矛塵信"
+    }
+   ]
   },
   {
    "id": "shuxin-0279",
@@ -3934,10 +4194,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1930-02-22",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1930-02-22",
+     "sentence": "上午得矛塵信，下午復"
+    }
+   ]
   },
   {
    "id": "shuxin-0294",
@@ -4043,10 +4308,15 @@
    "title": "致章廷謙",
    "recipient": "章廷謙",
    "date": "1930-05-24",
-   "confidence": "none",
-   "reason": "日記無相應記載",
-   "status": "none",
-   "diary": []
+   "confidence": "high",
+   "reason": "同日記載",
+   "status": "auto",
+   "diary": [
+    {
+     "date": "1930-05-24",
+     "sentence": "上午得矛塵信，下午復"
+    }
+   ]
   },
   {
    "id": "shuxin-0303",
