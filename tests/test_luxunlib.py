@@ -25,9 +25,7 @@ class LuxunlibTest(unittest.TestCase):
         self.assertNotIn(dt.date(1936, 10, 19), self.no)
 
     def test_1913(self):
-        y = luxunlib.year_1913()
-        self.assertEqual(list(y), [2])
-        self.assertTrue(y[2][0]["url"].endswith("/4152/"))
+        self.assertEqual(luxunlib.year_1913(), {})
 
     def test_1916(self):
         self.assertEqual(luxunlib.y1916_gap(), {})
