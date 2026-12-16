@@ -264,3 +264,5 @@ a.pn { text-decoration-style: dotted; text-decoration-color: #777; }
 .timeline a.open { background: var(--paper-2); outline: 1px solid var(--red); }
 .timeline .tl-months a { border: 0; padding: .2rem .4rem; text-decoration: underline; text-underline-offset: .2em; }
 .timeline .tl-months { margin: .3rem 0 .5rem; }
+.diary-years a.open { background: var(--paper-2); border-color: var(--red); }
+.ym-panel { margin: .8rem 0 1rem; }

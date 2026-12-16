@@ -76,3 +76,15 @@ document.addEventListener('click', function (e) {
   document.querySelectorAll('.timeline a[data-tlm]').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); x.classList.remove('open'); });
   if (open) { cur.removeAttribute('hidden'); a.setAttribute('aria-expanded', 'true'); a.classList.add('open'); }
 });
+
+// 日記首頁：點年份在年份列表下方展開該年十二個月（不換頁）；年頁由展開列內連結進入
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('.diary-years a[data-ym]');
+  if (!a) return;
+  e.preventDefault();
+  var cur = document.getElementById('ym-' + a.getAttribute('data-ym'));
+  var open = cur.hasAttribute('hidden');
+  document.querySelectorAll('.ym-panel').forEach(function (x) { x.setAttribute('hidden', ''); });
+  document.querySelectorAll('.diary-years a[data-ym]').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); x.classList.remove('open'); });
+  if (open) { cur.removeAttribute('hidden'); a.setAttribute('aria-expanded', 'true'); a.classList.add('open'); }
+});

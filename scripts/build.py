@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import glob
 import html
+import hashlib
 import json
 import os
 import re
@@ -173,7 +174,7 @@ class Site:
                                trim_blocks=True, lstrip_blocks=True)
         self.env.filters["date"] = fmt_date
         self.env.filters["md"] = fmt_md
-        self.env.globals.update(SITE_TITLE=SITE_TITLE, GA_ID=GA_ID, BASIS_MARK=BASIS_MARK,
+        self.env.globals.update(MAINJS_V=hashlib.md5(open(os.path.join(ROOT, "js", "main.js"), "rb").read()).hexdigest()[:8], SITE_TITLE=SITE_TITLE, GA_ID=GA_ID, BASIS_MARK=BASIS_MARK,
                                 BASIS_NAME=BASIS_NAME, script_label=script_label, SCRIPT_LABEL=SCRIPT_LABEL, FIRST=lxcal.FIRST_YEAR, LAST=lxcal.LAST_YEAR)
         self.written: list[str] = []
         self.chars: set[str] = set()
@@ -384,9 +385,8 @@ def main():
                     next=all_years[i + 1] if i + 1 < len(all_years) else None,
                     all_years=all_years, diary=y in diary_years, diary_n=len(diary[y]["days"]) if y in diary_years else 0)
     counts = {y: len(v) for y, v in works_by_year.items()}
-    dmonths = {y: {m: sum(1 for d in diary[y]["days"] if int(d["date"][5:7]) == m) for m in range(1, 13)} for y in diary_years}
     site.render("nianpu_index.html", "nianpu/index.html", all_years=all_years, counts=counts,
-                years=years_by_y, diary_years=diary_years, dmonths=dmonths)
+                years=years_by_y)
 
     # 全集
     for c in collections:
@@ -502,6 +502,7 @@ def main():
             json.dump({"_說明": "日記中未能連到本站書信、而於渲染時去掉的信件括號編號（原文 data/diary 不變）；removed 為被去掉的括號，text 為該日原文。",
                        "count": sum(len(x["removed"]) for x in serial_left), "days": serial_left}, f, ensure_ascii=False, indent=1)
     site.render("diary_index.html", "diary/index.html", diary_years=diary_years,
+                dmonths={y: {m: sum(1 for d in diary[y]["days"] if int(d["date"][5:7]) == m and not d.get("nodiary")) for m in range(1, 13)} for y in diary_years},
                 dcounts={y: sum(1 for d in diary[y]["days"] if not d.get("nodiary")) for y in diary_years}, dmeta={y: diary[y].get("meta", {}) for y in diary_years},
                 scanning=SCANNING, lib_url=LUXUNLIB_DIARY)
 
