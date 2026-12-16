@@ -21,7 +21,7 @@ class LuxunlibTest(unittest.TestCase):
         self.assertNotIn(dt.date(1932, 1, 31), self.no)
         for d in range(6, 31):
             self.assertNotIn(dt.date(1936, 6, d), self.no)
-        self.assertIn(dt.date(1936, 10, 18), self.no)
+        self.assertIn(dt.date(1936, 10, 13), self.no)
         self.assertNotIn(dt.date(1936, 10, 19), self.no)
 
     def test_1913(self):
@@ -38,9 +38,10 @@ class LuxunlibTest(unittest.TestCase):
 
     def test_1922(self):
         y = luxunlib.y1922()
-        self.assertEqual(sum(len(v) for v in y.values()), 18)
+        self.assertEqual(sum(len(v) for v in y.values()), 13)
         self.assertNotIn(6, y)
-        self.assertTrue(1 not in y)
+        self.assertNotIn(1, y)
+        self.assertNotIn(2, y)
         self.assertTrue(y[8][-1]["url"].endswith("/8903/"))
         self.assertNotIn(9, y)
 

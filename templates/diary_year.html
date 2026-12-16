@@ -14,7 +14,7 @@
 {% endif %}
 {% if meta.note is defined and not scanning %}<p class="draft-note">{{ meta.note }}</p>{% endif %}
 {% if months and ext_months and y == 1922 %}
-<p class="source">魯迅圖書館所存 1922 年日記條目零星（外部網站，新分頁開啟）；正文已錄入的斷片不再列連結；目前列有 2 至 8 月（6 月無）尚未錄入正文者：{% for m, ds in ext_months.items() %}<br>{{ m }}月：{% for d in ds %}<a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.day }}日 ↗</a>{% if not loop.last %}、{% endif %}{% endfor %}{% endfor %}</p>
+<p class="source">魯迅圖書館所存 1922 年日記條目零星（外部網站，新分頁開啟）；正文已錄入的斷片不再列連結；目前列有 3 至 8 月（6 月無）尚未錄入正文者：{% for m, ds in ext_months.items() %}<br>{{ m }}月：{% for d in ds %}<a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.day }}日 ↗</a>{% if not loop.last %}、{% endif %}{% endfor %}{% endfor %}</p>
 {% elif months and ext_months %}
 <p class="source">4 月 13 日至 30 日缺漏，逐日外部連結（魯迅圖書館，新分頁開啟）：{% for d in ext_months[4] %}<a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.day }}日 ↗</a>{% if not loop.last %}、{% endif %}{% endfor %}</p>
 {% endif %}
