@@ -91,3 +91,9 @@ python3 scripts/diary_links.py    # 日記篇名連結清單；只在日記或�
 - 人物頁 `people/<id>.html`：生卒（有把握者才寫）、與魯迅關係、日記出現次數與逐年分布、首末次日期、相關日記（連當日錨點）、書信（《書信》集收信人對應；許廣平另連《兩地書》）、年譜提及（許譜附句，蔡譜只連不引）。`people/index.html` 分親人與朋友。不寫無來源的傳記；寫不出的留空。
 - 日記正文中，只為明確無歧義的別名加連結（`peoplelib.NOLINK` 與「待查」人物不連）。待確認清單見 `data/review/people.json`。
 - 搜尋新增「人物」區（Pagefind `people/`）。
+## 階段七：虛閣網補篇
+
+- 來源：[虛閣網魯迅文集](https://www.xuges.com/xdmj/luxun/)（1981 年版正文，簡體、帶注釋）。`scripts/ingest/xuges.py` 抓取（每秒不超過一次，快取於 /tmp/xg，被擋或限流即停）；`xg_lib.py` 簡轉繁（OpenCC s2t，另保護「于」「云」「余」「范」並修正一簡多繁的已知誤轉；標點改「」）、日期抽取、寫入 `works.json`／`data/texts`；`xg_review.py` 列出高風險字上下文供人工核對；`xg_fix.py` 對已補各篇套用誤轉修正表。
+- 批次（皆可重跑）：`xg_b1_xsjw.py`《小說舊聞鈔》、`xg_b2_ywx.py`《譯文序跋集》、`xg_b3_misc.py` 補編／集外集通信與《奔流》編校後記／花邊文學／《範子計然》序、`xg_b4_ocr.py` 以站上正文替換《唐宋傳奇集》《古小說鉤沈》OCR 初稿、`xg_b5_fix.py` 其餘殘字篇目。
+- 只取正文，刪去「【注釋】」以下與注號；篇目頁「底本」註明「虛閣網（1981 年版正文）」。繫年依文末署、注釋所記首次發表日期，無者標「估」。
+- 站上篇名與本庫不同者、集歸屬不同者，整理為建議清單於 `data/review/xuges-supplement.json`，未自行搬動。

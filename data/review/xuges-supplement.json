@@ -1,0 +1,913 @@
+{
+ "說明": "虛閣網補篇後的剩餘事項。未自行搬動任何篇目。",
+ "剩餘缺口": [
+  "《會稽郡故書雜集》七種正文（kuaiji-003–009）仍為 OCR 初稿，站上只有各書序，無正文",
+  "《兩地書》第三集、〈無禮與非禮〉、〈現代電影與有產階級〉未處理（書信另案／待決定）",
+  "《死魂靈》（buyi-yiwen-025）本庫僅目次，站上無對應全文（兩篇附記已另收）",
+  "範子計然序寫作時間未詳，繫 1914（估）"
+ ],
+ "建議清單_篇名或集歸屬不同": [
+  {
+   "type": "命名/異體",
+   "site_section": "yc",
+   "site": "復仇／復仇(其二)",
+   "ours": "ours 復讎／復讎（其二）"
+  },
+  {
+   "type": "命名",
+   "site_section": "yc",
+   "site": "風箏說",
+   "ours": "ours 風箏"
+  },
+  {
+   "type": "命名/異體",
+   "site_section": "jwj",
+   "site": "《癡花鬘》題記",
+   "ours": "ours 《癡華鬘》題記"
+  },
+  {
+   "type": "命名",
+   "site_section": "jwjsy",
+   "site": "秋夜有感",
+   "ours": "ours 秋夜偶成（同詩，詩題不同）"
+  },
+  {
+   "type": "副題",
+   "site_section": "jwjsy",
+   "site": "啓事(關於鐵塔強姦案)",
+   "ours": "ours 啟事"
+  },
+  {
+   "type": "副題",
+   "site_section": "jwjsy",
+   "site": "偶成(文章如土欲何之)",
+   "ours": "ours 偶成"
+  },
+  {
+   "type": "命名",
+   "site_section": "jwjsybb",
+   "site": "魯迅自傳",
+   "ours": "ours 自傳（buyi-jiwai-089；fulu-001 亦有自傳，兩處重複）"
+  },
+  {
+   "type": "異體",
+   "site_section": "jwjsybb",
+   "site": "《□肱墓誌》考",
+   "ours": "ours 《A肱墓誌》考"
+  },
+  {
+   "type": "命名",
+   "site_section": "qjt2",
+   "site": "非有復譯不可",
+   "ours": "ours 非有複譯不可"
+  },
+  {
+   "type": "異體",
+   "site_section": "qjt",
+   "site": "拿破崙與隋那",
+   "ours": "ours 拿破侖與隋那"
+  },
+  {
+   "type": "系列拆分",
+   "site_section": "qjt2",
+   "site": "“題未定”草（二）（三）（七）（八）（九）",
+   "ours": "ours 合併為（一至三）（五）（六至九），站上逐篇分列"
+  },
+  {
+   "type": "系列拆分",
+   "site_section": "xsbq",
+   "site": "中國小說的歷史的變遷（前言＋六講，共7頁段）",
+   "ours": "ours 為單篇 xiaoshuoshilue-032，站上分7篇獨立目錄"
+  },
+  {
+   "type": "系列拆分",
+   "site_section": "jwj",
+   "site": "通信等復函、來信",
+   "ours": "站上「通信（復黴江）」等為覆函，ours 把來信列為「備考」"
+  },
+  {
+   "type": "系列拆分",
+   "site_section": "gxs",
+   "site": "郭子(1)、俗說(1)、小說(1)、漢武帝故事(1)",
+   "ours": "站上按卷分頁，ours 每書一篇，無實質差異"
+  },
+  {
+   "type": "站上筆誤",
+   "site_section": "gxs",
+   "site": "詳異記",
+   "ours": "ours 祥異記（站上疑誤）"
+  },
+  {
+   "type": "命名",
+   "site_section": "gxs",
+   "site": "陸氏異林",
+   "ours": "ours 異林"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "yc",
+   "site": "《野草》英文譯本序",
+   "ours": "ours 置於 erxin（二心集）"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "yc",
+   "site": "《野草》題辭",
+   "ours": "ours 置於 buyi-qita"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "jwjsybb",
+   "site": "《蕭伯納在上海》",
+   "ours": "ours 為 nanqiang「《蕭伯納在上海》序」"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "jwjsybb",
+   "site": "《俄羅斯的童話》",
+   "ours": "ours 屬 buyi-yiwen「俄羅斯的童話」"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "jwjsybb",
+   "site": "詩詞：別諸弟三首、蓮蓬人、庚子送竈即事、祭書神文、惜花四律",
+   "ours": "ours 置於 buyi-shi（補遺・詩）"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "sj",
+   "site": "魯迅詩集46首（站上獨立「魯迅詩集」）",
+   "ours": "ours 散於 jiwaiji／jiwaijishiyi／nanqiang／buyi-shi，題名多為首句，無實質缺漏"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "gjxb",
+   "site": "謝承等7種《會稽》序、《古小說鉤沉》序、《嵇康集》序跋考5篇、《小說舊聞鈔》序言、《唐宋傳奇集》序例／稗邊小綴",
+   "ours": "ours 分置於 kuaiji、guxiaoshuo、jikang、xiaoshuojiuwen、buyi-guji，皆已有"
+  },
+  {
+   "type": "集歸屬",
+   "site_section": "tcq",
+   "site": "序例、稗邊小綴",
+   "ours": "ours 置 buyi-guji-016/015"
+  },
+  {
+   "type": "編次",
+   "site_section": "jwjsy/jwj",
+   "site": "雙重：站上集外集拾遺含 1981 版調整後的篇序",
+   "ours": "ours 依1938年版，序有別，不影響篇目"
+  }
+ ],
+ "站上有而本庫名稱未對上（多為篇名寫法、系列合併或備考，待人工判斷）": [
+  {
+   "sec": "nahan",
+   "file": "00.htm",
+   "title": "自序",
+   "chars": 2864
+  },
+  {
+   "sec": "yc",
+   "file": "06.htm",
+   "title": "复仇",
+   "chars": 641
+  },
+  {
+   "sec": "yc",
+   "file": "07.htm",
+   "title": "复仇(其二)",
+   "chars": 643
+  },
+  {
+   "sec": "yc",
+   "file": "10.htm",
+   "title": "风筝说",
+   "chars": 1280
+  },
+  {
+   "sec": "yc",
+   "file": "21.htm",
+   "title": "聪明人和傻子和奴才",
+   "chars": 863
+  },
+  {
+   "sec": "eyj",
+   "file": "00.htm",
+   "title": "题辞",
+   "chars": 175
+  },
+  {
+   "sec": "eyj",
+   "file": "41.htm",
+   "title": "附录：大衍发微",
+   "chars": 2841
+  },
+  {
+   "sec": "exj",
+   "file": "21.htm",
+   "title": "沉滓的泛起",
+   "chars": 1386
+  },
+  {
+   "sec": "exj",
+   "file": "36.htm",
+   "title": "关于小说题材的通信",
+   "chars": 1669
+  },
+  {
+   "sec": "fen",
+   "file": "22.htm",
+   "title": "我们怎样做父亲",
+   "chars": 6932
+  },
+  {
+   "sec": "hbwx",
+   "file": "50.htm",
+   "title": "玩笑只当它玩笑（上）",
+   "chars": 2312
+  },
+  {
+   "sec": "hbwx",
+   "file": "51.htm",
+   "title": "玩笑只当它玩笑（下）",
+   "chars": 885
+  },
+  {
+   "sec": "hgj",
+   "file": "01.htm",
+   "title": "咬文嚼字(一)",
+   "chars": 341
+  },
+  {
+   "sec": "hgj",
+   "file": "02.htm",
+   "title": "咬文嚼字(二)",
+   "chars": 456
+  },
+  {
+   "sec": "hgj",
+   "file": "04.htm",
+   "title": "忽然想到(一)",
+   "chars": 530
+  },
+  {
+   "sec": "hgj",
+   "file": "05.htm",
+   "title": "忽然想到(二)",
+   "chars": 676
+  },
+  {
+   "sec": "hgj",
+   "file": "06.htm",
+   "title": "忽然想到(三)",
+   "chars": 232
+  },
+  {
+   "sec": "hgj",
+   "file": "07.htm",
+   "title": "忽然想到(四)",
+   "chars": 917
+  },
+  {
+   "sec": "hgj",
+   "file": "14.htm",
+   "title": "忽然想到(五)",
+   "chars": 773
+  },
+  {
+   "sec": "hgj",
+   "file": "15.htm",
+   "title": "忽然想到(六)",
+   "chars": 864
+  },
+  {
+   "sec": "hgj",
+   "file": "20.htm",
+   "title": "忽然想到(七)",
+   "chars": 812
+  },
+  {
+   "sec": "hgj",
+   "file": "21.htm",
+   "title": "忽然想到(八)",
+   "chars": 762
+  },
+  {
+   "sec": "hgj",
+   "file": "22.htm",
+   "title": "忽然想到(九)",
+   "chars": 969
+  },
+  {
+   "sec": "hgj",
+   "file": "27.htm",
+   "title": "咬文嚼字(三)",
+   "chars": 356
+  },
+  {
+   "sec": "hgj",
+   "file": "28.htm",
+   "title": "忽然想到(十)",
+   "chars": 1680
+  },
+  {
+   "sec": "hgj",
+   "file": "29.htm",
+   "title": "忽然想到(十一)",
+   "chars": 2401
+  },
+  {
+   "sec": "jwj",
+   "file": "27.htm",
+   "title": "俄文译本《阿Q正传》序及著者自叙传略",
+   "chars": 2507
+  },
+  {
+   "sec": "jwj",
+   "file": "33.htm",
+   "title": "《痴花鬘》题记",
+   "chars": 706
+  },
+  {
+   "sec": "jwj",
+   "file": "46.htm",
+   "title": "自嘲",
+   "chars": 69
+  },
+  {
+   "sec": "jwj",
+   "file": "54.htm",
+   "title": "《奔流》编校后记",
+   "chars": 21209
+  },
+  {
+   "sec": "jwjsy",
+   "file": "19.htm",
+   "title": "启事(关于铁塔强奸案)",
+   "chars": 4389
+  },
+  {
+   "sec": "jwjsy",
+   "file": "59.htm",
+   "title": "《城与年》插图本小引",
+   "chars": 734
+  },
+  {
+   "sec": "jwjsy",
+   "file": "63.htm",
+   "title": "无题二首",
+   "chars": 70
+  },
+  {
+   "sec": "jwjsy",
+   "file": "66.htm",
+   "title": "偶成(文章如土欲何之)",
+   "chars": 34
+  },
+  {
+   "sec": "jwjsy",
+   "file": "71.htm",
+   "title": "无题二首",
+   "chars": 68
+  },
+  {
+   "sec": "jwjsy",
+   "file": "81.htm",
+   "title": "秋夜有感",
+   "chars": 70
+  },
+  {
+   "sec": "jwjsy",
+   "file": "86.htm",
+   "title": "《文艺连丛》──的开头和现在",
+   "chars": 982
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "011.htm",
+   "title": "拟播布美术意见书",
+   "chars": 2190
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "015.htm",
+   "title": "《□肱墓志》考",
+   "chars": 596
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "023.htm",
+   "title": "关于《拳术与拳匪》",
+   "chars": 1153
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "024.htm",
+   "title": "随感录三则",
+   "chars": 430
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "084.htm",
+   "title": "鲁迅自传",
+   "chars": 998
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "086.htm",
+   "title": "《铁甲列车 Nr.14-69》译本后记",
+   "chars": 451
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "143.htm",
+   "title": "《未名丛刊》是什么，要怎样？﹙一﹚",
+   "chars": 343
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "151.htm",
+   "title": "《未名丛刊》是什么，要怎样？﹙二﹚",
+   "chars": 772
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "163.htm",
+   "title": "《萧伯纳在上海》",
+   "chars": 166
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "181.htm",
+   "title": "惜花四律·步湘州藏春园主人元韵",
+   "chars": 256
+  },
+  {
+   "sec": "nqbd",
+   "file": "21.htm",
+   "title": "我怎么做起小说",
+   "chars": 1909
+  },
+  {
+   "sec": "nqbd",
+   "file": "55.htm",
+   "title": "声明",
+   "chars": 763
+  },
+  {
+   "sec": "qjt",
+   "file": "05.htm",
+   "title": "《草鞋脚》小引",
+   "chars": 524
+  },
+  {
+   "sec": "qjt",
+   "file": "36.htm",
+   "title": "寄《戏》周刊编者信",
+   "chars": 525
+  },
+  {
+   "sec": "qjt2",
+   "file": "19.htm",
+   "title": "人生识字胡涂始",
+   "chars": 1199
+  },
+  {
+   "sec": "qjt2",
+   "file": "34.htm",
+   "title": "“题未定”草（一）",
+   "chars": 1286
+  },
+  {
+   "sec": "qjt2",
+   "file": "35.htm",
+   "title": "“题未定”草（二）",
+   "chars": 1642
+  },
+  {
+   "sec": "qjt2",
+   "file": "36.htm",
+   "title": "“题未定”草（三）",
+   "chars": 1672
+  },
+  {
+   "sec": "qjt2",
+   "file": "52.htm",
+   "title": "“题未定”草（六）",
+   "chars": 2487
+  },
+  {
+   "sec": "qjt2",
+   "file": "53.htm",
+   "title": "“题未定”草（七）",
+   "chars": 2943
+  },
+  {
+   "sec": "qjt2",
+   "file": "54.htm",
+   "title": "“题未定”草（八）",
+   "chars": 1398
+  },
+  {
+   "sec": "qjt2",
+   "file": "55.htm",
+   "title": "“题未定”草（九）",
+   "chars": 1630
+  },
+  {
+   "sec": "rf",
+   "file": "18.htm",
+   "title": "随感录五十六",
+   "chars": 605
+  },
+  {
+   "sec": "rf",
+   "file": "19.htm",
+   "title": "随感录五十七",
+   "chars": 323
+  },
+  {
+   "sec": "rf",
+   "file": "20.htm",
+   "title": "随感录五十八",
+   "chars": 625
+  },
+  {
+   "sec": "rf",
+   "file": "21.htm",
+   "title": "随感录五十九",
+   "chars": 1332
+  },
+  {
+   "sec": "rf",
+   "file": "22.htm",
+   "title": "随感录六十一",
+   "chars": 591
+  },
+  {
+   "sec": "rf",
+   "file": "23.htm",
+   "title": "随感录六十二",
+   "chars": 451
+  },
+  {
+   "sec": "rf",
+   "file": "24.htm",
+   "title": "随感录六十三",
+   "chars": 635
+  },
+  {
+   "sec": "rf",
+   "file": "25.htm",
+   "title": "随感录六十四",
+   "chars": 381
+  },
+  {
+   "sec": "rf",
+   "file": "26.htm",
+   "title": "随感录六十五",
+   "chars": 299
+  },
+  {
+   "sec": "rf",
+   "file": "27.htm",
+   "title": "随感录六十六",
+   "chars": 386
+  },
+  {
+   "sec": "sxj",
+   "file": "02.htm",
+   "title": "怎么写",
+   "chars": 3999
+  },
+  {
+   "sec": "sxj",
+   "file": "04.htm",
+   "title": "在钟楼上",
+   "chars": 4609
+  },
+  {
+   "sec": "sxj",
+   "file": "13.htm",
+   "title": "在上海的鲁迅启示",
+   "chars": 765
+  },
+  {
+   "sec": "zfyt",
+   "file": "29.htm",
+   "title": "新秋杂识（一）",
+   "chars": 745
+  },
+  {
+   "sec": "xsbq",
+   "file": "00.htm",
+   "title": "前言",
+   "chars": 347
+  },
+  {
+   "sec": "xsbq",
+   "file": "02.htm",
+   "title": "第二讲 六朝时之志怪与志人",
+   "chars": 2685
+  },
+  {
+   "sec": "xsbq",
+   "file": "03.htm",
+   "title": "第三讲 唐之传奇文",
+   "chars": 3175
+  },
+  {
+   "sec": "xsbq",
+   "file": "05.htm",
+   "title": "第四讲 宋人之“说话”及其影响",
+   "chars": 4568
+  },
+  {
+   "sec": "xsbq",
+   "file": "07.htm",
+   "title": "第五讲 明小说之两大主潮",
+   "chars": 3133
+  },
+  {
+   "sec": "xsbq",
+   "file": "09.htm",
+   "title": "第六讲 清小说之四派及其末流",
+   "chars": 4796
+  },
+  {
+   "sec": "sj",
+   "file": "01.htm",
+   "title": "别诸弟三首",
+   "chars": 113
+  },
+  {
+   "sec": "sj",
+   "file": "05.htm",
+   "title": "惜花四律",
+   "chars": 275
+  },
+  {
+   "sec": "sj",
+   "file": "06.htm",
+   "title": "别诸弟三首",
+   "chars": 233
+  },
+  {
+   "sec": "sj",
+   "file": "17.htm",
+   "title": "无题二首",
+   "chars": 75
+  },
+  {
+   "sec": "sj",
+   "file": "24.htm",
+   "title": "自嘲",
+   "chars": 71
+  },
+  {
+   "sec": "sj",
+   "file": "27.htm",
+   "title": "无题二首",
+   "chars": 78
+  },
+  {
+   "sec": "sj",
+   "file": "45.htm",
+   "title": "秋夜有感",
+   "chars": 77
+  }
+ ],
+ "本庫正文短於站上（多因站上頁面附錄備考來信或報刊原文，非魯迅正文缺漏，待人工抽查）": [
+  {
+   "sec": "hbwx",
+   "file": "12.htm",
+   "title": "倒提",
+   "site": 2252,
+   "ours_id": "bianwen-028",
+   "ours": 668
+  },
+  {
+   "sec": "jwj",
+   "file": "20.htm",
+   "title": "咬嚼之余",
+   "site": 4019,
+   "ours_id": "jiwaiji-020",
+   "ours": 1162
+  },
+  {
+   "sec": "jwj",
+   "file": "23.htm",
+   "title": "咬嚼未始“乏味”",
+   "site": 2308,
+   "ours_id": "jiwaiji-024",
+   "ours": 549
+  },
+  {
+   "sec": "jwj",
+   "file": "30.htm",
+   "title": "田园思想（通讯）",
+   "site": 1994,
+   "ours_id": "jiwaiji-028",
+   "ours": 180
+  },
+  {
+   "sec": "jwj",
+   "file": "32.htm",
+   "title": "通信（复霉江）",
+   "site": 1487,
+   "ours_id": "jiwaiji-033",
+   "ours": 323
+  },
+  {
+   "sec": "jwj",
+   "file": "35.htm",
+   "title": "通信﹙复未名先生﹚",
+   "site": 1183,
+   "ours_id": "jiwaiji-053",
+   "ours": 533
+  },
+  {
+   "sec": "jwj",
+   "file": "36.htm",
+   "title": "文艺与政治的歧途",
+   "site": 4259,
+   "ours_id": "jiwaiji-035",
+   "ours": 2117
+  },
+  {
+   "sec": "jwj",
+   "file": "38.htm",
+   "title": "通讯(复逢汉先生)",
+   "site": 1006,
+   "ours_id": "jiwaiji-054",
+   "ours": 366
+  },
+  {
+   "sec": "jwjsy",
+   "file": "07.htm",
+   "title": "关于《苦闷的象征》",
+   "site": 1564,
+   "ours_id": "jiwaijishiyi-008",
+   "ours": 637
+  },
+  {
+   "sec": "jwjsy",
+   "file": "08.htm",
+   "title": "聊答“……”",
+   "site": 1513,
+   "ours_id": "jiwaijishiyi-011",
+   "ours": 531
+  },
+  {
+   "sec": "jwjsy",
+   "file": "09.htm",
+   "title": "报《奇哉所谓……》",
+   "site": 4399,
+   "ours_id": "jiwaijishiyi-012",
+   "ours": 1800
+  },
+  {
+   "sec": "jwjsy",
+   "file": "12.htm",
+   "title": "这是这么一个意思",
+   "site": 1099,
+   "ours_id": "jiwaijishiyi-013",
+   "ours": 565
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "018.htm",
+   "title": "《吕超墓志铭》跋",
+   "site": 2153,
+   "ours_id": "buyi-jiwai-022",
+   "ours": 976
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "124.htm",
+   "title": "中国的科学资料",
+   "site": 164,
+   "ours_id": "buyi-jiwai-102",
+   "ours": 78
+  },
+  {
+   "sec": "jwjsybb",
+   "file": "157.htm",
+   "title": "鲁迅启事",
+   "site": 179,
+   "ours_id": "buyi-jiwai-119",
+   "ours": 76
+  },
+  {
+   "sec": "qjt",
+   "file": "15.htm",
+   "title": "韦素园墓记",
+   "site": 372,
+   "ours_id": "qiejieting-014",
+   "ours": 72
+  },
+  {
+   "sec": "qjt",
+   "file": "35.htm",
+   "title": "答《戏》周刊编者信",
+   "site": 2430,
+   "ours_id": "qiejieting-029",
+   "ours": 527
+  },
+  {
+   "sec": "wzys",
+   "file": "06.htm",
+   "title": "不通两种",
+   "site": 2517,
+   "ours_id": "weiziyou-007",
+   "ours": 623
+  },
+  {
+   "sec": "wzys",
+   "file": "08.htm",
+   "title": "战略关系",
+   "site": 1502,
+   "ours_id": "weiziyou-009",
+   "ours": 721
+  },
+  {
+   "sec": "wzys",
+   "file": "09.htm",
+   "title": "颂萧",
+   "site": 2384,
+   "ours_id": "weiziyou-010",
+   "ours": 597
+  },
+  {
+   "sec": "wzys",
+   "file": "19.htm",
+   "title": "止哭文学",
+   "site": 2396,
+   "ours_id": "weiziyou-020",
+   "ours": 1050
+  },
+  {
+   "sec": "wzys",
+   "file": "22.htm",
+   "title": "文人无文",
+   "site": 2410,
+   "ours_id": "weiziyou-023",
+   "ours": 759
+  },
+  {
+   "sec": "wzys",
+   "file": "26.htm",
+   "title": "《杀错了人》异议",
+   "site": 1423,
+   "ours_id": "weiziyou-027",
+   "ours": 695
+  },
+  {
+   "sec": "wzys",
+   "file": "29.htm",
+   "title": "透底",
+   "site": 1859,
+   "ours_id": "weiziyou-030",
+   "ours": 807
+  },
+  {
+   "sec": "wzys",
+   "file": "30.htm",
+   "title": "“以夷制夷”",
+   "site": 3155,
+   "ours_id": "weiziyou-031",
+   "ours": 1038
+  },
+  {
+   "sec": "zfyt",
+   "file": "49.htm",
+   "title": "“感旧”以后（上）",
+   "site": 2170,
+   "ours_id": "zhunfengyue-050",
+   "ours": 1133
+  },
+  {
+   "sec": "zfyt",
+   "file": "55.htm",
+   "title": "扑空",
+   "site": 4544,
+   "ours_id": "zhunfengyue-056",
+   "ours": 1918
+  },
+  {
+   "sec": "zfyt",
+   "file": "56.htm",
+   "title": "答“兼示”",
+   "site": 2361,
+   "ours_id": "zhunfengyue-057",
+   "ours": 987
+  },
+  {
+   "sec": "sj",
+   "file": "08.htm",
+   "title": "哀范君三章",
+   "site": 271,
+   "ours_id": "jiwaijishiyi-057",
+   "ours": 150
+  }
+ ]
+}
