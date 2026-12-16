@@ -55,7 +55,12 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
 .hero-name { font-size: 1.5rem; font-weight: 700; letter-spacing: .3em; margin: 0; }
 .brand-calli { height: 1.7rem; width: auto; display: block; }
 .brand-sub { font-size: .8rem; font-weight: 400; color: var(--ink-2); letter-spacing: .1em; }
-.hero-calli img { display: block; width: min(100%, 26rem); height: auto; margin: 0 auto; }
+.hero-calli { display: flex; align-items: center; justify-content: center; gap: clamp(.6rem, 3vw, 1.2rem); }
+.hero-calli .hero-title { display: block; width: min(100%, 26rem); min-width: 0; flex: 1 1 auto; height: auto; margin: 0; }
+.portrait { display: block; flex: none; line-height: 0; }
+.portrait img { display: block; width: 2.25rem; height: 2.25rem; border-radius: 50%; }
+.portrait-hero img { width: clamp(4.5rem, 20vw, 7rem); height: clamp(4.5rem, 20vw, 7rem); }
+.hero-calli:has(.portrait-hero) { max-width: 36rem; }
 .hero-sub { letter-spacing: .5em; color: var(--ink-2); margin: .2rem 0 1rem; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; margin: 2rem 0; }
 .card {

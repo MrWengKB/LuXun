@@ -17,7 +17,7 @@
 </head>
 <body class="{% block bodyclass %}{% endblock %}">
 <header class="site-header">
-  <a class="brand" href="{{ root }}index.html"><img class="seal" src="{{ root }}favicon-32.png" alt="" width="28" height="28"><img class="brand-calli" src="{{ root }}assets/hanxing-angu-yuan.svg" alt="{{ SITE_TITLE }}"><span class="brand-sub">魯迅全集及年譜</span></a>
+  <a class="brand" href="{{ root }}index.html"><picture class="portrait"><source type="image/webp" srcset="{{ root }}assets/luxun-portrait-96.webp 1x, {{ root }}assets/luxun-portrait-192.webp 2x"><img src="{{ root }}assets/luxun-portrait-96.png" srcset="{{ root }}assets/luxun-portrait-192.png 2x" alt="魯迅" width="36" height="36"></picture><img class="brand-calli" src="{{ root }}assets/hanxing-angu-yuan.svg" alt="{{ SITE_TITLE }}"><span class="brand-sub">魯迅全集及年譜</span></a>
   <nav>
     <a href="{{ root }}works/index.html"{% if path.startswith('works/') %} aria-current="page"{% endif %}>全集</a>
     <a href="{{ root }}nianpu/index.html"{% if path.startswith('nianpu/') %} aria-current="page"{% endif %}>年譜</a>
