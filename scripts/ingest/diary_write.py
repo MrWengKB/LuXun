@@ -43,6 +43,7 @@ for i,p in enumerate(D.PAGES):
         cur+=datetime.timedelta(days=1)
     if miss: rep['gaps'].append((y,f'缺 {len(miss)} 日：'+('、'.join(miss[:6])+('…' if len(miss)>6 else ''))))
     meta={'year':y,'source':'維基文庫《魯迅日記》','page':p}
+    if y==1922: meta.update({'gap':True,'note':'原稿已佚（一般認為 1941 年許廣平被日軍拘捕時失落），一九五一年影印本付闕。維基文庫目前只錄入 1 月，應為摘錄本，尚待查證其來源。'})
     json.dump({'year':y,'meta':meta,'days':out},open(f'{R}/data/diary/{y}.json','w',encoding='utf-8'),ensure_ascii=False,indent=0)
 json.dump(rep,open(f'{R}/data/review/diary.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 print({k:len(v) for k,v in rep.items()}); print(rep['gaps'])
