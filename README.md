@@ -80,7 +80,7 @@ python3 scripts/diary_links.py    # 日記篇名連結清單；只在日記或�
 - 1938 年版全集除《兩地書》外**沒有書信卷**（卷九、十為《嵇康集》《中國小說史略》《小說舊聞鈔》《唐宋傳奇集》《漢文學史綱要》）；維基文庫、中文馬克思主義文庫亦無分封書信。故《書信》集（`shuxin`）為補遺性質，來源是虛閣網所載《魯迅全集》（1981 年版）書信正文，共約 1445 封。
 - 只取信件正文：`scripts/ingest/shuxin_parse.py`（解析已抓取頁面，刪注釋段與注號〔n〕）→ `shuxin_import.py <起年> <迄年>`（OpenCC s2t 轉繁，寫入 `data/texts/shuxin/`、`works.json`；可分年份重跑）。抓取時每秒一頁。
 - 繫年：以信末日期（1912 年前原署夏曆，1981 年版已折公曆）逐封繫年；同日數封依 1981 年版次序加（1）（2）。
-- **信 ⇄ 日記**：`scripts/shuxin_links.py` 依日記「寄／復某某信」配對，結果在 `data/review/shuxin-diary-links.json`（auto／confirmed 建置時雙向連結；pending 待人工；none 無對應記載）。日記括號序號一律保留，只有「成功連結且序號在其系列中遞增合理」者才去掉，原文存入該日的 `raw` 欄位可還原（`shuxin_links.py --serials`）。
+- **信 ⇄ 日記**：`scripts/shuxin_links.py` 依日記「寄／復某某信」配對，結果在 `data/review/shuxin-diary-links.json`（auto／confirmed 建置時雙向連結；pending 待人工；none 無對應記載）。日記括號序號的顯示見下條：渲染時信件句內的純序號一律略去（`shuxin_links.py --serials` 為早期把序號去入資料的做法，原文存於 `raw` 欄位）。
 - 《兩地書》第三集（第一一四至一三五信，共 22 信）原為整篇 OCR 初稿；已改用虛閣網原書正文（`scripts/ingest/liangdishu3.py`），逐信分節並繫日，配對寫入 `data/review/letter-diary-links.json`（人工核對五封）。《兩地書》第一至一一三信（集一 1–35、集二 36–113）也已據同一來源補齊，全書第一至一三五信逐信分節，日期與信號對照原書（`data/review/liangdishu-letters.json`，`scripts/ingest/liangdishu_all.py` 產生）。
 - 日記已全部錄入（1912–1936）後，`shuxin_links.py` 重跑涵蓋 1934–1936 年的書信；仍無配對者（`none`）多因日記未記該信（或記法不同），可在 `data/review/shuxin-diary-links.json` 人工補 `confirmed`。
 
@@ -108,5 +108,5 @@ python3 scripts/diary_links.py    # 日記篇名連結清單；只在日記或�
 
 - 日記改為**每日一頁**：`diary/YYYY/MM-DD.html`（簡體 `s/diary/…`）。`diary/YYYY.html` 只列各月日期（日期、天氣、開頭數字）供點入；舊網址 `diary/YYYY.html#d-YYYY-MM-DD` 由 `js/main.js` 導向新日頁（年頁每日列保留 `id="d-…"`）。
 - 已繫年的作品與書信（寫作日期精確到日者；首次發表日為繫年依據者亦同）列在該日日頁；本站日記缺該日、但有作品繫於該日者，另生成「無日記條目」日頁。年譜頁不再列本年作品與書信（篇目仍可由全集各集目錄到達；年譜只留許譜、補註與「本年出版」）。
-- 日記句內書信連結：`scripts/diary_letters.py` 依 `data/review/shuxin-diary-links.json`、`letter-diary-links.json` 的配對，把連結掛在「寄／復／致／託…信」「得…信」的「信」字上，連結成功後才去掉緊接的括號序號（如「（一）」「（14）」）；整句沒有「信」字者才掛在「…發」詞組。只在渲染時處理，不改 `data/diary`；仍帶序號而未能連結者列於 `data/review/diary-serials.json`。
+- 日記句內書信連結：`scripts/diary_letters.py` 依 `data/review/shuxin-diary-links.json`、`letter-diary-links.json` 的配對，把連結掛在「寄／復／致／託…信」「得…信」的「信」字上，連結成功者去掉緊接的括號序號（如「（一）」「（14）」），未連結者再由 `strip_serials` 去掉信件句內其餘的純序號（《》書名後的卷期與非純序號括號不動）；整句沒有「信」字者才掛在「…發」詞組。只在渲染時處理，不改 `data/diary`；未連結而被去掉序號者列於 `data/review/diary-serials.json`。
 - 搜尋：每日頁各自一筆（`diary/` 區）；年頁不入索引。
