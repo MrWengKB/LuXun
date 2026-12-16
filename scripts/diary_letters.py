@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import re
 
-SERIAL = r"[（(]\s*(?:[〇一二三四五六七八九十廿卅百]+|\d+)\s*[A-Za-z甲乙丙]?\s*[）)]"
+SERIAL = r"[（(]\s*(?:[〇一二三四五六七八九十廿卅百伍]+|\d+|[甲乙丙])\s*[A-Za-z甲乙丙]?\s*[）)]"
 SENT = re.compile(r"[^。；]+[。；]?")
 _SEND = re.compile(r"[寄復致託][^，。；（(]{0,14}?信")
 _RECV = re.compile(r"得[^，。；（(]{0,14}?信")
