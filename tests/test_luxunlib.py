@@ -26,9 +26,8 @@ class LuxunlibTest(unittest.TestCase):
 
     def test_1913(self):
         y = luxunlib.year_1913()
-        self.assertTrue(y[1][0]["url"].endswith("/4121/"))
-        self.assertTrue(y[12][-1]["url"].endswith("/4485/"))
-        self.assertEqual(sum(len(v) for v in y.values()), 365)
+        self.assertEqual(list(y), [2])
+        self.assertTrue(y[2][0]["url"].endswith("/4152/"))
 
     def test_1916(self):
         g = luxunlib.y1916_gap()[4]

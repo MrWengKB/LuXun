@@ -1,7 +1,7 @@
 {
  "_說明": "日記篇名連結審閱清單。把 pending 改為 confirmed（連結）或 rejected（不連結）；多個 candidates 時，建置取第一個。執行 scripts/diary_links.py 會保留人工已定的 confirmed/rejected。",
  "counts": {
-  "auto": 180,
+  "auto": 189,
   "confirmed": 0,
   "pending": 24,
   "rejected": 0
@@ -18,6 +18,76 @@
      "id": "tr-03",
      "title": "域外小說集",
      "url": "works/translations.html#t-tr-03"
+    }
+   ]
+  },
+  {
+   "date": "1913-10-01",
+   "title": "嵇康集",
+   "context": "圖書館尋王佐昌還《易林》，借《嵇康集》一冊，是明吳匏庵叢書",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "jikang",
+     "title": "嵇康集",
+     "url": "works/jikang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1913-10-15",
+   "title": "嵇康集",
+   "context": "無事。夜以叢書堂本《嵇康集》校《全三國文》，摘出",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "jikang",
+     "title": "嵇康集",
+     "url": "works/jikang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1913-10-19",
+   "title": "嵇康集",
+   "context": "、壽晉來。晚宋子佩來。夜續校《嵇康集》。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "jikang",
+     "title": "嵇康集",
+     "url": "works/jikang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1913-10-20",
+   "title": "嵇康集",
+   "context": "夜校《嵇康集》畢，作短跋系之。續寫",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "jikang",
+     "title": "嵇康集",
+     "url": "works/jikang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1913-12-30",
+   "title": "嵇康集",
+   "context": "教育會月刊》第三期一冊。夜寫《嵇康集》畢，計十卷，約四萬字",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "jikang",
+     "title": "嵇康集",
+     "url": "works/jikang/index.html"
     }
    ]
   },
@@ -330,6 +400,62 @@
      "id": "buyi-yiwen-002",
      "title": "工人綏惠略夫",
      "url": "works/buyi-yiwen/buyi-yiwen-002.html"
+    }
+   ]
+  },
+  {
+   "date": "1922-02-16",
+   "title": "嵇康集",
+   "context": "信。寄宮竹心信。以南星精舍本《嵇康集》校汪刻本。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "jikang",
+     "title": "嵇康集",
+     "url": "works/jikang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1922-02-17",
+   "title": "嵇康集",
+   "context": "來《游仙窟鈔》一部兩本。夜校《嵇康集》十卷訖。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "jikang",
+     "title": "嵇康集",
+     "url": "works/jikang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1922-08-07",
+   "title": "嵇康集",
+   "context": "午後校《嵇康集》起。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "collection",
+     "id": "jikang",
+     "title": "嵇康集",
+     "url": "works/jikang/index.html"
+    }
+   ]
+  },
+  {
+   "date": "1922-08-10",
+   "title": "愛羅先珂童話集",
+   "context": "《桃色之雲》稿本一卷，又印本《愛羅先珂童話集》二冊，以一冊贈季巿。",
+   "status": "auto",
+   "candidates": [
+    {
+     "type": "translation",
+     "id": "tr-08",
+     "title": "愛羅先珂童話集",
+     "url": "works/translations.html#t-tr-08"
     }
    ]
   },

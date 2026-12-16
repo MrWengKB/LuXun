@@ -33,13 +33,9 @@ Y1913_START_NO = 4121
 
 
 def year_1913():
-    res, d = {}, dt.date(1913, 1, 1)
-    while d.year == 1913:
-        n = Y1913_START_NO + (d - dt.date(1913, 1, 1)).days
-        res.setdefault(d.month, []).append(
-            {"day": d.day, "date": d.isoformat(), "url": f"{BASE}{n}/", "note": ""})
-        d += dt.timedelta(1)
-    return res
+    """1913 年正文已錄入；僅 02-01（所據文本缺）仍列外部連結。"""
+    n = Y1913_START_NO + (dt.date(1913, 2, 1) - dt.date(1913, 1, 1)).days
+    return {2: [{"day": 1, "date": "1913-02-01", "url": f"{BASE}{n}/", "note": ""}]}
 
 
 # 1916-04-13 至 04-30 缺漏：04-13 = 5319，04-30 = 5336（18 日，逐日加 1）
