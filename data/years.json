@@ -9,6 +9,32 @@
   "xu": "<p>八月初三<span class=\"conv\">〔公曆1881年9月25日〕</span>，生於浙江紹興城內東昌坊口。姓周，名樹人，字豫才，小名樟壽，至三十八歲，始用魯迅爲筆名。</p>",
   "notes": [
    {
+    "src": "史事",
+    "text": "中俄在聖彼得堡簽訂《伊犁條約》（《中俄改訂條約》），清廷收回伊犁，仍割地賠款。",
+    "month": "2",
+    "sort": "0224",
+    "calendar": "solar",
+    "display": "1881年2月24日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中俄伊犁條約",
+     "url": "https://zh.wikipedia.org/wiki/中俄伊犁條約"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "唐胥鐵路開工，次年仿造的蒸汽機車「中國火箭號」下線，是中國自辦鐵路之始。",
+    "month": "6",
+    "sort": "0609",
+    "calendar": "solar",
+    "display": "1881年6月9日",
+    "wiki": {
+     "lang": "zh",
+     "title": "唐胥鐵路",
+     "url": "https://zh.wikipedia.org/wiki/唐胥鐵路"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "出生於浙江紹興府會稽縣東昌坊口的新台門周家，與許譜所記農曆八月初三相合。另記幼名阿張、本名樟壽，赴南京求學時改名樹人，初字豫山，後改豫才；1918年發表〈狂人日記〉時始用「魯迅」筆名。",
     "month": "9",
@@ -48,7 +74,21 @@
   "ganzhi": "甲申",
   "age": 4,
   "xu": "",
-  "notes": []
+  "notes": [
+   {
+    "src": "史事",
+    "text": "中法戰爭：法國艦隊在福州馬尾擊毀福建水師（馬江海戰）；戰事自1883年底延續至1885年6月。",
+    "month": "8",
+    "sort": "0823",
+    "calendar": "solar",
+    "display": "1884年8月23日",
+    "wiki": {
+     "lang": "zh",
+     "title": "馬江海戰",
+     "url": "https://zh.wikipedia.org/wiki/馬江海戰"
+    }
+   }
+  ]
  },
  {
   "year": 1885,
@@ -66,6 +106,32 @@
     "sort": "0100",
     "calendar": "solar",
     "display": "1885年1月"
+   },
+   {
+    "src": "史事",
+    "text": "中法簽訂《中法新約》，清廷承認法國對越南的保護權，中法戰爭結束。",
+    "month": "6",
+    "sort": "0609",
+    "calendar": "solar",
+    "display": "1885年6月9日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中法戰爭",
+     "url": "https://zh.wikipedia.org/wiki/中法戰爭"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "清廷下詔台灣建省，劉銘傳任首任巡撫。",
+    "month": "10",
+    "sort": "1012",
+    "calendar": "solar",
+    "display": "1885年10月12日",
+    "wiki": {
+     "lang": "zh",
+     "title": "台灣建省",
+     "url": "https://zh.wikipedia.org/wiki/台灣建省"
+    }
    }
   ]
  },
@@ -110,6 +176,19 @@
   "xu": "<p>十一月<span class=\"conv\">〔公曆1888年12月–1889年1月〕</span>，以妹端生十月<span class=\"conv\">〔公曆1888年11–12月〕</span>卽夭，當其病篤時，先生在屋隅暗泣，母太夫人詢其何故，答曰：『爲妹妹啦。』是歲一日，本家長輩相聚推牌九，父伯宜亦與焉。先生在旁默視，從伯慰農先生因詢之曰：『汝願何人得贏？』先生立卽對曰：『願大家均贏。』其五六歲時，宗黨皆呼之曰『胡羊尾巴』，譽其小而靈活也。</p>",
   "notes": [
    {
+    "src": "史事",
+    "text": "清廷頒行《北洋海軍章程》，北洋海軍正式成軍，丁汝昌任提督。",
+    "month": "10",
+    "sort": "1003",
+    "calendar": "solar",
+    "display": "1888年10月3日",
+    "wiki": {
+     "lang": "zh",
+     "title": "北洋水師",
+     "url": "https://zh.wikipedia.org/wiki/北洋水師"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "妹端姑因天花夭折，未滿一歲；三弟周建人同月出生。",
     "month": "11",
@@ -129,7 +208,34 @@
   "ganzhi": "己丑",
   "age": 9,
   "xu": "",
-  "notes": []
+  "notes": [
+   {
+    "src": "史事",
+    "text": "張之洞調任湖廣總督，在湖北興辦鐵廠、紡織局等洋務事業。",
+    "month": "全年",
+    "sort": "0000",
+    "calendar": "season",
+    "display": "1889年",
+    "wiki": {
+     "lang": "zh",
+     "title": "張之洞",
+     "url": "https://zh.wikipedia.org/wiki/張之洞"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "光緒帝親政，慈禧太后名義上歸政。",
+    "month": "2",
+    "sort": "0226",
+    "calendar": "solar",
+    "display": "1889年2月26日",
+    "wiki": {
+     "lang": "zh",
+     "title": "光緒帝",
+     "url": "https://zh.wikipedia.org/wiki/光緒帝"
+    }
+   }
+  ]
  },
  {
   "year": 1890,
@@ -236,6 +342,45 @@
     "display": "1894年春"
    },
    {
+    "src": "史事",
+    "text": "甲午戰爭爆發（豐島海戰），8月1日中日互相宣戰，9月17日黃海海戰。",
+    "month": "7",
+    "sort": "0725",
+    "calendar": "solar",
+    "display": "1894年7月25日",
+    "wiki": {
+     "lang": "zh",
+     "title": "甲午戰爭",
+     "url": "https://zh.wikipedia.org/wiki/甲午戰爭"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "日軍攻陷旅順，屠殺平民數日（旅順大屠殺）。",
+    "month": "11",
+    "sort": "1121",
+    "calendar": "solar",
+    "display": "1894年11月21日",
+    "wiki": {
+     "lang": "zh",
+     "title": "旅順大屠殺",
+     "url": "https://zh.wikipedia.org/wiki/旅順大屠殺"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "孫中山在檀香山創立興中會，為中國第一個革命團體。",
+    "month": "11",
+    "sort": "1124",
+    "calendar": "solar",
+    "display": "1894年11月24日",
+    "wiki": {
+     "lang": "zh",
+     "title": "興中會",
+     "url": "https://zh.wikipedia.org/wiki/興中會"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "父親周伯宜病重，魯迅為求醫買藥，常往來於當鋪與藥店，家道從此中落。",
     "month": "冬",
@@ -254,7 +399,73 @@
   "ganzhi": "乙未",
   "age": 15,
   "xu": "",
-  "notes": []
+  "notes": [
+   {
+    "src": "史事",
+    "text": "威海衛陷落，北洋海軍投降，提督丁汝昌自殺。",
+    "month": "2",
+    "sort": "0212",
+    "calendar": "solar",
+    "display": "1895年2月12日",
+    "wiki": {
+     "lang": "zh",
+     "title": "威海衛之戰",
+     "url": "https://zh.wikipedia.org/wiki/威海衛之戰"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "清廷與日本簽訂《馬關條約》，割讓台灣、澎湖，賠款二億兩。",
+    "month": "4",
+    "sort": "0417",
+    "calendar": "solar",
+    "display": "1895年4月17日",
+    "wiki": {
+     "lang": "zh",
+     "title": "馬關條約",
+     "url": "https://zh.wikipedia.org/wiki/馬關條約"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "康有為等在北京發動「公車上書」，請拒和、遷都、變法。",
+    "month": "5",
+    "sort": "0502",
+    "calendar": "solar",
+    "display": "1895年5月2日",
+    "wiki": {
+     "lang": "zh",
+     "title": "公車上書",
+     "url": "https://zh.wikipedia.org/wiki/公車上書"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "台灣士紳宣布成立「台灣民主國」，唐景崧任總統，10月敗亡。",
+    "month": "5",
+    "sort": "0525",
+    "calendar": "solar",
+    "display": "1895年5月25日",
+    "wiki": {
+     "lang": "zh",
+     "title": "台灣民主國",
+     "url": "https://zh.wikipedia.org/wiki/台灣民主國"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "興中會在廣州發動第一次武裝起義（乙未廣州之役），事敗。",
+    "month": "10",
+    "sort": "1026",
+    "calendar": "solar",
+    "display": "1895年10月26日",
+    "wiki": {
+     "lang": "zh",
+     "title": "乙未廣州之役",
+     "url": "https://zh.wikipedia.org/wiki/乙未廣州之役"
+    }
+   }
+  ]
  },
  {
   "year": 1896,
@@ -265,6 +476,19 @@
   "age": 16,
   "xu": "<p>九月初六日<span class=\"conv\">〔公曆1896年10月12日〕</span>父伯宜公卒，年三十七。父卒後，家境益艱。</p>",
   "notes": [
+   {
+    "src": "史事",
+    "text": "李鴻章在莫斯科與俄國簽訂《中俄密約》，並准許修築中東鐵路。",
+    "month": "6",
+    "sort": "0603",
+    "calendar": "solar",
+    "display": "1896年6月3日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中俄密約",
+     "url": "https://zh.wikipedia.org/wiki/中俄密約"
+    }
+   },
    {
     "src": "蔡譜",
     "text": "父周伯宜病逝，年三十七歲；此後家境更艱難。",
@@ -285,7 +509,21 @@
   "ganzhi": "丁酉",
   "age": 17,
   "xu": "",
-  "notes": []
+  "notes": [
+   {
+    "src": "史事",
+    "text": "山東巨野教案，德國藉口出兵，14日占領膠州灣。",
+    "month": "11",
+    "sort": "1101",
+    "calendar": "solar",
+    "display": "1897年11月1日",
+    "wiki": {
+     "lang": "zh",
+     "title": "巨野教案",
+     "url": "https://zh.wikipedia.org/wiki/巨野教案"
+    }
+   }
+  ]
  },
  {
   "year": 1898,
@@ -297,6 +535,19 @@
   "xu": "<p>閏三月<span class=\"conv\">〔公曆1898年4–5月〕</span>，往南京考入江南水師學堂。</p>",
   "notes": [
    {
+    "src": "史事",
+    "text": "清廷與德國簽訂《膠澳租借條約》，此後俄租旅大、英租威海衛與九龍，列強競相劃分勢力範圍。",
+    "month": "3",
+    "sort": "0306",
+    "calendar": "solar",
+    "display": "1898年3月6日",
+    "wiki": {
+     "lang": "zh",
+     "title": "膠州灣租借地",
+     "url": "https://zh.wikipedia.org/wiki/膠州灣租借地"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "到南京，考入江南水師學堂。",
     "month": "5",
@@ -304,6 +555,32 @@
     "calendar": "solar",
     "display": "1898年5月",
     "xcheck": "許譜作閏三月（公曆4–5月），相合。"
+   },
+   {
+    "src": "史事",
+    "text": "光緒帝頒《明定國是詔》，戊戌變法（百日維新）開始。",
+    "month": "6",
+    "sort": "0611",
+    "calendar": "solar",
+    "display": "1898年6月11日",
+    "wiki": {
+     "lang": "zh",
+     "title": "戊戌變法",
+     "url": "https://zh.wikipedia.org/wiki/戊戌變法"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "慈禧太后發動戊戌政變，囚光緒帝於瀛台，28日譚嗣同等六君子遇害。",
+    "month": "9",
+    "sort": "0921",
+    "calendar": "solar",
+    "display": "1898年9月21日",
+    "wiki": {
+     "lang": "zh",
+     "title": "戊戌政變",
+     "url": "https://zh.wikipedia.org/wiki/戊戌政變"
+    }
    },
    {
     "src": "蔡譜",
@@ -334,7 +611,21 @@
   "ganzhi": "己亥",
   "age": 19,
   "xu": "<p>正月<span class=\"conv\">〔公曆1899年2–3月〕</span>，改入江南陸師學堂附設路礦學堂，對於功課並不溫習，而每逢考試輒列前茅。課餘輒讀譯本新書，尤好小說，時或外出騎馬。</p>",
-  "notes": [],
+  "notes": [
+   {
+    "src": "史事",
+    "text": "美國國務卿海約翰向列強發出「門戶開放」照會。",
+    "month": "9",
+    "sort": "0906",
+    "calendar": "solar",
+    "display": "1899年9月6日",
+    "wiki": {
+     "lang": "zh",
+     "title": "門戶開放政策",
+     "url": "https://zh.wikipedia.org/wiki/門戶開放政策"
+    }
+   }
+  ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）；本年月份依許譜原注均為陰曆，括號內為換算後的公曆"
  },
  {
@@ -345,7 +636,86 @@
   "ganzhi": "庚子",
   "age": 20,
   "xu": "",
-  "notes": []
+  "notes": [
+   {
+    "src": "史事",
+    "text": "義和團圍攻使館區，清廷向列強宣戰；義和團運動自1899年起於山東。",
+    "month": "6",
+    "sort": "0621",
+    "calendar": "solar",
+    "display": "1900年6月21日",
+    "wiki": {
+     "lang": "zh",
+     "title": "義和團運動",
+     "url": "https://zh.wikipedia.org/wiki/義和團運動"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "道士王圓籙發現敦煌莫高窟藏經洞。",
+    "month": "6",
+    "sort": "0622",
+    "calendar": "solar",
+    "display": "1900年6月22日",
+    "wiki": {
+     "lang": "zh",
+     "title": "敦煌藏經洞",
+     "url": "https://zh.wikipedia.org/wiki/敦煌藏經洞"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "東南督撫與列強訂立《東南互保》，不參與對外宣戰。",
+    "month": "6",
+    "sort": "0626",
+    "calendar": "solar",
+    "display": "1900年6月26日",
+    "wiki": {
+     "lang": "zh",
+     "title": "東南互保",
+     "url": "https://zh.wikipedia.org/wiki/東南互保"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "俄軍在海蘭泡屠殺華人，隨後製造江東六十四屯慘案。",
+    "month": "7",
+    "sort": "0716",
+    "calendar": "solar",
+    "display": "1900年7月16日",
+    "wiki": {
+     "lang": "zh",
+     "title": "海蘭泡慘案",
+     "url": "https://zh.wikipedia.org/wiki/海蘭泡慘案"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "八國聯軍攻入北京，慈禧太后挾光緒帝西逃。",
+    "month": "8",
+    "sort": "0814",
+    "calendar": "solar",
+    "display": "1900年8月14日",
+    "wiki": {
+     "lang": "zh",
+     "title": "八國聯軍",
+     "url": "https://zh.wikipedia.org/wiki/八國聯軍"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "作家謝冰心生。",
+    "month": "10",
+    "sort": "1005",
+    "calendar": "solar",
+    "display": "1900年10月5日",
+    "wiki": {
+     "lang": "zh",
+     "title": "冰心",
+     "url": "https://zh.wikipedia.org/wiki/冰心"
+    }
+   }
+  ]
  },
  {
   "year": 1901,
@@ -356,6 +726,45 @@
   "age": 21,
   "xu": "<p>十二月<span class=\"conv\">〔公曆1902年1–2月〕</span>，路礦學堂畢業。</p>",
   "notes": [
+   {
+    "src": "史事",
+    "text": "流亡西安的慈禧太后下詔變法，清末新政開始。",
+    "month": "1",
+    "sort": "0129",
+    "calendar": "solar",
+    "display": "1901年1月29日",
+    "wiki": {
+     "lang": "zh",
+     "title": "清末新政",
+     "url": "https://zh.wikipedia.org/wiki/清末新政"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "清廷下詔，鄉會試停考八股文，改試策論。",
+    "month": "8",
+    "sort": "0829",
+    "calendar": "solar",
+    "display": "1901年8月29日",
+    "wiki": {
+     "lang": "zh",
+     "title": "八股文",
+     "url": "https://zh.wikipedia.org/wiki/八股文"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "清廷與十一國簽訂《辛丑條約》，賠款白銀四億五千萬兩。",
+    "month": "9",
+    "sort": "0907",
+    "calendar": "solar",
+    "display": "1901年9月7日",
+    "wiki": {
+     "lang": "zh",
+     "title": "辛丑條約",
+     "url": "https://zh.wikipedia.org/wiki/辛丑條約"
+    }
+   },
    {
     "src": "蔡譜",
     "text": "在礦務鐵路學堂讀書期間，到青龍山煤礦實習。",
@@ -425,6 +834,19 @@
     "display": "1903年3月"
    },
    {
+    "src": "史事",
+    "text": "鄒容《革命軍》在上海出版，6月蘇報案發，章炳麟、鄒容被捕。",
+    "month": "5",
+    "sort": "0500",
+    "calendar": "solar",
+    "display": "1903年5月",
+    "wiki": {
+     "lang": "zh",
+     "title": "蘇報案",
+     "url": "https://zh.wikipedia.org/wiki/蘇報案"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "〈斯巴達之魂〉與譯文〈哀塵〉（雨果隨筆）發表於《浙江潮》第五期。",
     "month": "6",
@@ -464,6 +886,32 @@
   "xu": "<p>六月初一日<span class=\"conv\">〔公曆1904年7月13日〕</span>，祖父介孚公卒，年六十八。八月<span class=\"conv\">〔公曆1904年9–10月〕</span>，往仙台入醫學專門學校肄業。</p>",
   "notes": [
    {
+    "src": "史事",
+    "text": "光復會在上海成立，蔡元培任會長，陶成章、章炳麟等參加；魯迅後來加入。",
+    "month": "全年",
+    "sort": "0000",
+    "calendar": "season",
+    "display": "1904年",
+    "wiki": {
+     "lang": "zh",
+     "title": "光復會",
+     "url": "https://zh.wikipedia.org/wiki/光復會"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "日俄戰爭爆發，戰場在中國東北，清廷宣布中立。",
+    "month": "2",
+    "sort": "0208",
+    "calendar": "solar",
+    "display": "1904年2月8日",
+    "wiki": {
+     "lang": "zh",
+     "title": "日俄戰爭",
+     "url": "https://zh.wikipedia.org/wiki/日俄戰爭"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "在弘文學院結業。",
     "month": "4",
@@ -500,7 +948,86 @@
   "ganzhi": "乙巳",
   "age": 25,
   "xu": "",
-  "notes": []
+  "notes": [
+   {
+    "src": "史事",
+    "text": "詩人黃遵憲逝世。",
+    "month": "3",
+    "sort": "0328",
+    "calendar": "solar",
+    "display": "1905年3月28日",
+    "wiki": {
+     "lang": "zh",
+     "title": "黃遵憲",
+     "url": "https://zh.wikipedia.org/wiki/黃遵憲"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "上海商人發起抵制美貨運動，反對美國排華法案。",
+    "month": "7",
+    "sort": "0720",
+    "calendar": "solar",
+    "display": "1905年7月20日",
+    "wiki": {
+     "lang": "zh",
+     "title": "1905年抵制美貨運動",
+     "url": "https://zh.wikipedia.org/wiki/1905年抵制美貨運動"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "孫中山在東京成立中國同盟會，11月創辦《民報》。",
+    "month": "8",
+    "sort": "0820",
+    "calendar": "solar",
+    "display": "1905年8月20日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中國同盟會",
+     "url": "https://zh.wikipedia.org/wiki/中國同盟會"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "清廷下詔，自丙午科起廢止科舉。",
+    "month": "9",
+    "sort": "0902",
+    "calendar": "solar",
+    "display": "1905年9月2日",
+    "wiki": {
+     "lang": "zh",
+     "title": "科舉",
+     "url": "https://zh.wikipedia.org/wiki/科舉"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "日俄簽訂《朴茨茅斯條約》，日本取得旅順大連租借地與南滿鐵路。",
+    "month": "9",
+    "sort": "0905",
+    "calendar": "solar",
+    "display": "1905年9月5日",
+    "wiki": {
+     "lang": "zh",
+     "title": "朴茨茅斯條約",
+     "url": "https://zh.wikipedia.org/wiki/朴茨茅斯條約"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "清廷設立學部，統管全國教育。",
+    "month": "12",
+    "sort": "1206",
+    "calendar": "solar",
+    "display": "1905年12月6日",
+    "wiki": {
+     "lang": "zh",
+     "title": "學部",
+     "url": "https://zh.wikipedia.org/wiki/學部"
+    }
+   }
+  ]
  },
  {
   "year": 1906,
@@ -536,6 +1063,19 @@
     "calendar": "season",
     "display": "1906年夏秋間",
     "xcheck": "許譜作農曆六月（公曆7–8月）。"
+   },
+   {
+    "src": "史事",
+    "text": "清廷頒詔「預備仿行憲政」。",
+    "month": "9",
+    "sort": "0901",
+    "calendar": "solar",
+    "display": "1906年9月1日",
+    "wiki": {
+     "lang": "zh",
+     "title": "預備立憲",
+     "url": "https://zh.wikipedia.org/wiki/預備立憲"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）；本年月份依許譜原注均為陰曆，括號內為換算後的公曆"
@@ -556,6 +1096,19 @@
     "sort": "0600",
     "calendar": "season",
     "display": "1907年夏"
+   },
+   {
+    "src": "史事",
+    "text": "徐錫麟在安慶刺殺安徽巡撫恩銘，起義失敗；7月15日秋瑾在紹興就義。",
+    "month": "7",
+    "sort": "0706",
+    "calendar": "solar",
+    "display": "1907年7月6日",
+    "wiki": {
+     "lang": "zh",
+     "title": "徐錫麟",
+     "url": "https://zh.wikipedia.org/wiki/徐錫麟"
+    }
    },
    {
     "src": "蔡譜",
@@ -594,6 +1147,32 @@
     "sort": "0600",
     "calendar": "season",
     "display": "1908年夏"
+   },
+   {
+    "src": "史事",
+    "text": "清廷頒布《欽定憲法大綱》。",
+    "month": "8",
+    "sort": "0827",
+    "calendar": "solar",
+    "display": "1908年8月27日",
+    "wiki": {
+     "lang": "zh",
+     "title": "欽定憲法大綱",
+     "url": "https://zh.wikipedia.org/wiki/欽定憲法大綱"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "光緒帝去世，次日慈禧太后去世，三歲的溥儀繼位。",
+    "month": "11",
+    "sort": "1114",
+    "calendar": "solar",
+    "display": "1908年11月14日",
+    "wiki": {
+     "lang": "zh",
+     "title": "宣統帝",
+     "url": "https://zh.wikipedia.org/wiki/宣統帝"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）；本年月份依許譜原注均為陰曆，括號內為換算後的公曆"
@@ -631,6 +1210,19 @@
     "calendar": "solar",
     "display": "1909年8月",
     "xcheck": "許譜作農曆六月（公曆7–8月）歸國；蔡譜八月應指到任時間，二者相容。"
+   },
+   {
+    "src": "史事",
+    "text": "各省諮議局同時開議。",
+    "month": "10",
+    "sort": "1014",
+    "calendar": "solar",
+    "display": "1909年10月14日",
+    "wiki": {
+     "lang": "zh",
+     "title": "諮議局",
+     "url": "https://zh.wikipedia.org/wiki/諮議局"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）；本年月份依許譜原注均為陰曆，括號內為換算後的公曆"
@@ -675,6 +1267,45 @@
   "xu": "<p>九月<span class=\"conv\">〔公曆1911年10–11月〕</span>紹興光復，任紹興師範學校校長。冬，寫成第一篇試作小說《懷舊》，閱二年始發表於《小說月報》第四卷第一號。</p>",
   "notes": [
    {
+    "src": "史事",
+    "text": "同盟會在廣州發動黃花崗起義，失敗。",
+    "month": "4",
+    "sort": "0427",
+    "calendar": "solar",
+    "display": "1911年4月27日",
+    "wiki": {
+     "lang": "zh",
+     "title": "黃花崗起義",
+     "url": "https://zh.wikipedia.org/wiki/黃花崗起義"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "清廷宣布鐵路幹線國有，引發四川等地保路運動。",
+    "month": "5",
+    "sort": "0509",
+    "calendar": "solar",
+    "display": "1911年5月9日",
+    "wiki": {
+     "lang": "zh",
+     "title": "保路運動",
+     "url": "https://zh.wikipedia.org/wiki/保路運動"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "武昌起義爆發，辛亥革命開始，各省陸續獨立。",
+    "month": "10",
+    "sort": "1010",
+    "calendar": "solar",
+    "display": "1911年10月10日",
+    "wiki": {
+     "lang": "zh",
+     "title": "武昌起義",
+     "url": "https://zh.wikipedia.org/wiki/武昌起義"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "杭州光復；紹興光復後，王金發為首的紹興軍政府委任魯迅為山會初級師範學堂監督。",
     "month": "11",
@@ -691,6 +1322,19 @@
     "calendar": "season",
     "display": "1911年冬",
     "xcheck": "許譜同樣記冬季寫成、《小說月報》第四卷第一號發表。本站作品繫年據此由1912年改為1911年。冬季若按農曆計，可能延至1912年初。"
+   },
+   {
+    "src": "史事",
+    "text": "十七省代表在南京選舉孫中山為臨時大總統。",
+    "month": "12",
+    "sort": "1229",
+    "calendar": "solar",
+    "display": "1911年12月29日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中華民國臨時政府",
+     "url": "https://zh.wikipedia.org/wiki/中華民國臨時政府"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）；本年月份依許譜原注均為陰曆，括號內為換算後的公曆"
@@ -714,12 +1358,64 @@
     "xcheck": "本站作品資料首次發表為1912年1月3日。"
    },
    {
+    "src": "史事",
+    "text": "孫中山在南京就任臨時大總統，中華民國成立，改用公曆。",
+    "month": "1",
+    "sort": "0101",
+    "calendar": "solar",
+    "display": "1912年1月1日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中華民國臨時政府",
+     "url": "https://zh.wikipedia.org/wiki/中華民國臨時政府"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "辭去山會初級師範學堂監督職務，應教育總長蔡元培之邀，到南京任教育部部員。",
     "month": "2",
     "sort": "0200",
     "calendar": "solar",
     "display": "1912年2月"
+   },
+   {
+    "src": "史事",
+    "text": "清帝溥儀頒布退位詔書，清朝結束。",
+    "month": "2",
+    "sort": "0212",
+    "calendar": "solar",
+    "display": "1912年2月12日",
+    "wiki": {
+     "lang": "zh",
+     "title": "清帝退位詔書",
+     "url": "https://zh.wikipedia.org/wiki/清帝退位詔書"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "袁世凱在北京就任臨時大總統。",
+    "month": "3",
+    "sort": "0310",
+    "calendar": "solar",
+    "display": "1912年3月10日",
+    "wiki": {
+     "lang": "zh",
+     "title": "袁世凱",
+     "url": "https://zh.wikipedia.org/wiki/袁世凱"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "孫中山公布《中華民國臨時約法》，採責任內閣制。",
+    "month": "3",
+    "sort": "0311",
+    "calendar": "solar",
+    "display": "1912年3月11日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中華民國臨時約法",
+     "url": "https://zh.wikipedia.org/wiki/中華民國臨時約法"
+    }
    },
    {
     "src": "蔡譜",
@@ -738,6 +1434,19 @@
     "calendar": "solar",
     "display": "1912年8月",
     "xcheck": "許譜作五月任第一科科長，八月任僉事；蔡譜把兩項職務並記於八月。"
+   },
+   {
+    "src": "史事",
+    "text": "宋教仁等將同盟會與數黨合併，改組為國民黨。",
+    "month": "8",
+    "sort": "0825",
+    "calendar": "solar",
+    "display": "1912年8月25日",
+    "wiki": {
+     "lang": "zh",
+     "title": "國民黨 (1912年)",
+     "url": "https://zh.wikipedia.org/wiki/國民黨_(1912年)"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）"
@@ -761,12 +1470,64 @@
     "xcheck": "本站作品資料首次發表為1913年2月。"
    },
    {
+    "src": "史事",
+    "text": "國民黨代理理事長宋教仁在上海火車站遇刺，22日逝世。",
+    "month": "3",
+    "sort": "0320",
+    "calendar": "solar",
+    "display": "1913年3月20日",
+    "wiki": {
+     "lang": "zh",
+     "title": "宋教仁",
+     "url": "https://zh.wikipedia.org/wiki/宋教仁"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "第一屆國會開幕。",
+    "month": "4",
+    "sort": "0408",
+    "calendar": "solar",
+    "display": "1913年4月8日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中华民国国会 (1913年—1925年)",
+     "url": "https://zh.wikipedia.org/wiki/中华民国国会_(1913年—1925年)"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "袁世凱政府未經國會同意，與五國銀行團簽訂善後大借款。",
+    "month": "4",
+    "sort": "0426",
+    "calendar": "solar",
+    "display": "1913年4月26日",
+    "wiki": {
+     "lang": "zh",
+     "title": "善後大借款",
+     "url": "https://zh.wikipedia.org/wiki/善後大借款"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "回紹興探望母親。",
     "month": "6",
     "sort": "0600",
     "calendar": "solar",
     "display": "1913年6月"
+   },
+   {
+    "src": "史事",
+    "text": "李烈鈞在江西宣布獨立討袁，二次革命爆發，兩個月內失敗。",
+    "month": "7",
+    "sort": "0712",
+    "calendar": "solar",
+    "display": "1913年7月12日",
+    "wiki": {
+     "lang": "zh",
+     "title": "二次革命",
+     "url": "https://zh.wikipedia.org/wiki/二次革命"
+    }
    },
    {
     "src": "蔡譜",
@@ -784,6 +1545,19 @@
     "calendar": "solar",
     "display": "1913年10月",
     "xcheck": "蔡譜把「嵇康」誤寫為「稽康」。"
+   },
+   {
+    "src": "史事",
+    "text": "國會選舉袁世凱為正式大總統；11月4日袁下令解散國民黨。",
+    "month": "10",
+    "sort": "1006",
+    "calendar": "solar",
+    "display": "1913年10月6日",
+    "wiki": {
+     "lang": "zh",
+     "title": "袁世凱",
+     "url": "https://zh.wikipedia.org/wiki/袁世凱"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）"
@@ -798,6 +1572,19 @@
   "xu": "<p>是年公餘研究佛經。</p>",
   "notes": [
    {
+    "src": "史事",
+    "text": "袁世凱下令解散國會；5月1日公布《中華民國約法》，改行總統制。",
+    "month": "1",
+    "sort": "0110",
+    "calendar": "solar",
+    "display": "1914年1月10日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中華民國約法",
+     "url": "https://zh.wikipedia.org/wiki/中華民國約法"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "起，開始研究佛學。",
     "month": "4",
@@ -805,6 +1592,32 @@
     "calendar": "solar",
     "display": "1914年4月",
     "xcheck": "許譜只說是年公餘研究佛經。"
+   },
+   {
+    "src": "史事",
+    "text": "孫中山在東京成立中華革命黨。",
+    "month": "7",
+    "sort": "0708",
+    "calendar": "solar",
+    "display": "1914年7月8日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中華革命黨",
+     "url": "https://zh.wikipedia.org/wiki/中華革命黨"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "日本對德宣戰，在山東龍口登陸；11月7日攻占青島。",
+    "month": "8",
+    "sort": "0823",
+    "calendar": "solar",
+    "display": "1914年8月23日",
+    "wiki": {
+     "lang": "zh",
+     "title": "青島戰役",
+     "url": "https://zh.wikipedia.org/wiki/青島戰役"
+    }
    },
    {
     "src": "蔡譜",
@@ -836,12 +1649,51 @@
     "display": "1915年1月"
    },
    {
+    "src": "史事",
+    "text": "日本向袁世凱政府提出「二十一條」，5月9日袁接受最後通牒，後被稱為「國恥日」。",
+    "month": "1",
+    "sort": "0118",
+    "calendar": "solar",
+    "display": "1915年1月18日",
+    "wiki": {
+     "lang": "zh",
+     "title": "二十一條",
+     "url": "https://zh.wikipedia.org/wiki/二十一條"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "被教育部任命為通俗教育研究會小說股主任。是年開始在公餘搜集、研究金石拓本，尤其注重漢代、六朝的畫像藝術。",
     "month": "9",
     "sort": "0900",
     "calendar": "solar",
     "display": "1915年9月"
+   },
+   {
+    "src": "史事",
+    "text": "陳獨秀在上海創辦《青年雜誌》，次年起改名《新青年》，新文化運動由此開始。",
+    "month": "9",
+    "sort": "0915",
+    "calendar": "solar",
+    "display": "1915年9月15日",
+    "wiki": {
+     "lang": "zh",
+     "title": "新青年",
+     "url": "https://zh.wikipedia.org/wiki/新青年"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "袁世凱接受帝位，25日蔡鍔等在雲南宣布獨立，護國戰爭爆發。",
+    "month": "12",
+    "sort": "1212",
+    "calendar": "solar",
+    "display": "1915年12月12日",
+    "wiki": {
+     "lang": "zh",
+     "title": "護國戰爭",
+     "url": "https://zh.wikipedia.org/wiki/護國戰爭"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）"
@@ -855,6 +1707,32 @@
   "age": 36,
   "xu": "<p>五月，移居會館補樹書屋。十二月，請假由津浦路歸省。是年仍蒐集研究造象及墓志拓本。</p>",
   "notes": [
+   {
+    "src": "史事",
+    "text": "袁世凱病死，黎元洪繼任總統，段祺瑞任國務總理。",
+    "month": "6",
+    "sort": "0606",
+    "calendar": "solar",
+    "display": "1916年6月6日",
+    "wiki": {
+     "lang": "zh",
+     "title": "袁世凱",
+     "url": "https://zh.wikipedia.org/wiki/袁世凱"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "日軍與奉軍在鄭家屯衝突（鄭家屯事件），日本藉機向中國提出要求。",
+    "month": "8",
+    "sort": "0813",
+    "calendar": "solar",
+    "display": "1916年8月13日",
+    "wiki": {
+     "lang": "zh",
+     "title": "鄭家屯事件",
+     "url": "https://zh.wikipedia.org/wiki/鄭家屯事件"
+    }
+   },
    {
     "src": "蔡譜",
     "text": "母親六十歲壽辰，請假回紹興。",
@@ -886,6 +1764,45 @@
     "xcheck": "許譜作「一月初」。"
    },
    {
+    "src": "史事",
+    "text": "胡適在《新青年》發表〈文學改良芻議〉，2月陳獨秀發表〈文學革命論〉，文學革命由此興起。",
+    "month": "1",
+    "sort": "0101",
+    "calendar": "solar",
+    "display": "1917年1月1日",
+    "wiki": {
+     "lang": "zh",
+     "title": "文學革命",
+     "url": "https://zh.wikipedia.org/wiki/文學革命"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "蔡元培到任北京大學校長，延聘陳獨秀、胡適等人。",
+    "month": "1",
+    "sort": "0104",
+    "calendar": "solar",
+    "display": "1917年1月4日",
+    "wiki": {
+     "lang": "zh",
+     "title": "蔡元培",
+     "url": "https://zh.wikipedia.org/wiki/蔡元培"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "張勳率辮子軍入京，擁溥儀復辟，12日被段祺瑞討平。",
+    "month": "7",
+    "sort": "0701",
+    "calendar": "solar",
+    "display": "1917年7月1日",
+    "wiki": {
+     "lang": "zh",
+     "title": "張勳復辟",
+     "url": "https://zh.wikipedia.org/wiki/張勳復辟"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "因張勳復辟，憤而離開教育部。",
     "month": "7",
@@ -903,6 +1820,32 @@
     "calendar": "solar",
     "display": "1917年7月16日",
     "diary": "1917-07-16"
+   },
+   {
+    "src": "史事",
+    "text": "北京政府對德奧宣戰。",
+    "month": "8",
+    "sort": "0814",
+    "calendar": "solar",
+    "display": "1917年8月14日",
+    "wiki": {
+     "lang": "zh",
+     "title": "第一次世界大戰對中國的影響",
+     "url": "https://zh.wikipedia.org/wiki/第一次世界大戰對中國的影響"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "孫中山在廣州就任海陸軍大元帥，發動護法運動。",
+    "month": "9",
+    "sort": "0910",
+    "calendar": "solar",
+    "display": "1917年9月10日",
+    "wiki": {
+     "lang": "zh",
+     "title": "護法運動",
+     "url": "https://zh.wikipedia.org/wiki/護法運動"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）"
@@ -925,6 +1868,32 @@
     "display": "1918年4月"
    },
    {
+    "src": "史事",
+    "text": "毛澤東、蔡和森等在長沙成立新民學會。",
+    "month": "4",
+    "sort": "0414",
+    "calendar": "solar",
+    "display": "1918年4月14日",
+    "wiki": {
+     "lang": "zh",
+     "title": "新民學會",
+     "url": "https://zh.wikipedia.org/wiki/新民學會"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "詩人、小說家蘇曼殊逝世。",
+    "month": "5",
+    "sort": "0502",
+    "calendar": "solar",
+    "display": "1918年5月2日",
+    "wiki": {
+     "lang": "zh",
+     "title": "蘇曼殊",
+     "url": "https://zh.wikipedia.org/wiki/蘇曼殊"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "寫論文〈我之節烈觀〉，抨擊舊禮教，8月發表於《新青年》。",
     "month": "7",
@@ -939,6 +1908,19 @@
     "sort": "0900",
     "calendar": "solar",
     "display": "1918年9月"
+   },
+   {
+    "src": "史事",
+    "text": "第一次世界大戰結束，北京舉行慶祝活動；教育部11月公布注音字母。",
+    "month": "11",
+    "sort": "1111",
+    "calendar": "solar",
+    "display": "1918年11月11日",
+    "wiki": {
+     "lang": "zh",
+     "title": "注音符號",
+     "url": "https://zh.wikipedia.org/wiki/注音符號"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）"
@@ -977,6 +1959,19 @@
     "display": "1919年4月"
    },
    {
+    "src": "史事",
+    "text": "北京學生因巴黎和會山東問題示威，五四運動爆發；6月28日中國代表拒簽《凡爾賽條約》。",
+    "month": "5",
+    "sort": "0504",
+    "calendar": "solar",
+    "display": "1919年5月4日",
+    "wiki": {
+     "lang": "zh",
+     "title": "五四運動",
+     "url": "https://zh.wikipedia.org/wiki/五四運動"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "小說〈明天〉寫成，10月刊於傅斯年主編的北京《新潮》月刊第二卷第一號。",
     "month": "6-7",
@@ -1010,6 +2005,19 @@
     "sort": "1000",
     "calendar": "solar",
     "display": "1919年10月"
+   },
+   {
+    "src": "史事",
+    "text": "孫中山將中華革命黨改組為中國國民黨。",
+    "month": "10",
+    "sort": "1010",
+    "calendar": "solar",
+    "display": "1919年10月10日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中國國民黨",
+     "url": "https://zh.wikipedia.org/wiki/中國國民黨"
+    }
    },
    {
     "src": "蔡譜",
@@ -1059,6 +2067,32 @@
     "calendar": "solar",
     "display": "1920年1月",
     "xcheck": "許譜同。"
+   },
+   {
+    "src": "史事",
+    "text": "教育部令國民學校改國文科為國語文，採用白話文。",
+    "month": "1",
+    "sort": "0112",
+    "calendar": "solar",
+    "display": "1920年1月12日",
+    "wiki": {
+     "lang": "zh",
+     "title": "白話文運動",
+     "url": "https://zh.wikipedia.org/wiki/白話文運動"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "直皖戰爭爆發，皖系數日內敗北。",
+    "month": "7",
+    "sort": "0714",
+    "calendar": "solar",
+    "display": "1920年7月14日",
+    "wiki": {
+     "lang": "zh",
+     "title": "直皖戰爭",
+     "url": "https://zh.wikipedia.org/wiki/直皖戰爭"
+    }
    },
    {
     "src": "蔡譜",
@@ -1116,6 +2150,19 @@
     "display": "1921年1月"
    },
    {
+    "src": "史事",
+    "text": "文學研究會在北京成立；7月創造社在東京成立。",
+    "month": "1",
+    "sort": "0104",
+    "calendar": "solar",
+    "display": "1921年1月4日",
+    "wiki": {
+     "lang": "zh",
+     "title": "文學研究會",
+     "url": "https://zh.wikipedia.org/wiki/文學研究會"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "重校《嵇康集》。",
     "month": "2-3",
@@ -1123,6 +2170,45 @@
     "calendar": "solar",
     "display": "1921年2–3月",
     "xcheck": "許譜同。"
+   },
+   {
+    "src": "史事",
+    "text": "外蒙古在蘇俄支持下成立人民政府，宣布獨立，北京政府不承認。",
+    "month": "7",
+    "sort": "0711",
+    "calendar": "solar",
+    "display": "1921年7月11日",
+    "wiki": {
+     "lang": "zh",
+     "title": "1921年蒙古革命",
+     "url": "https://zh.wikipedia.org/wiki/1921年蒙古革命"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "中國共產黨在上海召開第一次全國代表大會，宣告成立。",
+    "month": "7",
+    "sort": "0723",
+    "calendar": "solar",
+    "display": "1921年7月23日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中國共產黨第一次全國代表大會",
+     "url": "https://zh.wikipedia.org/wiki/中國共產黨第一次全國代表大會"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "翻譯家、思想家嚴復逝世。",
+    "month": "10",
+    "sort": "1027",
+    "calendar": "solar",
+    "display": "1921年10月27日",
+    "wiki": {
+     "lang": "zh",
+     "title": "嚴復",
+     "url": "https://zh.wikipedia.org/wiki/嚴復"
+    }
    },
    {
     "src": "蔡譜",
@@ -1152,6 +2238,32 @@
     "calendar": "solar",
     "display": "1922年2月",
     "xcheck": "許譜作「二月八月又校《嵇康集》」。"
+   },
+   {
+    "src": "史事",
+    "text": "上海學生成立「非基督教學生同盟」，各地隨之展開非基督教運動。",
+    "month": "3",
+    "sort": "0309",
+    "calendar": "solar",
+    "display": "1922年3月9日",
+    "wiki": {
+     "lang": "zh",
+     "title": "非基督教運動",
+     "url": "https://zh.wikipedia.org/wiki/非基督教運動"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "第一次直奉戰爭爆發，奉系戰敗；6月16日陳炯明叛變，孫中山離開廣州。",
+    "month": "4",
+    "sort": "0429",
+    "calendar": "solar",
+    "display": "1922年4月29日",
+    "wiki": {
+     "lang": "zh",
+     "title": "第一次直奉戰爭",
+     "url": "https://zh.wikipedia.org/wiki/第一次直奉戰爭"
+    }
    },
    {
     "src": "蔡譜",
@@ -1187,6 +2299,19 @@
     "display": "1922年11月"
    },
    {
+    "src": "史事",
+    "text": "北京政府公布新學制（壬戌學制），改行六三三制。",
+    "month": "11",
+    "sort": "1101",
+    "calendar": "solar",
+    "display": "1922年11月1日",
+    "wiki": {
+     "lang": "zh",
+     "title": "壬戌學制",
+     "url": "https://zh.wikipedia.org/wiki/壬戌學制"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "編成小說集《吶喊》，收1918至1922年的小說十五篇，並作〈自序〉。1930年1月第十三次印刷時抽去〈不周山〉，所收餘十四篇。",
     "month": "12",
@@ -1207,6 +2332,45 @@
   "age": 43,
   "xu": "<p>八月遷居磚塔胡同六十一號。九月小說第一集《吶喊》印成。十二月買阜成門內西三條胡同二十一號屋。同月，《中國小說史略》上卷印成。是年秋起，兼任北京大學，北京師範大學，北京女子高等師範學校及世界語專門學校講師。</p>",
   "notes": [
+   {
+    "src": "史事",
+    "text": "孫中山與蘇俄代表越飛發表聯合宣言，確定聯俄方針。",
+    "month": "1",
+    "sort": "0126",
+    "calendar": "solar",
+    "display": "1923年1月26日",
+    "wiki": {
+     "lang": "zh",
+     "title": "孫文越飛宣言",
+     "url": "https://zh.wikipedia.org/wiki/孫文越飛宣言"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "京漢鐵路工人大罷工被吳佩孚武力鎮壓（二七慘案）。",
+    "month": "2",
+    "sort": "0207",
+    "calendar": "solar",
+    "display": "1923年2月7日",
+    "wiki": {
+     "lang": "zh",
+     "title": "二七大罷工",
+     "url": "https://zh.wikipedia.org/wiki/二七大罷工"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "津浦鐵路列車在臨城被土匪劫持，中外旅客遭擄（臨城劫車案）。",
+    "month": "5",
+    "sort": "0506",
+    "calendar": "solar",
+    "display": "1923年5月6日",
+    "wiki": {
+     "lang": "zh",
+     "title": "臨城劫車案",
+     "url": "https://zh.wikipedia.org/wiki/臨城劫車案"
+    }
+   },
    {
     "src": "蔡譜",
     "text": "與周作人合譯的《現代日本小說集》由商務印書館出版。",
@@ -1231,6 +2395,19 @@
     "sort": "0900",
     "calendar": "solar",
     "display": "1923年9月"
+   },
+   {
+    "src": "史事",
+    "text": "曹錕以賄選當選總統。",
+    "month": "10",
+    "sort": "1005",
+    "calendar": "solar",
+    "display": "1923年10月5日",
+    "wiki": {
+     "lang": "zh",
+     "title": "曹錕賄選",
+     "url": "https://zh.wikipedia.org/wiki/曹錕賄選"
+    }
    },
    {
     "src": "蔡譜",
@@ -1263,6 +2440,19 @@
     "xcheck": "蔡譜把「天才」誤寫為「天子」。本站作品繫年據此由1923年改為1924年。"
    },
    {
+    "src": "史事",
+    "text": "中國國民黨第一次全國代表大會在廣州召開，確定聯俄、聯共、扶助農工，第一次國共合作形成。",
+    "month": "1",
+    "sort": "0120",
+    "calendar": "solar",
+    "display": "1924年1月20日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中國國民黨第一次全國代表大會",
+     "url": "https://zh.wikipedia.org/wiki/中國國民黨第一次全國代表大會"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "小說〈祝福〉、〈在酒樓上〉、〈幸福的家庭〉寫成。〈祝福〉3月刊於《東方雜誌》第二十一卷第六號；〈幸福的家庭〉3月刊於《婦女雜誌》第十卷第三號；〈在酒樓上〉5月刊於《小說月報》第十五卷第五號。",
     "month": "2",
@@ -1286,6 +2476,19 @@
     "calendar": "solar",
     "display": "1924年6月",
     "xcheck": "許譜亦作六月下卷印成。"
+   },
+   {
+    "src": "史事",
+    "text": "黃埔軍校舉行開學典禮，蔣介石任校長。",
+    "month": "6",
+    "sort": "0616",
+    "calendar": "solar",
+    "display": "1924年6月16日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中華民國陸軍軍官學校",
+     "url": "https://zh.wikipedia.org/wiki/中華民國陸軍軍官學校"
+    }
    },
    {
     "src": "蔡譜",
@@ -1314,6 +2517,19 @@
     "display": "1924年9月"
    },
    {
+    "src": "史事",
+    "text": "第二次直奉戰爭爆發；10月23日馮玉祥發動北京政變，囚曹錕。",
+    "month": "9",
+    "sort": "0915",
+    "calendar": "solar",
+    "display": "1924年9月15日",
+    "wiki": {
+     "lang": "zh",
+     "title": "第二次直奉戰爭",
+     "url": "https://zh.wikipedia.org/wiki/第二次直奉戰爭"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "譯畢日本廚川白村的《苦悶的象徵》，12月由北京新潮社出版。",
     "month": "10",
@@ -1323,12 +2539,38 @@
     "xcheck": "許譜亦作十月譯成。"
    },
    {
+    "src": "史事",
+    "text": "廣州商團事變，被國民政府鎮壓。",
+    "month": "10",
+    "sort": "1015",
+    "calendar": "solar",
+    "display": "1924年10月15日",
+    "wiki": {
+     "lang": "zh",
+     "title": "廣州商團事變",
+     "url": "https://zh.wikipedia.org/wiki/廣州商團事變"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "《語絲》週刊創刊，魯迅為發起人與主要撰稿人之一；創刊號刊出雜文〈論雷峰塔的倒掉〉。",
     "month": "11",
     "sort": "1100",
     "calendar": "solar",
     "display": "1924年11月"
+   },
+   {
+    "src": "史事",
+    "text": "馮玉祥部將溥儀逐出紫禁城。",
+    "month": "11",
+    "sort": "1105",
+    "calendar": "solar",
+    "display": "1924年11月5日",
+    "wiki": {
+     "lang": "zh",
+     "title": "北京政變",
+     "url": "https://zh.wikipedia.org/wiki/北京政變"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）"
@@ -1370,12 +2612,51 @@
     "display": "1925年3月"
    },
    {
+    "src": "史事",
+    "text": "孫中山在北京逝世。",
+    "month": "3",
+    "sort": "0312",
+    "calendar": "solar",
+    "display": "1925年3月12日",
+    "wiki": {
+     "lang": "zh",
+     "title": "孫中山",
+     "url": "https://zh.wikipedia.org/wiki/孫中山"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "小說〈高老夫子〉寫成，同月刊於《語絲》第二十六期；同月出席北京女子師範大學學生自治會召開的師生聯席會議，支持學生反對家長式統治。",
     "month": "5",
     "sort": "0500",
     "calendar": "solar",
     "display": "1925年5月"
+   },
+   {
+    "src": "史事",
+    "text": "上海英國巡捕向示威群眾開槍，五卅慘案發生，引發全國反帝運動與省港大罷工。",
+    "month": "5",
+    "sort": "0530",
+    "calendar": "solar",
+    "display": "1925年5月30日",
+    "wiki": {
+     "lang": "zh",
+     "title": "五卅運動",
+     "url": "https://zh.wikipedia.org/wiki/五卅運動"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "廣州國民政府成立。",
+    "month": "7",
+    "sort": "0701",
+    "calendar": "solar",
+    "display": "1925年7月1日",
+    "wiki": {
+     "lang": "zh",
+     "title": "國民政府",
+     "url": "https://zh.wikipedia.org/wiki/國民政府"
+    }
    },
    {
     "src": "蔡譜",
@@ -1422,6 +2703,19 @@
     "calendar": "solar",
     "display": "1925年10月",
     "flag": "《熱風》題記作於1925年11月3日，許譜作十一月印成，蔡譜十月之說待核。"
+   },
+   {
+    "src": "史事",
+    "text": "故宮博物院在北京成立。",
+    "month": "10",
+    "sort": "1010",
+    "calendar": "solar",
+    "display": "1925年10月10日",
+    "wiki": {
+     "lang": "zh",
+     "title": "故宮博物院",
+     "url": "https://zh.wikipedia.org/wiki/故宮博物院"
+    }
    },
    {
     "src": "蔡譜",
@@ -1479,6 +2773,45 @@
     "flag": "許譜稱避難至五月才回寓，與蔡譜「十餘日」不同，待核。"
    },
    {
+    "src": "史事",
+    "text": "北京學生為抗議列強最後通牒請願，遭段祺瑞政府衛隊開槍，死四十餘人（三一八慘案）。",
+    "month": "3",
+    "sort": "0318",
+    "calendar": "solar",
+    "display": "1926年3月18日",
+    "wiki": {
+     "lang": "zh",
+     "title": "三一八慘案",
+     "url": "https://zh.wikipedia.org/wiki/三一八慘案"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "蔣介石在廣州發動中山艦事件，收攬軍權。",
+    "month": "3",
+    "sort": "0320",
+    "calendar": "solar",
+    "display": "1926年3月20日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中山艦事件",
+     "url": "https://zh.wikipedia.org/wiki/中山艦事件"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "顧頡剛編《古史辨》第一冊出版。",
+    "month": "6",
+    "sort": "0600",
+    "calendar": "solar",
+    "display": "1926年6月",
+    "wiki": {
+     "lang": "zh",
+     "title": "古史辨",
+     "url": "https://zh.wikipedia.org/wiki/古史辨"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "起，逐日往中央公園，與齊宗頤同譯《小約翰》。",
     "month": "7",
@@ -1486,6 +2819,19 @@
     "calendar": "solar",
     "display": "1926年7月",
     "xcheck": "許譜同。"
+   },
+   {
+    "src": "史事",
+    "text": "國民革命軍在廣州誓師，北伐戰爭開始，蔣介石任總司令。",
+    "month": "7",
+    "sort": "0709",
+    "calendar": "solar",
+    "display": "1926年7月9日",
+    "wiki": {
+     "lang": "zh",
+     "title": "北伐戰爭",
+     "url": "https://zh.wikipedia.org/wiki/北伐戰爭"
+    }
    },
    {
     "src": "蔡譜",
@@ -1570,6 +2916,32 @@
     "xcheck": "許譜稱15日會議後辭職，蔡譜稱29日辭職；許譜作十月《野草》印成。"
    },
    {
+    "src": "史事",
+    "text": "蔣介石在上海發動清黨（四一二政變），18日另立南京國民政府，寧漢分裂。",
+    "month": "4",
+    "sort": "0412",
+    "calendar": "solar",
+    "display": "1927年4月12日",
+    "wiki": {
+     "lang": "zh",
+     "title": "四一二事變",
+     "url": "https://zh.wikipedia.org/wiki/四一二事變"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "王國維在北京頤和園投昆明湖自盡。",
+    "month": "6",
+    "sort": "0602",
+    "calendar": "solar",
+    "display": "1927年6月2日",
+    "wiki": {
+     "lang": "zh",
+     "title": "王國維",
+     "url": "https://zh.wikipedia.org/wiki/王國維"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "應邀在廣州暑期學術講演會講〈魏晉風度及文章與藥及酒之關係〉。",
     "month": "7",
@@ -1586,6 +2958,19 @@
     "calendar": "solar",
     "display": "1927年8月",
     "xcheck": "許譜作八月「開始編纂」。"
+   },
+   {
+    "src": "史事",
+    "text": "中共在南昌發動起義，9月9日又發動秋收起義。",
+    "month": "8",
+    "sort": "0801",
+    "calendar": "solar",
+    "display": "1927年8月1日",
+    "wiki": {
+     "lang": "zh",
+     "title": "南昌起義",
+     "url": "https://zh.wikipedia.org/wiki/南昌起義"
+    }
    },
    {
     "src": "蔡譜",
@@ -1613,6 +2998,32 @@
     "sort": "1200",
     "calendar": "solar",
     "display": "1927年12月"
+   },
+   {
+    "src": "史事",
+    "text": "蔣介石與宋美齡在上海結婚。",
+    "month": "12",
+    "sort": "1201",
+    "calendar": "solar",
+    "display": "1927年12月1日",
+    "wiki": {
+     "lang": "zh",
+     "title": "宋美齡",
+     "url": "https://zh.wikipedia.org/wiki/宋美齡"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "中共在廣州發動起義，三日失敗。",
+    "month": "12",
+    "sort": "1211",
+    "calendar": "solar",
+    "display": "1927年12月11日",
+    "wiki": {
+     "lang": "zh",
+     "title": "廣州起義",
+     "url": "https://zh.wikipedia.org/wiki/廣州起義"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）"
@@ -1645,12 +3056,51 @@
     "xcheck": "蔡譜把「鶴見祐輔」誤寫為「鶴見佑輔」。"
    },
    {
+    "src": "史事",
+    "text": "北伐軍與日軍在濟南衝突，日軍屠殺軍民（濟南慘案）。",
+    "month": "5",
+    "sort": "0503",
+    "calendar": "solar",
+    "display": "1928年5月3日",
+    "wiki": {
+     "lang": "zh",
+     "title": "濟南慘案",
+     "url": "https://zh.wikipedia.org/wiki/濟南慘案"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "與郁達夫合編的《奔流》月刊創刊。",
     "month": "6",
     "sort": "0600",
     "calendar": "solar",
     "display": "1928年6月"
+   },
+   {
+    "src": "史事",
+    "text": "張作霖乘火車遇炸，在皇姑屯重傷死亡。",
+    "month": "6",
+    "sort": "0604",
+    "calendar": "solar",
+    "display": "1928年6月4日",
+    "wiki": {
+     "lang": "zh",
+     "title": "皇姑屯事件",
+     "url": "https://zh.wikipedia.org/wiki/皇姑屯事件"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "國民政府改直隸省為河北省，北京改稱北平。",
+    "month": "6",
+    "sort": "0628",
+    "calendar": "solar",
+    "display": "1928年6月28日",
+    "wiki": {
+     "lang": "zh",
+     "title": "北平特別市",
+     "url": "https://zh.wikipedia.org/wiki/北平特別市"
+    }
    },
    {
     "src": "蔡譜",
@@ -1660,6 +3110,32 @@
     "calendar": "solar",
     "display": "1928年10月",
     "flag": "許譜作十一月《而已集》印成，蔡譜把十月出版、十一月印成並列，出版月份待核。"
+   },
+   {
+    "src": "史事",
+    "text": "國民政府通過《訓政綱領》，進入訓政時期。",
+    "month": "10",
+    "sort": "1003",
+    "calendar": "solar",
+    "display": "1928年10月3日",
+    "wiki": {
+     "lang": "zh",
+     "title": "訓政",
+     "url": "https://zh.wikipedia.org/wiki/訓政"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "張學良宣布東北易幟，歸順南京國民政府，全國形式統一。",
+    "month": "12",
+    "sort": "1229",
+    "calendar": "solar",
+    "display": "1928年12月29日",
+    "wiki": {
+     "lang": "zh",
+     "title": "東北易幟",
+     "url": "https://zh.wikipedia.org/wiki/東北易幟"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）"
@@ -1682,12 +3158,38 @@
     "display": "1929年1月"
    },
    {
+    "src": "史事",
+    "text": "梁啟超在北京逝世。",
+    "month": "1",
+    "sort": "0119",
+    "calendar": "solar",
+    "display": "1929年1月19日",
+    "wiki": {
+     "lang": "zh",
+     "title": "梁啟超",
+     "url": "https://zh.wikipedia.org/wiki/梁啟超"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "譯畢片上伸的論文〈現代新興文學的諸問題〉並作〈小引〉，4月由上海大江書鋪出版。",
     "month": "2",
     "sort": "0200",
     "calendar": "solar",
     "display": "1929年2月"
+   },
+   {
+    "src": "史事",
+    "text": "蔣桂戰爭爆發，蔣介石擊敗桂系。",
+    "month": "3",
+    "sort": "0300",
+    "calendar": "solar",
+    "display": "1929年3月",
+    "wiki": {
+     "lang": "zh",
+     "title": "蔣桂戰爭",
+     "url": "https://zh.wikipedia.org/wiki/蔣桂戰爭"
+    }
    },
    {
     "src": "蔡譜",
@@ -1707,6 +3209,19 @@
     "display": "1929年5月13日",
     "diary": "1929-05-13",
     "flag": "許譜把講演學校記為「第二師範學院、第一師範學院」，與蔡譜略異；日記5月13日、15日、6月3日、5日可證行程。"
+   },
+   {
+    "src": "史事",
+    "text": "中東路事件：中國收回中東鐵路，與蘇聯交戰，12月簽訂《伯力協定》。",
+    "month": "7",
+    "sort": "0700",
+    "calendar": "solar",
+    "display": "1929年7月",
+    "wiki": {
+     "lang": "zh",
+     "title": "中東路事件",
+     "url": "https://zh.wikipedia.org/wiki/中東路事件"
+    }
    },
    {
     "src": "蔡譜",
@@ -1744,6 +3259,19 @@
     "calendar": "solar",
     "display": "1929年12月",
     "xcheck": "許譜只記往暨南大學講演，未列題目。"
+   },
+   {
+    "src": "史事",
+    "text": "裴文中在北京周口店發現北京人頭蓋骨。",
+    "month": "12",
+    "sort": "1202",
+    "calendar": "solar",
+    "display": "1929年12月2日",
+    "wiki": {
+     "lang": "zh",
+     "title": "北京人",
+     "url": "https://zh.wikipedia.org/wiki/北京人"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）"
@@ -1792,6 +3320,19 @@
     "xcheck": "蔡譜只作「三月」；日記3月2日記往藝術大學參加左聯成立會，許譜亦作三月二日。"
    },
    {
+    "src": "史事",
+    "text": "中國左翼作家聯盟在上海成立，魯迅是發起人之一。",
+    "month": "3",
+    "sort": "0302",
+    "calendar": "solar",
+    "display": "1930年3月2日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中國左翼作家聯盟",
+     "url": "https://zh.wikipedia.org/wiki/中國左翼作家聯盟"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "得知被當局通緝，離寓暫避，至4月19日回寓。",
     "month": "3",
@@ -1809,6 +3350,19 @@
     "calendar": "solar",
     "display": "1930年5月",
     "xcheck": "許譜作五月十二日遷居。"
+   },
+   {
+    "src": "史事",
+    "text": "中原大戰爆發，蔣介石與馮玉祥、閻錫山交戰，11月結束。",
+    "month": "5",
+    "sort": "0500",
+    "calendar": "solar",
+    "display": "1930年5月",
+    "wiki": {
+     "lang": "zh",
+     "title": "中原大戰",
+     "url": "https://zh.wikipedia.org/wiki/中原大戰"
+    }
    },
    {
     "src": "蔡譜",
@@ -1855,6 +3409,19 @@
     "calendar": "solar",
     "display": "1930年12月",
     "flag": "許譜作1931年十一月「制本成」，出版日期說法不一，待核。"
+   },
+   {
+    "src": "史事",
+    "text": "國民政府軍對中央蘇區發動第一次圍剿，被紅軍擊破。",
+    "month": "12",
+    "sort": "1200",
+    "calendar": "solar",
+    "display": "1930年12月",
+    "wiki": {
+     "lang": "zh",
+     "title": "第一次反圍剿",
+     "url": "https://zh.wikipedia.org/wiki/第一次反圍剿"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）"
@@ -1896,6 +3463,19 @@
     "display": "1931年4月"
    },
    {
+    "src": "史事",
+    "text": "巴金開始在《時報》連載小說《激流》（後改名《家》）。",
+    "month": "4",
+    "sort": "0400",
+    "calendar": "solar",
+    "display": "1931年4月",
+    "wiki": {
+     "lang": "zh",
+     "title": "家 (小说)",
+     "url": "https://zh.wikipedia.org/wiki/家_(小说)"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "往日本人「婦女之友會」講演。",
     "month": "6",
@@ -1922,6 +3502,32 @@
     "display": "1931年9月"
    },
    {
+    "src": "史事",
+    "text": "日軍炸毀柳條湖鐵路，進攻瀋陽，九一八事變爆發。",
+    "month": "9",
+    "sort": "0918",
+    "calendar": "solar",
+    "display": "1931年9月18日",
+    "wiki": {
+     "lang": "zh",
+     "title": "九一八事變",
+     "url": "https://zh.wikipedia.org/wiki/九一八事變"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "中華蘇維埃共和國臨時中央政府在江西瑞金成立。",
+    "month": "11",
+    "sort": "1107",
+    "calendar": "solar",
+    "display": "1931年11月7日",
+    "wiki": {
+     "lang": "zh",
+     "title": "中華蘇維埃共和國",
+     "url": "https://zh.wikipedia.org/wiki/中華蘇維埃共和國"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "與友人合編《十字街頭》旬刊出版；作〈答北斗雜誌社問〉。",
     "month": "12",
@@ -1942,6 +3548,19 @@
   "xu": "<p>一月二十九日遇戰事，在火線中。次日避居內山書店。二月六日，由內山店友護送至英租界內山支店暫避。四月編一九二八及二九年短評，名曰：《三閒集》。編一九三○年至三一年雜文，名曰：《二心集》。五月自錄譯著書目。九月編譯新俄小說家二十八集上册訖，名曰：《豎琴》。編下册訖，名曰：《一天的工作》。十月排比《兩地書》。十一月九日，因母病赴平。同月二十二日起，在北京大學，輔仁大學，北平大學，女子文理學院，師範大學，中國大學等校講演。</p>",
   "notes": [
    {
+    "src": "史事",
+    "text": "日軍進攻上海閘北，一二八事變爆發，5月5日簽訂《淞滬停戰協定》。",
+    "month": "1",
+    "sort": "0128",
+    "calendar": "solar",
+    "display": "1932年1月28日",
+    "wiki": {
+     "lang": "zh",
+     "title": "一二八事變",
+     "url": "https://zh.wikipedia.org/wiki/一二八事變"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "因「一二八」戰事，住處受戰火威脅而離寓，暫避內山書店，至3月19日返寓。",
     "month": "1",
@@ -1957,6 +3576,19 @@
     "sort": "0200",
     "calendar": "solar",
     "display": "1932年2月"
+   },
+   {
+    "src": "史事",
+    "text": "日本扶植的「滿洲國」宣告成立，溥儀任執政。",
+    "month": "3",
+    "sort": "0301",
+    "calendar": "solar",
+    "display": "1932年3月1日",
+    "wiki": {
+     "lang": "zh",
+     "title": "滿洲國",
+     "url": "https://zh.wikipedia.org/wiki/滿洲國"
+    }
    },
    {
     "src": "蔡譜",
@@ -2033,6 +3665,19 @@
     "xcheck": "許譜作一月四日。"
    },
    {
+    "src": "史事",
+    "text": "日軍攻陷山海關，長城抗戰開始，5月31日簽訂《塘沽協定》。",
+    "month": "1",
+    "sort": "0103",
+    "calendar": "solar",
+    "display": "1933年1月3日",
+    "wiki": {
+     "lang": "zh",
+     "title": "長城抗戰",
+     "url": "https://zh.wikipedia.org/wiki/長城抗戰"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "作散文〈為了忘卻的記念〉；17日在宋慶齡寓所參加歡迎蕭伯納的午餐會。",
     "month": "2",
@@ -2040,6 +3685,32 @@
     "calendar": "solar",
     "display": "1933年2月",
     "xcheck": "許譜只記17日午餐會，未記此文。"
+   },
+   {
+    "src": "史事",
+    "text": "北平故宮博物院首批文物南遷。",
+    "month": "2",
+    "sort": "0206",
+    "calendar": "solar",
+    "display": "1933年2月6日",
+    "wiki": {
+     "lang": "zh",
+     "title": "故宮文物南遷",
+     "url": "https://zh.wikipedia.org/wiki/故宮文物南遷"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "國際聯盟大會通過決議，不承認滿洲國。",
+    "month": "2",
+    "sort": "0224",
+    "calendar": "solar",
+    "display": "1933年2月24日",
+    "wiki": {
+     "lang": "zh",
+     "title": "國際聯盟",
+     "url": "https://zh.wikipedia.org/wiki/國際聯盟"
+    }
    },
    {
     "src": "蔡譜",
@@ -2118,6 +3789,19 @@
     "xcheck": "許譜同。"
    },
    {
+    "src": "史事",
+    "text": "十九路軍在福建發動閩變，成立中華共和國人民革命政府，次年1月失敗。",
+    "month": "11",
+    "sort": "1120",
+    "calendar": "solar",
+    "display": "1933年11月20日",
+    "wiki": {
+     "lang": "zh",
+     "title": "閩變",
+     "url": "https://zh.wikipedia.org/wiki/閩變"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "為葛琴小說集《總退卻》作序；編定雜文集《南腔北調集》並作〈題記〉，次年3月由上海聯華書局以「同文書局」名義出版。",
     "month": "12",
@@ -2146,6 +3830,32 @@
     "calendar": "solar",
     "display": "1934年1月",
     "flag": "許譜稱《引玉集》1934年五月出版，蔡譜作三月，待核。"
+   },
+   {
+    "src": "史事",
+    "text": "沈從文小說《邊城》開始連載。",
+    "month": "1",
+    "sort": "0100",
+    "calendar": "solar",
+    "display": "1934年1月",
+    "wiki": {
+     "lang": "zh",
+     "title": "邊城",
+     "url": "https://zh.wikipedia.org/wiki/邊城"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "蔣介石在南昌發起新生活運動。",
+    "month": "2",
+    "sort": "0219",
+    "calendar": "solar",
+    "display": "1934年2月19日",
+    "wiki": {
+     "lang": "zh",
+     "title": "新生活運動",
+     "url": "https://zh.wikipedia.org/wiki/新生活運動"
+    }
    },
    {
     "src": "蔡譜",
@@ -2192,6 +3902,19 @@
     "xcheck": "許譜亦記八月編《譯文》創刊號。"
    },
    {
+    "src": "史事",
+    "text": "中央紅軍離開瑞金，開始長征。",
+    "month": "10",
+    "sort": "1000",
+    "calendar": "solar",
+    "display": "1934年10月",
+    "wiki": {
+     "lang": "zh",
+     "title": "長征",
+     "url": "https://zh.wikipedia.org/wiki/長征"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "為英文月刊作雜文〈中國文壇上的鬼魅〉。",
     "month": "11",
@@ -2229,6 +3952,19 @@
     "xcheck": "許譜亦記一月譯畢。"
    },
    {
+    "src": "史事",
+    "text": "中共中央在遵義召開會議，毛澤東進入領導核心。",
+    "month": "1",
+    "sort": "0100",
+    "calendar": "solar",
+    "display": "1935年1月",
+    "wiki": {
+     "lang": "zh",
+     "title": "遵義會議",
+     "url": "https://zh.wikipedia.org/wiki/遵義會議"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "開始翻譯果戈理《死魂靈》第一部，10月譯畢，11月由上海文化生活出版社出版；同月編選《中國新文學大系．小說二集》並作序，7月由上海良友圖書印刷公司出版。",
     "month": "2",
@@ -2263,6 +3999,19 @@
     "flag": "蔡譜稱共八篇，本站作品資料編為（一）至（九），數目待核。"
    },
    {
+    "src": "史事",
+    "text": "日本藉機迫使中國簽訂《何梅協定》，華北主權受損。",
+    "month": "6",
+    "sort": "0610",
+    "calendar": "solar",
+    "display": "1935年6月10日",
+    "wiki": {
+     "lang": "zh",
+     "title": "何梅協定",
+     "url": "https://zh.wikipedia.org/wiki/何梅協定"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "為所譯高爾基《俄羅斯的童話》作〈小引〉，10月由上海文化生活出版社出版。",
     "month": "8",
@@ -2270,6 +4019,19 @@
     "calendar": "solar",
     "display": "1935年8月",
     "xcheck": "許譜作九月印成。"
+   },
+   {
+    "src": "史事",
+    "text": "中共發表〈為抗日救國告全體同胞書〉（八一宣言）。",
+    "month": "8",
+    "sort": "0801",
+    "calendar": "solar",
+    "display": "1935年8月1日",
+    "wiki": {
+     "lang": "zh",
+     "title": "八一宣言",
+     "url": "https://zh.wikipedia.org/wiki/八一宣言"
+    }
    },
    {
     "src": "蔡譜",
@@ -2280,6 +4042,19 @@
     "display": "1935年11月"
    },
    {
+    "src": "史事",
+    "text": "國民政府實行幣制改革，發行法幣，廢除銀本位。",
+    "month": "11",
+    "sort": "1104",
+    "calendar": "solar",
+    "display": "1935年11月4日",
+    "wiki": {
+     "lang": "zh",
+     "title": "法幣",
+     "url": "https://zh.wikipedia.org/wiki/法幣"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "作文藝評論〈雜談小品文〉；歷史小說〈采薇〉、〈出關〉、〈起死〉寫成，與〈補天〉、〈奔月〉、〈鑄劍〉、〈理水〉、〈非攻〉合編為《故事新編》，作序，1936年1月由上海文化生活出版社初版，收1922至1935年的歷史小說八篇。同月作《且介亭雜文》序及附記、《且介亭雜文二集》序及後記，並著手編《集外集拾遺》，因病中止。",
     "month": "12",
@@ -2287,6 +4062,19 @@
     "calendar": "solar",
     "display": "1935年12月",
     "xcheck": "許譜十二月只記編《海上述林》上卷及整理《死魂靈百圖》並作序，未提雜文集序。"
+   },
+   {
+    "src": "史事",
+    "text": "北平學生為抗議華北自治遊行，一二九運動爆發。",
+    "month": "12",
+    "sort": "1209",
+    "calendar": "solar",
+    "display": "1935年12月9日",
+    "wiki": {
+     "lang": "zh",
+     "title": "一二九運動",
+     "url": "https://zh.wikipedia.org/wiki/一二九運動"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）"
@@ -2335,6 +4123,19 @@
     "display": "1936年4月"
    },
    {
+    "src": "史事",
+    "text": "國民黨元老胡漢民逝世。",
+    "month": "5",
+    "sort": "0512",
+    "calendar": "solar",
+    "display": "1936年5月12日",
+    "wiki": {
+     "lang": "zh",
+     "title": "胡漢民",
+     "url": "https://zh.wikipedia.org/wiki/胡漢民"
+    }
+   },
+   {
     "src": "蔡譜",
     "text": "病情再發，醫生診為胃病，此後持續發熱；31日經史沫特萊介紹美國鄧醫生診斷，病勢很危險。",
     "month": "5",
@@ -2350,6 +4151,32 @@
     "sort": "0600",
     "calendar": "solar",
     "display": "1936年6月"
+   },
+   {
+    "src": "史事",
+    "text": "陳濟棠、李宗仁在廣東、廣西以「抗日」名義反蔣，兩廣事變，9月解決。",
+    "month": "6",
+    "sort": "0601",
+    "calendar": "solar",
+    "display": "1936年6月1日",
+    "wiki": {
+     "lang": "zh",
+     "title": "兩廣事變",
+     "url": "https://zh.wikipedia.org/wiki/兩廣事變"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "章炳麟在蘇州逝世，魯迅後有〈關於太炎先生二三事〉。",
+    "month": "6",
+    "sort": "0614",
+    "calendar": "solar",
+    "display": "1936年6月14日",
+    "wiki": {
+     "lang": "zh",
+     "title": "章太炎",
+     "url": "https://zh.wikipedia.org/wiki/章太炎"
+    }
    },
    {
     "src": "蔡譜",
@@ -2384,6 +4211,32 @@
     "calendar": "solar",
     "display": "1936年10月19日",
     "xcheck": "許譜亦記上午五時二十五分。"
+   },
+   {
+    "src": "史事",
+    "text": "紅軍三大主力在甘肅會寧、將台堡會師，長征結束。",
+    "month": "10",
+    "sort": "1022",
+    "calendar": "solar",
+    "display": "1936年10月22日",
+    "wiki": {
+     "lang": "zh",
+     "title": "長征",
+     "url": "https://zh.wikipedia.org/wiki/長征"
+    }
+   },
+   {
+    "src": "史事",
+    "text": "張學良、楊虎城在西安扣留蔣介石，25日蔣獲釋，促成國共合作抗日（西安事變）。",
+    "month": "12",
+    "sort": "1212",
+    "calendar": "solar",
+    "display": "1936年12月12日",
+    "wiki": {
+     "lang": "zh",
+     "title": "西安事變",
+     "url": "https://zh.wikipedia.org/wiki/西安事變"
+    }
    }
   ],
   "xuSource": "據中文馬克思主義文庫錄入本（簡體）轉繁體，已校正明顯的錄入錯字；已據一九三八年版第二十卷附錄（Commons 掃描第 635–656 頁）對校，用字、標點依原書（保留舊式用字與『』引號）"

@@ -96,6 +96,7 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
 .note-list .when { color: var(--ink-2); font-size: .9rem; }
 .note-list .cal { font-family: var(--sans); font-size: .7rem; margin-left: .35rem; padding: 0 .25rem; border: 1px solid var(--line); border-radius: 2px; }
 .xcheck { grid-column: 2; font-family: var(--sans); font-size: .78rem; color: var(--ink-2); }
+.basis { grid-column: 2; font-family: var(--sans); font-size: .78rem; color: var(--ink-2); }
 .flag { grid-column: 2; font-family: var(--sans); font-size: .78rem; color: var(--red); }
 .legend { font-family: var(--sans); font-size: .78rem; color: var(--ink-2); }
 .legend b { color: var(--red); font-weight: 400; border: 1px solid var(--line); padding: 0 .2rem; }
@@ -152,7 +153,7 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
   .note-list li { grid-template-columns: 1fr; }
   .work-meta { grid-template-columns: 3rem 1fr; }
   .note-list li { grid-template-columns: 1fr; }
-  .flag, .xcheck { grid-column: 1; }
+  .flag, .xcheck, .basis { grid-column: 1; }
   .year-title { font-size: 1.25rem; }
   .year-title .y { font-size: 1.9rem; }
 }
