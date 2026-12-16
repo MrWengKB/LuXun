@@ -21,7 +21,7 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 THRESHOLD = 30
 # 含別名字串、但不是人的詞：先行遮蔽
-MASK = ["《母親》", "內山書店", "丸善"]
+MASK = ["《母親》", "內山書店", "丸善", "寄野草書屋"]
 # 有歧義而不加連結的別名（仍計入統計）：協和＝醫院亦有、子英／子元／雪村／玉生／壽山 常見於他處、季上為異寫
 NOLINK = {"協和", "子英", "子元", "雪村", "玉生", "壽山", "季上", "谷青", "和森", "蔡先生", "楊律師", "二弟婦", "三弟婦"}
 
@@ -127,6 +127,7 @@ def write_review(people, res):
         "threshold": THRESHOLD,
         "pending": [dict(cnt(p), note=p.get("note", "")) for p in people if p["cat"] == "pending"],
         "unidentified": [cnt(p) for p in people if (p.get("note") or "").startswith("待查") and res[p["id"]]["n"] >= THRESHOLD],
+        "checked_by_index": [{"name": p["name"], "audit": p["audit"]} for p in people if p.get("audit")],
         "nolink": sorted(nolink, key=lambda x: -x["n"]),
         "review": [
             {"item": "日記「三弟婦」", "note": "1927 年前暫歸羽太芳子，1927 年起歸王蘊如；依日記語境判斷，待核"},
@@ -135,7 +136,8 @@ def write_review(people, res):
             {"item": "明甫→沈雁冰", "note": "據書信十七封日期逐一對應，已歸併；「保宗」（方保宗）不歸沈雁冰"},
             {"item": "阿芷→葉紫", "note": "據書信十封中八封日期對應，已歸併"},
             {"item": "修甫→黨家斌；楊律師→楊鏗；宋知方→宋崇義；和森→阮和孫；耳耶→聶紺弩", "note": "據日記上下文或書信日期歸併，其中宋知方、耳耶僅單例書信佐證，待核"},
-            {"item": "淑卿、季野", "note": "輔助資料稱為許羨蘇、李霽野；日記中兩名與對方並行出現，證據不足，未歸併"},
+            {"item": "淑卿、季野", "note": "經 2005 年版卷十七人物注釋索引核對：淑卿＝許羨蘇、季野＝李霽野，已歸併（先前日記語境不足以判斷，以索引為準）"},
+            {"item": "百度百科", "note": "baike.baidu.com 抓取時回傳安全驗證頁，未繞過；許羨蘇等條目未能讀取"},
             {"item": "「王立峨」", "note": "原誤標；日記只有「廖立峨」「立峨」，已改"},
             {"item": "陳子英／子英", "note": "「子英」單稱暫歸陳子英，日記內只連「陳子英」全名"},
         ],
