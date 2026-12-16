@@ -6,8 +6,9 @@
   "year": 1903,
   "yearBasis": "estimated",
   "vol1938": 11,
-  "note": "據蔡譜／書目事實；《月界旅行》辨言見補遺‧譯文序跋",
-  "publisherNote": "1903年東京進化社初版（據日譯本重譯）"
+  "note": "1903年10月東京進化社出版（蔡譜）；許譜記是年秋譯畢",
+  "publisherNote": "1903年東京進化社初版（據日譯本重譯）",
+  "date": "1903-10"
  },
  {
   "id": "tr-02",
@@ -16,8 +17,9 @@
   "year": 1903,
   "yearBasis": "estimated",
   "vol1938": 11,
-  "note": "譯成年待核",
-  "publisherNote": "1906年南京啟新書局初版（據日譯本重譯）"
+  "note": "前兩回載於1903年12月《浙江潮》第十期（蔡譜）；全譯本1906年出版",
+  "publisherNote": "1906年南京啟新書局初版（據日譯本重譯）",
+  "date": "1903-12"
  },
  {
   "id": "tr-03",
@@ -65,29 +67,31 @@
   "id": "tr-06",
   "title": "工人綏惠略夫",
   "author": "（俄）阿爾志跋綏夫",
-  "year": 1921,
-  "yearBasis": "published",
+  "year": 1920,
+  "yearBasis": "written",
   "vol1938": 11,
-  "note": "據《魯迅譯著書目》列於1921年",
+  "note": "譯成於1920年10月（許譜、蔡譜）；《魯迅譯著書目》列於1921年，為出版年",
   "published": {
    "year": 1921,
    "publisher": "商務印書館《文學研究會叢書》，後歸北新書局《未名叢刊》"
   },
-  "publisherNote": "商務印書館《文學研究會叢書》，後歸北新書局《未名叢刊》"
+  "publisherNote": "商務印書館《文學研究會叢書》，後歸北新書局《未名叢刊》",
+  "date": "1920-10"
  },
  {
   "id": "tr-07",
   "title": "一個青年的夢",
   "author": "（日）武者小路實篤",
-  "year": 1922,
-  "yearBasis": "published",
+  "year": 1920,
+  "yearBasis": "written",
   "vol1938": 12,
-  "note": "據《魯迅譯著書目》列於1922年；1919—1920年已在期刊連載（待核）",
+  "note": "譯成於1920年1月（許譜、蔡譜）；1922年商務印書館出版",
   "published": {
    "year": 1922,
    "publisher": "商務印書館《文學研究會叢書》，後歸北新書局《未名叢刊》"
   },
-  "publisherNote": "商務印書館《文學研究會叢書》，後歸北新書局《未名叢刊》"
+  "publisherNote": "商務印書館《文學研究會叢書》，後歸北新書局《未名叢刊》",
+  "date": "1920-01"
  },
  {
   "id": "tr-08",
@@ -107,15 +111,16 @@
   "id": "tr-09",
   "title": "桃色的雲",
   "author": "（俄）愛羅先珂",
-  "year": 1923,
-  "yearBasis": "published",
+  "year": 1922,
+  "yearBasis": "written",
   "vol1938": 12,
-  "note": "",
+  "note": "譯成於1922年5月（許譜、蔡譜）；次年出版",
   "published": {
    "year": 1923,
    "publisher": "北新書局《未名叢刊》（初版北京新潮社）"
   },
-  "publisherNote": "北新書局《未名叢刊》（初版北京新潮社）"
+  "publisherNote": "北新書局《未名叢刊》（初版北京新潮社）",
+  "date": "1922-05"
  },
  {
   "id": "tr-10",
@@ -124,40 +129,43 @@
   "year": 1924,
   "yearBasis": "published",
   "vol1938": 13,
-  "note": "譯成於1924年",
+  "note": "譯畢於1924年10月；12月由新潮社出版（蔡譜）",
   "published": {
    "year": 1924,
    "publisher": "北新書局《未名叢刊》"
   },
-  "publisherNote": "北新書局《未名叢刊》"
+  "publisherNote": "北新書局《未名叢刊》",
+  "date": "1924-10"
  },
  {
   "id": "tr-11",
   "title": "出了象牙之塔",
   "author": "（日）廚川白村",
-  "year": 1926,
-  "yearBasis": "published",
+  "year": 1925,
+  "yearBasis": "written",
   "vol1938": 13,
-  "note": "據《魯迅譯著書目》列於1926年",
+  "note": "譯成於1925年12月（許譜、蔡譜），蔡譜並記12月未名社出版",
   "published": {
    "year": 1926,
    "publisher": "未名社《未名叢刊》，後歸北新書局"
   },
-  "publisherNote": "未名社《未名叢刊》，後歸北新書局"
+  "publisherNote": "未名社《未名叢刊》，後歸北新書局",
+  "date": "1925-12"
  },
  {
   "id": "tr-12",
   "title": "思想·山水·人物",
   "author": "（日）鶴見祐輔",
   "year": 1928,
-  "yearBasis": "published",
+  "yearBasis": "written",
   "vol1938": 13,
-  "note": "選譯",
+  "note": "譯畢於1928年4月；1929年5月由北新書局出版（蔡譜）",
   "published": {
    "year": 1928,
    "publisher": "北新書局"
   },
-  "publisherNote": "北新書局"
+  "publisherNote": "北新書局",
+  "date": "1928-04"
  },
  {
   "id": "tr-13",
@@ -194,12 +202,13 @@
   "year": 1935,
   "yearBasis": "published",
   "vol1938": 14,
-  "note": "1935年1月譯畢",
+  "note": "1935年1月譯畢（許譜、蔡譜）；7月由生活書店出版",
   "published": {
    "year": 1935,
    "publisher": "生活書店"
   },
-  "publisherNote": "生活書店"
+  "publisherNote": "生活書店",
+  "date": "1935-01"
  },
  {
   "id": "tr-16",
@@ -233,29 +242,31 @@
   "id": "tr-18",
   "title": "近代美術史潮論",
   "author": "（日）板垣鷹穗",
-  "year": 1929,
-  "yearBasis": "published",
+  "year": 1928,
+  "yearBasis": "written",
   "vol1938": 15,
-  "note": "1938年版題作《近代美術思潮論》",
+  "note": "譯畢於1928年2月；1929年由北新書局出版（蔡譜）；1938年版題作《近代美術思潮論》",
   "published": {
    "year": 1929,
    "publisher": "北新書局"
   },
-  "publisherNote": "北新書局"
+  "publisherNote": "北新書局",
+  "date": "1928-02"
  },
  {
   "id": "tr-19",
   "title": "藝術論（盧那卡爾斯基）",
   "author": "（蘇聯）盧那卡爾斯基",
   "year": 1929,
-  "yearBasis": "published",
+  "yearBasis": "written",
   "vol1938": 15,
-  "note": "",
+  "note": "譯畢於1929年4月；6月由大江書鋪出版（蔡譜）",
   "published": {
    "year": 1929,
    "publisher": "大江書鋪《文藝理論小叢書》"
   },
-  "publisherNote": "大江書鋪《文藝理論小叢書》"
+  "publisherNote": "大江書鋪《文藝理論小叢書》",
+  "date": "1929-04"
  },
  {
   "id": "tr-20",
@@ -276,42 +287,45 @@
   "title": "藝術論（蒲力汗諾夫）",
   "author": "（俄）普列漢諾夫",
   "year": 1930,
-  "yearBasis": "published",
+  "yearBasis": "written",
   "vol1938": 17,
-  "note": "",
+  "note": "譯完於1930年5月；7月由光華書局出版（蔡譜）",
   "published": {
    "year": 1930,
    "publisher": "光華書局《科學的藝術論叢書》"
   },
-  "publisherNote": "光華書局《科學的藝術論叢書》"
+  "publisherNote": "光華書局《科學的藝術論叢書》",
+  "date": "1930-05"
  },
  {
   "id": "tr-22",
   "title": "現代新興文學的諸問題",
   "author": "（日）片上伸",
   "year": 1929,
-  "yearBasis": "published",
+  "yearBasis": "written",
   "vol1938": 17,
-  "note": "",
+  "note": "譯畢於1929年2月；4月由大江書鋪出版（蔡譜）",
   "published": {
    "year": 1929,
    "publisher": "大江書鋪《文藝理論小叢書》（書目作《無產階級文學的理論與實際》）"
   },
-  "publisherNote": "大江書鋪《文藝理論小叢書》（書目作《無產階級文學的理論與實際》）"
+  "publisherNote": "大江書鋪《文藝理論小叢書》（書目作《無產階級文學的理論與實際》）",
+  "date": "1929-02"
  },
  {
   "id": "tr-23",
   "title": "文藝與批評",
   "author": "（蘇聯）盧那卡爾斯基",
-  "year": 1930,
-  "yearBasis": "published",
+  "year": 1929,
+  "yearBasis": "written",
   "vol1938": 17,
-  "note": "",
+  "note": "譯畢於1929年8月；10月由水沫書店出版（蔡譜、許譜）",
   "published": {
    "year": 1930,
    "publisher": "水沫書店"
   },
-  "publisherNote": "水沫書店"
+  "publisherNote": "水沫書店",
+  "date": "1929-08"
  },
  {
   "id": "tr-24",
@@ -332,24 +346,26 @@
   "title": "十月",
   "author": "（蘇聯）雅各武萊夫",
   "year": 1930,
-  "yearBasis": "estimated",
+  "yearBasis": "written",
   "vol1938": 18,
-  "note": "1930年譯畢，年份據書目",
-  "publisherNote": "神州國光社收稿；後由大江書鋪出版"
+  "note": "譯畢於1930年8月（蔡譜、許譜）；1933年2月由神州國光社出版",
+  "publisherNote": "神州國光社收稿；後由大江書鋪出版",
+  "date": "1930-08"
  },
  {
   "id": "tr-26",
   "title": "毀滅",
   "author": "（蘇聯）法捷耶夫",
-  "year": 1931,
-  "yearBasis": "published",
+  "year": 1930,
+  "yearBasis": "written",
   "vol1938": 18,
-  "note": "",
+  "note": "譯成於1930年12月（蔡譜）；1931年9月由大江書鋪出版",
   "published": {
    "year": 1931,
    "publisher": "三閒書屋"
   },
-  "publisherNote": "三閒書屋"
+  "publisherNote": "三閒書屋",
+  "date": "1930-12"
  },
  {
   "id": "tr-27",
@@ -379,25 +395,31 @@
   "id": "tr-29",
   "title": "豎琴",
   "author": "（蘇聯等短篇小說）",
-  "year": 1933,
-  "yearBasis": "published",
+  "year": 1932,
+  "yearBasis": "written",
   "vol1938": 19,
-  "note": "初版年待核",
+  "note": "1932年9月編訖並作前記、後記（蔡譜、許譜）；1933年由良友圖書公司出版",
   "published": {
    "year": 1933,
    "publisher": "良友圖書印刷公司"
   },
-  "publisherNote": "良友圖書印刷公司"
+  "publisherNote": "良友圖書印刷公司",
+  "date": "1932-09"
  },
  {
   "id": "tr-30",
   "title": "一天的工作",
   "author": "（蘇聯短篇小說）",
-  "year": 1933,
-  "yearBasis": "estimated",
+  "year": 1932,
+  "yearBasis": "written",
   "vol1938": 19,
-  "note": "初版年待核，暫繫1933",
-  "publisherNote": ""
+  "note": "1932年9月編訖並作前記、後記（蔡譜、許譜）；1933年由良友圖書公司出版",
+  "publisherNote": "",
+  "date": "1932-09",
+  "published": {
+   "year": 1933,
+   "publisher": "1933年上海良友圖書公司"
+  }
  },
  {
   "id": "tr-31",
