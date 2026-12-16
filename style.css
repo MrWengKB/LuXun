@@ -326,9 +326,9 @@ em.pick { font-style: normal; text-emphasis: filled dot; text-emphasis-position:
 .shu-addr{padding-left:1.2em}
 
 /* 日記首頁年份彈窗：月份四行三欄 */
-.ym-pop { position: absolute; top: 100%; left: 0; z-index: 20; margin-top: .3rem; padding: .6rem; width: 15rem; max-width: calc(100vw - 16px); background: var(--paper); border: 1px solid var(--line); border-radius: 4px; box-shadow: 0 4px 16px rgba(0,0,0,.18); font-family: var(--sans); }
+.ym-pop { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 50; margin: 0; padding: .6rem; width: 22rem; max-width: calc(100vw - 16px); max-height: calc(100vh - 16px); max-height: calc(100dvh - 16px); overflow-y: auto; box-sizing: border-box; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 0 0 100vmax rgba(0,0,0,.3), 0 4px 16px rgba(0,0,0,.25); font-family: var(--sans); }
 .ym-pop[hidden] { display: none; }
-.ym-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem; }
+.ym-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; }
 .diary-years .ym-grid a, .ym-grid .off { display: block; padding: .6rem 0; min-height: 2.75rem; box-sizing: border-box; text-align: center; border: 1px solid var(--line); border-radius: 3px; text-decoration: none; }
 .ym-grid .off { color: #aaa; background: #f6f6f6; cursor: default; }
 .ym-grid a:hover, .ym-grid a:focus-visible { background: var(--paper-2); border-color: var(--red); }

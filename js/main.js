@@ -77,10 +77,10 @@ document.addEventListener('click', function (e) {
   if (open) { cur.removeAttribute('hidden'); a.setAttribute('aria-expanded', 'true'); a.classList.add('open'); }
 });
 
-// 日記首頁：點年份彈出月份選單（四行三欄）；點外面、再點年份或按 Esc 關閉；年頁由彈窗內連結進入
+// 日記首頁：點年份彈出月份選單（三行四欄、視窗居中）；點外面、再點年份或按 Esc 關閉；年頁由彈窗內連結進入
 (function () {
   function closeAll(focusBack) {
-    document.querySelectorAll('.ym-pop').forEach(function (x) { x.setAttribute('hidden', ''); x.style.left = ''; });
+    document.querySelectorAll('.ym-pop').forEach(function (x) { x.setAttribute('hidden', '');  });
     document.querySelectorAll('.diary-years a[data-ym]').forEach(function (x) {
       if (focusBack && x.classList.contains('open')) x.focus();
       x.setAttribute('aria-expanded', 'false'); x.classList.remove('open');
@@ -95,9 +95,6 @@ document.addEventListener('click', function (e) {
     closeAll(false);
     if (!open) return;
     pop.removeAttribute('hidden'); a.setAttribute('aria-expanded', 'true'); a.classList.add('open');
-    var li = a.parentNode.getBoundingClientRect(), w = pop.offsetWidth, vw = document.documentElement.clientWidth;
-    var left = Math.max(8 - li.left, Math.min(0, vw - 8 - w - li.left));
-    pop.style.left = left + 'px';
     var first = pop.querySelector('.ym-grid a'); if (first) first.focus({ preventScroll: true });
   });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(true); });
