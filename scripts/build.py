@@ -22,7 +22,7 @@ import lxcal  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-SITE_TITLE = "魯迅全集及年譜"
+SITE_TITLE = "寒星闇故園"
 GA_ID = "G-LVJJ4GY9FC"
 
 KIND_ORDER = ["小說", "散文", "散文詩", "雜文", "詩", "學術", "輯校", "序跋", "書信", "譯作"]
