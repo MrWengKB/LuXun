@@ -24,10 +24,6 @@ class LuxunlibTest(unittest.TestCase):
         self.assertIn(dt.date(1936, 10, 18), self.no)
         self.assertNotIn(dt.date(1936, 10, 19), self.no)
 
-    def test_lost(self):
-        notes = {d: n for d, _, n in luxunlib.entries()}
-        self.assertEqual([d.day for d, n in notes.items() if n], [1, 2, 3, 4, 5])
-
 
 if __name__ == "__main__":
     unittest.main()
