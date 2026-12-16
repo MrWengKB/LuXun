@@ -4,11 +4,16 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 ROOT = Path(__file__).resolve().parent.parent
 src = Image.open(ROOT / "assets/src/luxun-portrait-woodcut.png").convert("RGB")
-# 臉部偏上（原木刻構圖）；邊框墨線（y<30）以板面米白補底，頭髮之上留一點空白
+# 臉部偏上（原木刻構圖）；頭髮之上補一段與背景同質的斜線紋（取自左側背景），頭髮不貼圓邊
 cx, cy, r = 770, 480, 468
-cream = src.getpixel((700, 5))
 canvas = src.copy()
-ImageDraw.Draw(canvas).rectangle((0, 0, src.width, 30), fill=cream)
+patch = src.crop((60, 42, 460, 82))  # 左上背景斜線紋，高 40
+x = 30
+flip = False
+while x < src.width - 30:
+    canvas.paste(patch.transpose(Image.FLIP_LEFT_RIGHT) if flip else patch, (x, 0))
+    x += patch.width
+    flip = not flip
 sq = canvas.crop((cx - r, cy - r, cx + r, cy + r))
 for size in (96, 192, 384):
     big = sq.resize((size * 4, size * 4), Image.LANCZOS)
