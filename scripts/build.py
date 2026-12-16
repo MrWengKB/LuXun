@@ -174,7 +174,8 @@ class Site:
                                trim_blocks=True, lstrip_blocks=True)
         self.env.filters["date"] = fmt_date
         self.env.filters["md"] = fmt_md
-        self.env.globals.update(MAINJS_V=hashlib.md5(open(os.path.join(ROOT, "js", "main.js"), "rb").read()).hexdigest()[:8], SITE_TITLE=SITE_TITLE, GA_ID=GA_ID, BASIS_MARK=BASIS_MARK,
+        self.env.globals.update(MAINJS_V=hashlib.md5(open(os.path.join(ROOT, "js", "main.js"), "rb").read()).hexdigest()[:8],
+            SEARCHJS_V=hashlib.md5(open(os.path.join(ROOT, "js", "search.js"), "rb").read()).hexdigest()[:8], SITE_TITLE=SITE_TITLE, GA_ID=GA_ID, BASIS_MARK=BASIS_MARK,
                                 BASIS_NAME=BASIS_NAME, script_label=script_label, SCRIPT_LABEL=SCRIPT_LABEL, FIRST=lxcal.FIRST_YEAR, LAST=lxcal.LAST_YEAR)
         self.written: list[str] = []
         self.chars: set[str] = set()

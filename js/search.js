@@ -27,7 +27,7 @@
   // 簡繁通檢：索引存的是繁體正文。查詢中的每個字展開成「自身＋本站出現過、可化為該字的繁體字」，
   // 各種寫法分別查，結果合併去重（輸入繁體字只查該字，輸入簡體字連同對應各繁體字一併查）。
   function expand(q) {
-    var words = q.split(/\s+/).filter(Boolean);
+    var words = q.replace(/["“”「」]/g, " ").split(/\s+/).filter(Boolean);
     var slots = [];
     words.forEach(function (w, wi) {
       if (wi) slots.push(null);
@@ -44,14 +44,15 @@
       if (best < 0) break;
       slots[best] = slots[best].slice(0, slots[best].length - 1);
     }
-    var out = [""];
+    // 每個詞加引號 → Pagefind 做整詞連續匹配（否則 CJK 會拆成單字、各字散在頁面任何處即算符合）
+    var out = ['"'];
     slots.forEach(function (a) {
-      if (!a) { out = out.map(function (x) { return x + " "; }); return; }
+      if (!a) { out = out.map(function (x) { return x + '" "'; }); return; }
       var next = [];
       out.forEach(function (x) { a.forEach(function (c) { next.push(x + c); }); });
       out = next;
     });
-    return out;
+    return out.map(function (x) { return x + '"'; });
   }
 
   function searchAll(pf, q) {
