@@ -74,7 +74,7 @@
 {% if y.year >= 1912 %}
 <section class="diary-link-box">
   <h2>本年日記</h2>
-  {% if diary %}<p><a href="../diary/{{ y.year }}.html">魯迅日記 {{ y.year }} 年</a>{% if not diary_n %}（正文正在解析掃描中，將陸續補入）{% elif y.year == 1916 %}（4 月 13—30 日正在解析掃描中）{% endif %}{% if y.year == 1922 %}（原稿已佚，現存為許壽裳摘錄本）{% endif %}{% if y.year in (1916, 1922) or y.year >= 1932 %} <small>外部參照：{% if y.year >= 1932 %}<a href="https://luxunlib.com/documents/{{ {1932:10757,1933:11122,1934:11487,1935:11852,1936:12217}[y.year] }}/" target="_blank" rel="noopener">魯迅圖書館・{{ y.year }} 年元旦起 ↗</a>、{% endif %}<a href="https://luxunlib.com/diary/" target="_blank" rel="noopener">魯迅圖書館・魯迅日記 ↗</a>（外部網站，新分頁）</small>{% endif %}</p>
+  {% if diary %}<p><a href="../diary/{{ y.year }}.html">魯迅日記 {{ y.year }} 年</a>{% if not diary_n %}（正文正在解析掃描中，將陸續補入）{% endif %}{% if y.year == 1922 %}（原稿已佚，現存為許壽裳摘錄本）{% endif %}{% if y.year == 1922 or y.year >= 1932 %} <small>外部參照：{% if y.year >= 1932 %}<a href="https://luxunlib.com/documents/{{ {1932:10757,1933:11122,1934:11487,1935:11852,1936:12217}[y.year] }}/" target="_blank" rel="noopener">魯迅圖書館・{{ y.year }} 年元旦起 ↗</a>、{% endif %}<a href="https://luxunlib.com/diary/" target="_blank" rel="noopener">魯迅圖書館・魯迅日記 ↗</a>（外部網站，新分頁）</small>{% endif %}</p>
   {% else %}<p class="empty">日記整理中。</p>{% endif %}
 </section>
 {% endif %}

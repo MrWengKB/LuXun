@@ -38,23 +38,6 @@ def year_1913():
     return {2: [{"day": 1, "date": "1913-02-01", "url": f"{BASE}{n}/", "note": ""}]}
 
 
-# 1916-04-13 至 04-30 缺漏：04-13 = 5319，04-30 = 5336（18 日，逐日加 1）
+# 1916-04-13 至 04-30 已錄入正文（原 5319–5336），不再列外部連結。
 def y1916_gap():
-    out = []
-    for i in range(18):
-        d = dt.date(1916, 4, 13 + i)
-        out.append({"day": d.day, "date": d.isoformat(), "url": f"{BASE}{5319 + i}/", "note": ""})
-    return {4: out}
-
-
-# 1922 年：魯迅圖書館僅存零星條目（許壽裳摘錄），編號不連續，逐筆核對（目前 1–8 月；6 月無；9 月斷片已錄入正文，不再列連結）。
-# 1922 年條目已全部錄入正文，不再列外部連結。
-Y1922 = {}
-
-
-def y1922():
-    res = {}
-    for (m, d), n in sorted(Y1922.items()):
-        res.setdefault(m, []).append(
-            {"day": d, "date": f"1922-{m:02d}-{d:02d}", "url": f"{BASE}{n}/", "note": ""})
-    return res
+    return {}
