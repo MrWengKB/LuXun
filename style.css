@@ -301,3 +301,4 @@ a.pn { text-decoration-style: dotted; text-decoration-color: #777; }
 .search-results .excerpt { margin: .3rem 0 0; color: var(--ink-2); font-size: 1rem; line-height: 1.7; }
 .search-results .sub-hit { font-size: .9rem; }
 .search-results mark { background: var(--hl); color: inherit; }
+em.pick { font-style: normal; text-emphasis: filled dot; text-emphasis-position: under right; }
