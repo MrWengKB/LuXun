@@ -142,3 +142,4 @@ small { color: var(--ink-2); font-weight: 400; font-size: .8em; }
 .text .wv { text-decoration: underline wavy; text-underline-offset: .25em; }
 .text p { margin: .6em 0; text-indent: 2em; }
 .text h2, .text h3 { margin: 1.2em 0 .5em; }
+.conv { font-size: .85em; color: #8a6a3b; }
